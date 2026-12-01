@@ -1,0 +1,54 @@
+season,week,team,player_display_name,prop,line,opponent,sportsbook,observed_at_utc,over_odds,under_odds,yes_odds,away_team,home_team
+2026,12,CAR,Bryce Young,qb_pass_yds,235.5,TB,FanDuel,2026-12-01T00:45:07Z,-113,-113,,CAR,TB
+2026,12,TB,Baker Mayfield,qb_pass_yds,203.5,CAR,FanDuel,2026-12-01T00:45:07Z,-113,-113,,CAR,TB
+2026,12,TB,Baker Mayfield,qb_pass_tds,1.5,CAR,FanDuel,2026-12-01T00:45:07Z,142,-188,,CAR,TB
+2026,12,CAR,Bryce Young,qb_pass_tds,1.5,TB,FanDuel,2026-12-01T00:45:07Z,120,-156,,CAR,TB
+2026,12,TB,Tez Johnson,receptions,1.5,CAR,FanDuel,2026-12-01T00:45:07Z,172,-235,,CAR,TB
+2026,12,CAR,Mitchell Evans,receptions,1.5,TB,FanDuel,2026-12-01T00:45:07Z,130,-174,,CAR,TB
+2026,12,CAR,Chuba Hubbard,receptions,2.5,TB,FanDuel,2026-12-01T00:45:07Z,-140,106,,CAR,TB
+2026,12,TB,Kenneth Gainwell,receptions,2.5,CAR,FanDuel,2026-12-01T00:45:07Z,110,-146,,CAR,TB
+2026,12,CAR,John Metchie III,receptions,1.5,TB,FanDuel,2026-12-01T00:45:07Z,154,-210,,CAR,TB
+2026,12,CAR,Tommy Tremble,receptions,2.5,TB,FanDuel,2026-12-01T00:45:07Z,126,-168,,CAR,TB
+2026,12,TB,Bucky Irving,receptions,3.5,CAR,FanDuel,2026-12-01T00:45:07Z,142,-192,,CAR,TB
+2026,12,TB,Ted Hurst III,receptions,1.5,CAR,FanDuel,2026-12-01T00:45:07Z,-178,132,,CAR,TB
+2026,12,TB,Cade Otton,receptions,2.5,CAR,FanDuel,2026-12-01T00:45:07Z,-140,106,,CAR,TB
+2026,12,CAR,Darren Waller,receptions,2.5,TB,FanDuel,2026-12-01T00:45:07Z,-108,-122,,CAR,TB
+2026,12,TB,Emeka Egbuka,receptions,3.5,CAR,FanDuel,2026-12-01T00:45:07Z,-112,-118,,CAR,TB
+2026,12,CAR,Jalen Coker,receptions,3.5,TB,FanDuel,2026-12-01T00:45:07Z,-138,104,,CAR,TB
+2026,12,TB,Chris Godwin,receptions,2.5,CAR,FanDuel,2026-12-01T00:45:07Z,-132,100,,CAR,TB
+2026,12,CAR,Tetairoa McMillan,receptions,4.5,TB,FanDuel,2026-12-01T00:45:07Z,-144,108,,CAR,TB
+2026,12,TB,Emeka Egbuka,rec_yds,37.5,CAR,FanDuel,2026-12-01T00:45:07Z,-113,-113,,CAR,TB
+2026,12,TB,Cade Otton,te_rec_yds,25.5,CAR,FanDuel,2026-12-01T00:45:07Z,-113,-113,,CAR,TB
+2026,12,CAR,Darren Waller,te_rec_yds,28.5,TB,FanDuel,2026-12-01T00:45:07Z,-113,-113,,CAR,TB
+2026,12,CAR,Jalen Coker,rec_yds,45.5,TB,FanDuel,2026-12-01T00:45:07Z,-113,-113,,CAR,TB
+2026,12,TB,Chris Godwin,rec_yds,23.5,CAR,FanDuel,2026-12-01T00:45:07Z,-113,-113,,CAR,TB
+2026,12,TB,Ted Hurst III,rec_yds,23.5,CAR,FanDuel,2026-12-01T00:45:07Z,-113,-113,,CAR,TB
+2026,12,CAR,Mitchell Evans,te_rec_yds,10.5,TB,FanDuel,2026-12-01T00:45:07Z,-113,-113,,CAR,TB
+2026,12,TB,Bucky Irving,rec_yds,16.5,CAR,FanDuel,2026-12-01T00:45:07Z,-113,-113,,CAR,TB
+2026,12,TB,Tez Johnson,rec_yds,10.5,CAR,FanDuel,2026-12-01T00:45:07Z,-113,-113,,CAR,TB
+2026,12,CAR,Chuba Hubbard,rec_yds,17.5,TB,FanDuel,2026-12-01T00:45:07Z,-113,-113,,CAR,TB
+2026,12,TB,Kenneth Gainwell,rec_yds,16.5,CAR,FanDuel,2026-12-01T00:45:07Z,-113,-113,,CAR,TB
+2026,12,CAR,John Metchie III,rec_yds,8.5,TB,FanDuel,2026-12-01T00:45:07Z,-113,-113,,CAR,TB
+2026,12,CAR,Tommy Tremble,te_rec_yds,21.5,TB,FanDuel,2026-12-01T00:45:07Z,-113,-113,,CAR,TB
+2026,12,CAR,Tetairoa McMillan,rec_yds,56.5,TB,FanDuel,2026-12-01T00:45:07Z,-113,-113,,CAR,TB
+2026,12,CAR,Trevor Etienne,rb_rush_yds,7.5,TB,FanDuel,2026-12-01T00:45:07Z,-111,-115,,CAR,TB
+2026,12,CAR,Bryce Young,qb_rush_yds,5.5,TB,FanDuel,2026-12-01T00:45:07Z,-122,-104,,CAR,TB
+2026,12,TB,Baker Mayfield,qb_rush_yds,15.5,CAR,FanDuel,2026-12-01T00:45:07Z,-113,-113,,CAR,TB
+2026,12,TB,Kenneth Gainwell,rb_rush_yds,22.5,CAR,FanDuel,2026-12-01T00:45:07Z,-113,-113,,CAR,TB
+2026,12,TB,Bucky Irving,rb_rush_yds,82.5,CAR,FanDuel,2026-12-01T00:45:07Z,-113,-113,,CAR,TB
+2026,12,CAR,Chuba Hubbard,rb_rush_yds,65.5,TB,FanDuel,2026-12-01T00:45:07Z,-113,-113,,CAR,TB
+2026,12,CAR,Jaelan Phillips,sack_yes,.5,TB,FanDuel,2026-12-01T00:45:07Z,,,144,CAR,TB
+2026,12,TB,Al-Quadin Muhammad,sack_yes,.5,CAR,FanDuel,2026-12-01T00:45:07Z,,,235,CAR,TB
+2026,12,CAR,Derrick Brown,sack_yes,.5,TB,FanDuel,2026-12-01T00:45:07Z,,,270,CAR,TB
+2026,12,TB,Yaya Diaby,sack_yes,.5,CAR,FanDuel,2026-12-01T00:45:07Z,,,270,CAR,TB
+2026,12,TB,David Walker,sack_yes,.5,CAR,FanDuel,2026-12-01T00:45:07Z,,,270,CAR,TB
+2026,12,CAR,Princely Umanmielen,sack_yes,.5,TB,FanDuel,2026-12-01T00:45:07Z,,,280,CAR,TB
+2026,12,TB,Calijah Kancey,sack_yes,.5,CAR,FanDuel,2026-12-01T00:45:07Z,,,300,CAR,TB
+2026,12,TB,Vita Vea,sack_yes,.5,CAR,FanDuel,2026-12-01T00:45:07Z,,,350,CAR,TB
+2026,12,TB,Rueben Bain Jr.,sack_yes,.5,CAR,FanDuel,2026-12-01T00:45:07Z,,,360,CAR,TB
+2026,12,CAR,Tershawn Wharton,sack_yes,.5,TB,FanDuel,2026-12-01T00:45:07Z,,,390,CAR,TB
+2026,12,CAR,Trevis Gipson,sack_yes,.5,TB,FanDuel,2026-12-01T00:45:07Z,,,550,CAR,TB
+2026,12,CAR,Tyrel Dodson,sack_yes,.5,TB,FanDuel,2026-12-01T00:45:07Z,,,550,CAR,TB
+2026,12,TB,Alex Anzalone,sack_yes,.5,CAR,FanDuel,2026-12-01T00:45:07Z,,,580,CAR,TB
+2026,12,TB,A'Shawn Robinson,sack_yes,.5,CAR,FanDuel,2026-12-01T00:45:07Z,,,580,CAR,TB
+2026,12,CAR,Devin Lloyd,sack_yes,.5,TB,FanDuel,2026-12-01T00:45:07Z,,,580,CAR,TB
