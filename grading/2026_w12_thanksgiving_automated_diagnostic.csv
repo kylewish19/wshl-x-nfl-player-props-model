@@ -1,0 +1,93 @@
+player_display_name,team,prop,line,pick,actual,grade,status,v05_grade,reviewed_candidate,top10_unreviewed
+Caleb Williams,CHI,qb_pass_yds,261.5,UNDER,345.0,LOSS,PASS,LOSS,False,False
+Jared Goff,DET,qb_pass_yds,281.5,UNDER,313.0,LOSS,BET,LOSS,False,False
+Caleb Williams,CHI,qb_pass_tds,1.5,OVER,2.0,WIN,PASS,N/A,False,False
+Jared Goff,DET,qb_pass_tds,2.5,UNDER,1.0,WIN,PASS,N/A,False,False
+Kalif Raymond,CHI,rec_yds,25.5,UNDER,20.0,WIN,PASS,WIN,False,False
+D'Andre Swift,CHI,rec_yds,16.5,UNDER,97.0,LOSS,BET,LOSS,False,False
+Isaac TeSlaa,DET,rec_yds,16.5,OVER,0.0,LOSS,BET,LOSS,False,False
+Sione Vaki,DET,rec_yds,3.5,OVER,-4.0,LOSS,BET,LOSS,False,False
+Zavion Thomas,CHI,rec_yds,11.5,OVER,0.0,LOSS,BET,LOSS,False,False
+Kyle Monangai,CHI,rec_yds,4.5,OVER,14.0,WIN,PASS,WIN,False,False
+Luther Burden III,CHI,rec_yds,62.5,UNDER,44.0,WIN,BET,WIN,False,True
+Jameson Williams,DET,rec_yds,57.5,UNDER,68.0,LOSS,BET,LOSS,False,False
+Jahmyr Gibbs,DET,rec_yds,35.5,UNDER,47.0,LOSS,BET,LOSS,False,False
+Amon-Ra St. Brown,DET,rec_yds,82.5,UNDER,146.0,LOSS,BET,LOSS,False,True
+Rome Odunze,CHI,rec_yds,47.5,UNDER,87.0,LOSS,PASS,LOSS,False,False
+Jared Goff,DET,qb_rush_yds,1.5,OVER,10.0,WIN,BET,N/A,False,False
+Sione Vaki,DET,rb_rush_yds,9.5,OVER,19.0,WIN,PASS,LOSS,False,False
+Kyle Monangai,CHI,rb_rush_yds,33.5,OVER,15.0,LOSS,BET,LOSS,False,False
+Caleb Williams,CHI,qb_rush_yds,22.5,UNDER,15.0,WIN,BET,N/A,False,False
+D'Andre Swift,CHI,rb_rush_yds,46.5,UNDER,65.0,LOSS,PASS,LOSS,False,False
+Jahmyr Gibbs,DET,rb_rush_yds,94.5,UNDER,205.0,LOSS,BET,LOSS,False,False
+Montez Sweat,CHI,sack_yes,0.5,YES,0.0,LOSS,PASS,N/A,False,False
+Jeffery Simmons,CHI,sack_yes,0.5,YES,0.0,LOSS,PASS,N/A,False,False
+Austin Booker,CHI,sack_yes,0.5,YES,0.0,LOSS,PASS,N/A,False,False
+Alim McNeill,DET,sack_yes,0.5,YES,1.0,WIN,PASS,N/A,False,False
+Derrick Barnes,DET,sack_yes,0.5,YES,0.0,LOSS,PASS,N/A,False,False
+Grady Jarrett,CHI,sack_yes,0.5,YES,0.0,LOSS,PASS,N/A,False,False
+Derrick Moore,DET,sack_yes,0.5,YES,2.0,WIN,PASS,N/A,False,False
+Daniel Hardy,CHI,sack_yes,0.5,YES,0.0,LOSS,PASS,N/A,False,False
+Devin Bush,CHI,sack_yes,0.5,YES,0.0,LOSS,PASS,N/A,False,False
+Tyleik Williams,DET,sack_yes,0.5,YES,0.0,LOSS,PASS,N/A,False,False
+Dak Prescott,DAL,qb_pass_yds,264.5,OVER,291.0,WIN,PASS,WIN,False,False
+Joe Milton III,PHI,qb_pass_yds,200.5,UNDER,331.0,LOSS,BET,LOSS,False,False
+Joe Milton III,PHI,qb_pass_tds,1.5,UNDER,3.0,LOSS,BET,N/A,False,True
+Dak Prescott,DAL,qb_pass_tds,2.5,OVER,2.0,LOSS,PASS,N/A,False,False
+Ryan Flournoy,DAL,rec_yds,30.5,OVER,,UNRESOLVED,BET,UNRESOLVED,False,False
+Javonte Williams,DAL,rec_yds,8.5,OVER,22.0,WIN,PASS,WIN,False,False
+Makai Lemon,PHI,rec_yds,30.5,OVER,51.0,WIN,BET,WIN,False,True
+Darius Cooper,PHI,rec_yds,30.5,OVER,14.0,LOSS,PASS,WIN,False,False
+Saquon Barkley,PHI,rec_yds,7.5,UNDER,0.0,WIN,BET,WIN,False,False
+Will Shipley,PHI,rec_yds,5.5,UNDER,0.0,WIN,BET,WIN,False,False
+KaVontae Turpin,DAL,rec_yds,4.5,OVER,31.0,WIN,BET,WIN,False,False
+CeeDee Lamb,DAL,rec_yds,88.5,OVER,134.0,WIN,BET,WIN,True,False
+George Pickens,DAL,rec_yds,68.5,OVER,67.0,LOSS,PASS,LOSS,False,False
+DeVonta Smith,PHI,rec_yds,66.5,UNDER,200.0,LOSS,PASS,WIN,False,False
+Joe Milton III,PHI,qb_rush_yds,31.5,UNDER,15.0,WIN,BET,N/A,False,True
+Dak Prescott,DAL,qb_rush_yds,9.5,OVER,19.0,WIN,PASS,N/A,False,False
+Will Shipley,PHI,rb_rush_yds,12.5,OVER,46.0,WIN,BET,WIN,False,False
+Saquon Barkley,PHI,rb_rush_yds,62.5,UNDER,7.0,WIN,BET,WIN,False,True
+Javonte Williams,DAL,rb_rush_yds,76.5,UNDER,101.0,LOSS,BET,LOSS,False,True
+Quinnen Williams,DAL,sack_yes,0.5,YES,1.0,WIN,PASS,N/A,False,False
+Rashan Gary,DAL,sack_yes,0.5,YES,1.0,WIN,PASS,N/A,False,False
+Donovan Ezeiruaku,DAL,sack_yes,0.5,YES,1.0,WIN,PASS,N/A,False,False
+James Houston,DAL,sack_yes,0.5,YES,,UNRESOLVED,PASS,N/A,False,False
+Jalen Carter,PHI,sack_yes,0.5,YES,1.0,WIN,PASS,N/A,False,False
+Jonathan Greenard,PHI,sack_yes,0.5,YES,0.0,LOSS,PASS,N/A,False,False
+Von Miller,DAL,sack_yes,0.5,YES,,UNRESOLVED,PASS,N/A,False,False
+Jalyx Hunt,PHI,sack_yes,0.5,YES,0.0,LOSS,PASS,N/A,False,False
+Moro Ojomo,PHI,sack_yes,0.5,YES,0.0,LOSS,PASS,N/A,False,False
+Elijah Garcia,DAL,sack_yes,0.5,YES,,UNRESOLVED,PASS,N/A,False,False
+DeMarvion Overshown,DAL,sack_yes,0.5,YES,1.0,WIN,PASS,N/A,False,False
+Jeremiah Trotter Jr.,PHI,sack_yes,0.5,YES,1.0,WIN,PASS,N/A,False,False
+Patrick Mahomes,KC,qb_pass_yds,232.5,OVER,174.0,LOSS,BET,LOSS,False,False
+Josh Allen,BUF,qb_pass_yds,215.5,OVER,81.0,LOSS,BET,LOSS,True,False
+Josh Allen,BUF,qb_pass_tds,1.5,OVER,0.0,LOSS,PASS,N/A,False,False
+Patrick Mahomes,KC,qb_pass_tds,1.5,OVER,0.0,LOSS,BET,N/A,False,False
+Josh Downs,KC,rec_yds,36.5,UNDER,13.0,WIN,PASS,WIN,False,False
+Keon Coleman,BUF,rec_yds,21.5,OVER,0.0,LOSS,BET,LOSS,False,False
+Ty Johnson,BUF,rec_yds,16.5,OVER,12.0,LOSS,BET,LOSS,False,False
+Xavier Worthy,KC,rec_yds,19.5,OVER,0.0,LOSS,BET,LOSS,True,True
+James Cook,BUF,rec_yds,7.5,UNDER,8.0,LOSS,PASS,WIN,False,False
+Emmett Johnson,KC,rec_yds,30.5,UNDER,24.0,WIN,BET,WIN,False,False
+Khalil Shakir,BUF,rec_yds,39.5,OVER,33.0,LOSS,BET,LOSS,True,False
+Cyrus Allen,KC,rec_yds,11.5,OVER,19.0,WIN,BET,WIN,False,False
+Rashee Rice,KC,rec_yds,44.5,OVER,19.0,LOSS,BET,LOSS,True,False
+Ray Davis,BUF,rb_rush_yds,3.5,UNDER,6.0,LOSS,PASS,WIN,False,False
+Ty Johnson,BUF,rb_rush_yds,1.5,OVER,0.0,LOSS,PASS,LOSS,False,False
+Patrick Mahomes,KC,qb_rush_yds,11.5,UNDER,2.0,WIN,BET,N/A,False,False
+Emmett Johnson,KC,rb_rush_yds,80.5,UNDER,72.0,WIN,BET,WIN,False,True
+James Cook,BUF,rb_rush_yds,87.5,UNDER,117.0,LOSS,BET,LOSS,False,False
+Josh Allen,BUF,qb_rush_yds,38.5,UNDER,43.0,LOSS,BET,N/A,True,True
+Greg Rousseau,BUF,sack_yes,0.5,YES,1.0,WIN,PASS,N/A,False,False
+George Karlaftis,KC,sack_yes,0.5,YES,0.0,LOSS,PASS,N/A,False,False
+Bradley Chubb,BUF,sack_yes,0.5,YES,0.0,LOSS,PASS,N/A,False,False
+R Mason Thomas,KC,sack_yes,0.5,YES,0.0,LOSS,PASS,N/A,False,False
+Ed Oliver,BUF,sack_yes,0.5,YES,0.0,LOSS,PASS,N/A,False,False
+Drue Tranquill,KC,sack_yes,0.5,YES,0.0,LOSS,PASS,N/A,False,False
+Felix Anudike-Uzomah,KC,sack_yes,0.5,YES,0.0,LOSS,PASS,N/A,False,False
+Deone Walker,BUF,sack_yes,0.5,YES,0.0,LOSS,PASS,N/A,False,False
+Nick Bolton,KC,sack_yes,0.5,YES,1.0,WIN,PASS,N/A,False,False
+Landon Jackson,BUF,sack_yes,0.5,YES,0.0,LOSS,PASS,N/A,False,False
+Terrel Bernard,BUF,sack_yes,0.5,YES,0.0,LOSS,PASS,N/A,False,False
