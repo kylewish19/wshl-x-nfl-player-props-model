@@ -1,0 +1,71 @@
+name: MNF independent game shadow and diagnostic grading
+on:
+  push:
+    paths:
+      - '.github/workflows/project_2026_w12_mnf_game_parallel.yml'
+permissions:
+  actions: read
+  contents: read
+jobs:
+  game:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -r requirements.txt && pip install -e .
+      - name: Restore audited game artifact
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/kylewish19/wshl-x-nfl-player-props-model/actions/artifacts/15440410344/zip" -o /tmp/game.zip
+          unzip -oq /tmp/game.zip -d .
+      - name: Download required data with bounded retry
+        run: |
+          for attempt in 1 2 3; do
+            python scripts/update_data.py
+            if python - <<'PY'
+          from wshlx_nfl_props.data import load_raw
+          d=load_raw()
+          assert all(k in d and not d[k].empty for k in ["player_stats","team_stats","snap_counts","weekly_rosters","injuries","pbp","schedules"])
+          PY
+            then break; fi
+            if [ "$attempt" = 3 ]; then exit 1; fi
+          done
+      - name: Verify cutoff and execute independent game shadow
+        run: |
+          python - <<'PY'
+          import pandas as pd
+          from wshlx_nfl_props.data import load_raw
+          from wshlx_nfl_props.enrichment import _clean_team
+          d=load_raw();s=d["schedules"]
+          reg=s[(s.season==2026)&(s.game_type=="REG")].copy()
+          reg["kickoff"]=pd.to_datetime(reg.gameday.astype(str)+" "+reg.gametime.astype(str)).dt.tz_localize("America/New_York").dt.tz_convert("UTC")
+          cutoff=pd.Timestamp("2026-12-01T00:39:00Z")
+          done=reg[reg.kickoff<cutoff]
+          assert len(done)==178 and done[["home_score","away_score"]].notna().all().all()
+          assert reg.loc[reg.kickoff>=cutoff,["home_score","away_score"]].isna().all().all()
+          keys={(int(r.week),_clean_team(t)) for r in done.itertuples() for t in (r.home_team,r.away_team)}
+          for name,cols in {"team_stats":["team","recent_team","club"],"pbp":["posteam"]}.items():
+              z=d[name];col=next(c for c in cols if c in z);z=z[z.season==2026]
+              assert {(int(w),_clean_team(t)) for w,t in zip(z.week,z[col]) if pd.notna(w) and pd.notna(t)}==keys
+          assert set(d["pbp"].loc[d["pbp"].season==2026,"game_id"].dropna().astype(str))==set(done.game_id.astype(str))
+          q=reg[(reg.week==12)&(reg.away_team=="CAR")&(reg.home_team=="TB")]
+          assert len(q)==1 and q.kickoff.iloc[0]>pd.Timestamp.now(tz="UTC")
+          PY
+          python scripts/predict_game_markets.py inputs/live/2026_w12_mnf_game_board.csv --out predictions/drafts/2026_w12_mnf_parallel/game_shadow.csv --model-root models/game_markets_w12_mnf_shadow
+          echo GAME_DRAFT_START
+          cat predictions/drafts/2026_w12_mnf_parallel/game_shadow.csv
+          echo GAME_DRAFT_END
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mnf-independent-game-shadow
+          path: predictions/drafts/2026_w12_mnf_parallel/
+      - name: Grade frozen Thanksgiving drafts
+        run: python scripts/grade_2026_w12_thanksgiving_drafts.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: thanksgiving-independent-grading
+          path: grading/2026_w12_thanksgiving/
