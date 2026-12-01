@@ -1,0 +1,72 @@
+{
+  "as_of": "2026-12-01T00:39:00Z",
+  "status": "refit_verified_live_inference_pending",
+  "completed_games": 178,
+  "official": {
+    "version": "0.3.0",
+    "artifact_id": 15440205175,
+    "run_id": 46547225675,
+    "model_root": "models/official",
+    "specification": "config/champion_specs.yaml",
+    "refit_report": "reports/2026_w12_mnf_champion_refit.json",
+    "previous_artifact_id": 15129935005
+  },
+  "shadow": {
+    "version": "0.5.0-shadow",
+    "artifact_id": 15439433373,
+    "run_id": 46547225675,
+    "model_root": "models/challenger_v05",
+    "training_through": "2026 Week 12 completed Sunday games at audited MNF cutoff",
+    "refit_report": "reports/2026_w12_mnf_v05_refit.json",
+    "previous_artifact_id": 15129795747,
+    "status": "fixed spec refit verified; MNF inference pending"
+  },
+  "game_markets": {
+    "status": "shadow_only",
+    "version": "0.1.0-frozen-refit",
+    "artifact_id": 15440410344,
+    "run_id": 46547225675,
+    "model_root": "models/game_markets_w12_mnf_shadow",
+    "refit_report": "reports/2026_w12_mnf_game_markets_refit.json",
+    "previous_artifact_id": 15138251777
+  },
+  "reporting": {
+    "helper": "src/wshlx_nfl_props/reporting.py",
+    "entrypoint": "scripts/build_reviewed_cards.py",
+    "unit_tests": "passed including cross-model agreement",
+    "live_integration": "matched synthetic pregame validation passed; real FanDuel input and context review still required"
+  },
+  "promotions": [],
+  "matchup_research": {
+    "status": "future feature construction validated; new model deployment pending prospective evaluation",
+    "future_feature_coverage_pct": 100,
+    "previous_coverage_pct": 0,
+    "validated_rows": 37,
+    "validated_features": 32,
+    "run_id": 45844849982,
+    "report": "reports/2026_w12_future_matchup_smoke.json",
+    "champion_uses_block": false
+  },
+  "validation": {
+    "run_id": 46547942404,
+    "status": "in_progress",
+    "limitations": "Pregame outputs and independent context review not yet verified."
+  },
+  "workload_shadow": {
+    "version": "0.6.0-workload-shadow",
+    "artifact_id": 15131142715,
+    "run_id": 45845867075,
+    "model_root": "models/challenger_v06_workload",
+    "refit_report": "reports/2026_w12_workload_shadow_refit.json",
+    "status": "prior November 26 cutoff only; not used for MNF",
+    "eligible_props": {
+      "qb_pass_yds": {
+        "minimum_prior_workload": 10
+      },
+      "rb_rush_yds": {
+        "minimum_prior_workload": 2
+      }
+    },
+    "official_gate": false
+  }
+}
