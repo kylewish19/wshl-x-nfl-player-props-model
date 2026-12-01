@@ -1,0 +1,52 @@
+{
+  "status": "shadow_only",
+  "version": "0.1.0-frozen-refit",
+  "cutoff": "2026-12-01T00:39:00Z",
+  "source_artifact": 15138251777,
+  "completed_games": 178,
+  "future_rows": 1,
+  "models": {
+    "home_points": {
+      "algorithm": "random_forest",
+      "training_rows": 1537,
+      "residual_count": 272,
+      "future_lag_coverage": 0.9937694704049844,
+      "serialized_inference": "passed"
+    },
+    "away_points": {
+      "algorithm": "random_forest",
+      "training_rows": 1537,
+      "residual_count": 272,
+      "future_lag_coverage": 0.9937694704049844,
+      "serialized_inference": "passed"
+    },
+    "margin": {
+      "algorithm": "random_forest",
+      "training_rows": 1537,
+      "residual_count": 272,
+      "future_lag_coverage": 0.9937694704049844,
+      "serialized_inference": "passed"
+    },
+    "total": {
+      "algorithm": "random_forest",
+      "training_rows": 1537,
+      "residual_count": 272,
+      "future_lag_coverage": 0.9937694704049844,
+      "serialized_inference": "passed"
+    },
+    "home_win": {
+      "algorithm": "hist_gbc",
+      "training_rows": 1532,
+      "residual_count": 0,
+      "future_lag_coverage": 0.9937694704049844,
+      "serialized_inference": "passed"
+    }
+  },
+  "limitations": [
+    "Original features and calibration retained; no new algorithm selection.",
+    "Historical schedule weather may not be original pregame snapshots.",
+    "Synthetic readiness only, no FanDuel input or actual picks.",
+    "Integer lines need explicit push treatment; moneyline probabilities conditional on non-tie.",
+    "No proven advantage over market baseline."
+  ]
+}
