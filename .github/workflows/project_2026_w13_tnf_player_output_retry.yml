@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - '.github/workflows/project_2026_w13_tnf_player_output_retry.yml'
+  workflow_dispatch:
 permissions:
   actions: read
   contents: read
