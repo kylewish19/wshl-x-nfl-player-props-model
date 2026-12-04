@@ -1,0 +1,58 @@
+season,week,team,player_display_name,prop,line,opponent,sportsbook,observed_at_utc,over_odds,under_odds,yes_odds,away_team,home_team
+2026,13,KC,Patrick Mahomes,qb_pass_yds,244.5,LA,FanDuel,2026-12-04T00:13:26Z,-113,-113,,KC,LA
+2026,13,LA,Matthew Stafford,qb_pass_yds,215.5,KC,FanDuel,2026-12-04T00:13:26Z,-113,-113,,KC,LA
+2026,13,LA,Matthew Stafford,qb_pass_tds,1.5,KC,FanDuel,2026-12-04T00:13:26Z,162,-215,,KC,LA
+2026,13,KC,Patrick Mahomes,qb_pass_tds,1.5,LA,FanDuel,2026-12-04T00:13:26Z,114,-148,,KC,LA
+2026,13,LA,Xavier Smith,receptions,1.5,KC,FanDuel,2026-12-04T00:13:26Z,172,-235,,KC,LA
+2026,13,LA,Max Klare,receptions,.5,KC,FanDuel,2026-12-04T00:13:26Z,-250,182,,KC,LA
+2026,13,KC,Cyrus Allen,receptions,1.5,LA,FanDuel,2026-12-04T00:13:26Z,154,-210,,KC,LA
+2026,13,KC,Emmett Johnson,receptions,1.5,LA,FanDuel,2026-12-04T00:13:26Z,-225,164,,KC,LA
+2026,13,LA,Blake Corum,receptions,2.5,KC,FanDuel,2026-12-04T00:13:26Z,-102,-130,,KC,LA
+2026,13,KC,Noah Gray,receptions,1.5,LA,FanDuel,2026-12-04T00:13:26Z,-122,-108,,KC,LA
+2026,13,KC,Kenneth Walker III,receptions,2.5,LA,FanDuel,2026-12-04T00:13:26Z,-106,-125,,KC,LA
+2026,13,LA,CJ Daniels,receptions,1.5,KC,FanDuel,2026-12-04T00:13:26Z,188,-260,,KC,LA
+2026,13,LA,Tyler Higbee,receptions,3.5,KC,FanDuel,2026-12-04T00:13:26Z,116,-154,,KC,LA
+2026,13,LA,Kyren Williams,receptions,3.5,KC,FanDuel,2026-12-04T00:13:26Z,108,-144,,KC,LA
+2026,13,KC,Josh Downs,receptions,3.5,LA,FanDuel,2026-12-04T00:13:26Z,-102,-130,,KC,LA
+2026,13,LA,Tutu Atwell,receptions,.5,KC,FanDuel,2026-12-04T00:13:26Z,-166,124,,KC,LA
+2026,13,LA,Colby Parkinson,receptions,2.5,KC,FanDuel,2026-12-04T00:13:26Z,-148,112,,KC,LA
+2026,13,KC,Xavier Worthy,receptions,2.5,LA,FanDuel,2026-12-04T00:13:26Z,158,-215,,KC,LA
+2026,13,KC,Travis Kelce,receptions,4.5,LA,FanDuel,2026-12-04T00:13:26Z,140,-188,,KC,LA
+2026,13,KC,Rashee Rice,receptions,3.5,LA,FanDuel,2026-12-04T00:13:26Z,-180,134,,KC,LA
+2026,13,LA,Konata Mumpfield,receptions,3.5,KC,FanDuel,2026-12-04T00:13:26Z,-108,-122,,KC,LA
+2026,13,KC,Xavier Worthy,rec_yds,17.5,LA,FanDuel,2026-12-04T00:13:26Z,-113,-113,,KC,LA
+2026,13,LA,Tyler Higbee,te_rec_yds,29.5,KC,FanDuel,2026-12-04T00:13:26Z,-113,-113,,KC,LA
+2026,13,KC,Kenneth Walker III,rec_yds,15.5,LA,FanDuel,2026-12-04T00:13:26Z,-113,-113,,KC,LA
+2026,13,LA,Tutu Atwell,rec_yds,7.5,KC,FanDuel,2026-12-04T00:13:26Z,-113,-113,,KC,LA
+2026,13,LA,CJ Daniels,rec_yds,8.5,KC,FanDuel,2026-12-04T00:13:26Z,-113,-113,,KC,LA
+2026,13,LA,Blake Corum,rec_yds,16.5,KC,FanDuel,2026-12-04T00:13:26Z,-113,-113,,KC,LA
+2026,13,KC,Noah Gray,te_rec_yds,12.5,LA,FanDuel,2026-12-04T00:13:26Z,-113,-113,,KC,LA
+2026,13,KC,Emmett Johnson,rec_yds,15.5,LA,FanDuel,2026-12-04T00:13:26Z,-113,-113,,KC,LA
+2026,13,LA,Kyren Williams,rec_yds,20.5,KC,FanDuel,2026-12-04T00:13:26Z,-113,-113,,KC,LA
+2026,13,LA,Colby Parkinson,te_rec_yds,20.5,KC,FanDuel,2026-12-04T00:13:26Z,-113,-113,,KC,LA
+2026,13,KC,Josh Downs,rec_yds,39.5,LA,FanDuel,2026-12-04T00:13:26Z,-113,-113,,KC,LA
+2026,13,LA,Xavier Smith,rec_yds,9.5,KC,FanDuel,2026-12-04T00:13:26Z,-113,-113,,KC,LA
+2026,13,KC,Cyrus Allen,rec_yds,12.5,LA,FanDuel,2026-12-04T00:13:26Z,-113,-113,,KC,LA
+2026,13,LA,Max Klare,te_rec_yds,8.5,KC,FanDuel,2026-12-04T00:13:26Z,-113,-113,,KC,LA
+2026,13,KC,Travis Kelce,te_rec_yds,47.5,LA,FanDuel,2026-12-04T00:13:26Z,-113,-113,,KC,LA
+2026,13,LA,Konata Mumpfield,rec_yds,44.5,KC,FanDuel,2026-12-04T00:13:26Z,-113,-113,,KC,LA
+2026,13,KC,Rashee Rice,rec_yds,43.5,LA,FanDuel,2026-12-04T00:13:26Z,-113,-113,,KC,LA
+2026,13,LA,Matthew Stafford,qb_rush_yds,.5,KC,FanDuel,2026-12-04T00:13:26Z,154,-200,,KC,LA
+2026,13,KC,Patrick Mahomes,qb_rush_yds,11.5,LA,FanDuel,2026-12-04T00:13:26Z,-113,-113,,KC,LA
+2026,13,KC,Emmett Johnson,rb_rush_yds,21.5,LA,FanDuel,2026-12-04T00:13:26Z,-113,-113,,KC,LA
+2026,13,KC,Kenneth Walker III,rb_rush_yds,60.5,LA,FanDuel,2026-12-04T00:13:26Z,-113,-113,,KC,LA
+2026,13,LA,Kyren Williams,rb_rush_yds,38.5,KC,FanDuel,2026-12-04T00:13:26Z,-113,-113,,KC,LA
+2026,13,LA,Blake Corum,rb_rush_yds,69.5,KC,FanDuel,2026-12-04T00:13:26Z,-113,-113,,KC,LA
+2026,13,LA,Myles Garrett,sack_yes,.5,KC,FanDuel,2026-12-04T00:13:26Z,,,-114,KC,LA
+2026,13,KC,George Karlaftis,sack_yes,.5,LA,FanDuel,2026-12-04T00:13:26Z,,,140,KC,LA
+2026,13,LA,Byron Young,sack_yes,.5,KC,FanDuel,2026-12-04T00:13:26Z,,,154,KC,LA
+2026,13,LA,Kobie Turner,sack_yes,.5,KC,FanDuel,2026-12-04T00:13:26Z,,,240,KC,LA
+2026,13,KC,Chris Jones,sack_yes,.5,LA,FanDuel,2026-12-04T00:13:26Z,,,270,KC,LA
+2026,13,LA,Aaron Donald,sack_yes,.5,KC,FanDuel,2026-12-04T00:13:26Z,,,300,KC,LA
+2026,13,KC,Ashton Gillotte,sack_yes,.5,LA,FanDuel,2026-12-04T00:13:26Z,,,390,KC,LA
+2026,13,LA,Braden Fiske,sack_yes,.5,KC,FanDuel,2026-12-04T00:13:26Z,,,400,KC,LA
+2026,13,LA,Josiah Stewart,sack_yes,.5,KC,FanDuel,2026-12-04T00:13:26Z,,,450,KC,LA
+2026,13,KC,R Mason Thomas,sack_yes,.5,LA,FanDuel,2026-12-04T00:13:26Z,,,490,KC,LA
+2026,13,KC,Drue Tranquill,sack_yes,.5,LA,FanDuel,2026-12-04T00:13:26Z,,,550,KC,LA
+2026,13,KC,Nick Bolton,sack_yes,.5,LA,FanDuel,2026-12-04T00:13:26Z,,,580,KC,LA
+2026,13,KC,Felix Anudike-Uzomah,sack_yes,.5,LA,FanDuel,2026-12-04T00:13:26Z,,,580,KC,LA
