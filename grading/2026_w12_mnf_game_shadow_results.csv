@@ -1,0 +1,4 @@
+season,week,market,pick,odds,actual,grade,hypothetical_units
+2026,12,ml,CAR,154,CAR 38 TB 20,WIN,1.54
+2026,12,spread,CAR +3.5,-115,CAR margin 18,WIN,0.8695652173913043
+2026,12,total,UNDER 43.5,-110,58,LOSS,-1
