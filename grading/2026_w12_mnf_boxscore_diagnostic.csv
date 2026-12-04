@@ -1,0 +1,32 @@
+season,week,team,player_display_name,prop,line,pick,actual,grade,units,status,top10,source
+2026,12,CAR,Bryce Young,qb_pass_yds,235.5,UNDER,304,LOSS,-1,PASS,false,https://espntoday.pages.dev/nfl/boxscore/_/gameId/401873094
+2026,12,TB,Baker Mayfield,qb_pass_yds,203.5,UNDER,323,LOSS,-1,BET,false,https://espntoday.pages.dev/nfl/boxscore/_/gameId/401873094
+2026,12,TB,Baker Mayfield,qb_pass_tds,1.5,UNDER,1,WIN,0.5319148936170213,PASS,true,https://espntoday.pages.dev/nfl/boxscore/_/gameId/401873094
+2026,12,CAR,Bryce Young,qb_pass_tds,1.5,UNDER,2,LOSS,-1,PASS,false,https://espntoday.pages.dev/nfl/boxscore/_/gameId/401873094
+2026,12,TB,Emeka Egbuka,rec_yds,37.5,OVER,74,WIN,0.8849557522123894,BET,true,https://espntoday.pages.dev/nfl/boxscore/_/gameId/401873094
+2026,12,CAR,Jalen Coker,rec_yds,45.5,UNDER,162,LOSS,-1,BET,true,https://espntoday.pages.dev/nfl/boxscore/_/gameId/401873094
+2026,12,TB,Ted Hurst III,rec_yds,23.5,OVER,46,WIN,0.8849557522123894,BET,true,https://espntoday.pages.dev/nfl/boxscore/_/gameId/401873094
+2026,12,TB,Bucky Irving,rec_yds,16.5,UNDER,13,WIN,0.8849557522123894,BET,true,https://espntoday.pages.dev/nfl/boxscore/_/gameId/401873094
+2026,12,TB,Tez Johnson,rec_yds,10.5,OVER,23,WIN,0.8849557522123894,BET,true,https://espntoday.pages.dev/nfl/boxscore/_/gameId/401873094
+2026,12,CAR,Chuba Hubbard,rec_yds,17.5,OVER,22,WIN,0.8849557522123894,PASS,false,https://espntoday.pages.dev/nfl/boxscore/_/gameId/401873094
+2026,12,CAR,John Metchie III,rec_yds,8.5,OVER,5,LOSS,-1,BET,true,https://espntoday.pages.dev/nfl/boxscore/_/gameId/401873094
+2026,12,CAR,Tetairoa McMillan,rec_yds,56.5,UNDER,77,LOSS,-1,PASS,false,https://espntoday.pages.dev/nfl/boxscore/_/gameId/401873094
+2026,12,CAR,Trevor Etienne,rb_rush_yds,7.5,UNDER,-3,WIN,0.8695652173913043,PASS,false,https://espntoday.pages.dev/nfl/boxscore/_/gameId/401873094
+2026,12,CAR,Bryce Young,qb_rush_yds,5.5,UNDER,0,WIN,0.9615384615384616,BET,true,https://espntoday.pages.dev/nfl/boxscore/_/gameId/401873094
+2026,12,TB,Baker Mayfield,qb_rush_yds,15.5,UNDER,20,LOSS,-1,BET,true,https://espntoday.pages.dev/nfl/boxscore/_/gameId/401873094
+2026,12,TB,Bucky Irving,rb_rush_yds,82.5,UNDER,144,LOSS,-1,BET,false,https://espntoday.pages.dev/nfl/boxscore/_/gameId/401873094
+2026,12,CAR,Chuba Hubbard,rb_rush_yds,65.5,OVER,198,WIN,0.8849557522123894,BET,true,https://espntoday.pages.dev/nfl/boxscore/_/gameId/401873094
+2026,12,CAR,Jaelan Phillips,sack_yes,0.5,YES,1,WIN,1.44,PASS,false,https://espntoday.pages.dev/nfl/boxscore/_/gameId/401873094
+2026,12,TB,Al-Quadin Muhammad,sack_yes,0.5,YES,,UNRESOLVED,,PASS,false,https://espntoday.pages.dev/nfl/boxscore/_/gameId/401873094
+2026,12,CAR,Derrick Brown,sack_yes,0.5,YES,0,LOSS,-1,PASS,false,https://espntoday.pages.dev/nfl/boxscore/_/gameId/401873094
+2026,12,TB,Yaya Diaby,sack_yes,0.5,YES,,UNRESOLVED,,PASS,false,https://espntoday.pages.dev/nfl/boxscore/_/gameId/401873094
+2026,12,TB,David Walker,sack_yes,0.5,YES,,UNRESOLVED,,PASS,false,https://espntoday.pages.dev/nfl/boxscore/_/gameId/401873094
+2026,12,CAR,Princely Umanmielen,sack_yes,0.5,YES,1,WIN,2.8,PASS,false,https://espntoday.pages.dev/nfl/boxscore/_/gameId/401873094
+2026,12,TB,Calijah Kancey,sack_yes,0.5,YES,,UNRESOLVED,,PASS,false,https://espntoday.pages.dev/nfl/boxscore/_/gameId/401873094
+2026,12,TB,Vita Vea,sack_yes,0.5,YES,,UNRESOLVED,,PASS,false,https://espntoday.pages.dev/nfl/boxscore/_/gameId/401873094
+2026,12,TB,Rueben Bain Jr.,sack_yes,0.5,YES,,UNRESOLVED,,PASS,false,https://espntoday.pages.dev/nfl/boxscore/_/gameId/401873094
+2026,12,CAR,Tershawn Wharton,sack_yes,0.5,YES,2,WIN,3.9,PASS,false,https://espntoday.pages.dev/nfl/boxscore/_/gameId/401873094
+2026,12,CAR,Trevis Gipson,sack_yes,0.5,YES,1,WIN,5.5,PASS,false,https://espntoday.pages.dev/nfl/boxscore/_/gameId/401873094
+2026,12,CAR,Tyrel Dodson,sack_yes,0.5,YES,1,WIN,5.5,PASS,false,https://espntoday.pages.dev/nfl/boxscore/_/gameId/401873094
+2026,12,TB,A'Shawn Robinson,sack_yes,0.5,YES,,UNRESOLVED,,PASS,false,https://espntoday.pages.dev/nfl/boxscore/_/gameId/401873094
+2026,12,CAR,Devin Lloyd,sack_yes,0.5,YES,0,LOSS,-1,PASS,false,https://espntoday.pages.dev/nfl/boxscore/_/gameId/401873094
