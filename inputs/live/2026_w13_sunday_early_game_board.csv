@@ -1,0 +1,8 @@
+season,week,away_team,home_team,home_spread,home_spread_odds,away_spread_odds,home_ml,away_ml,total_line,over_odds,under_odds,sportsbook,observed_at_utc
+2026,13,JAX,CHI,-3,-110,-110,-164,138,42.5,-115,-105,FanDuel,2026-12-06T16:40:27Z
+2026,13,WAS,TEN,3.5,-105,-115,172,-205,41.5,-110,-110,FanDuel,2026-12-06T16:40:27Z
+2026,13,LAC,TB,-5.5,-120,100,-300,245,41.5,-110,-110,FanDuel,2026-12-06T16:40:27Z
+2026,13,DET,ATL,6.5,-105,-115,260,-320,54.5,-110,-110,FanDuel,2026-12-06T16:40:27Z
+2026,13,CIN,CLE,7,-110,-110,280,-350,39.5,-105,-115,FanDuel,2026-12-06T16:40:27Z
+2026,13,GB,NO,6.5,-115,-105,250,-310,44.5,-115,-105,FanDuel,2026-12-06T16:40:27Z
+2026,13,SF,NYG,7,-108,-112,295,-370,47.5,-110,-110,FanDuel,2026-12-06T16:40:27Z
