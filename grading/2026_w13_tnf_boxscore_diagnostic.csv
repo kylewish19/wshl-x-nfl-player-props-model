@@ -1,0 +1,32 @@
+season,week,team,player_display_name,prop,line,pick,actual,grade,units,status,top10,consensus,source
+2026,13,KC,Patrick Mahomes,qb_pass_yds,244.5,UNDER,315,LOSS,-1,PASS,false,false,https://newsespn.pages.dev/nfl/boxscore/_/gameId/401873096
+2026,13,LAR,Matthew Stafford,qb_pass_yds,215.5,OVER,126,LOSS,-1,BET,false,true,https://newsespn.pages.dev/nfl/boxscore/_/gameId/401873096
+2026,13,LAR,Matthew Stafford,qb_pass_tds,1.5,UNDER,1,WIN,0.46511627906976744,PASS,false,false,https://newsespn.pages.dev/nfl/boxscore/_/gameId/401873096
+2026,13,KC,Patrick Mahomes,qb_pass_tds,1.5,OVER,0,LOSS,-1,PASS,false,false,https://newsespn.pages.dev/nfl/boxscore/_/gameId/401873096
+2026,13,KC,Xavier Worthy,rec_yds,17.5,OVER,55,WIN,0.8849557522123894,BET,true,true,https://newsespn.pages.dev/nfl/boxscore/_/gameId/401873096
+2026,13,KC,Kenneth Walker III,rec_yds,15.5,OVER,40,WIN,0.8849557522123894,BET,true,true,https://newsespn.pages.dev/nfl/boxscore/_/gameId/401873096
+2026,13,LAR,Tutu Atwell,rec_yds,7.5,OVER,11,WIN,0.8849557522123894,BET,true,true,https://newsespn.pages.dev/nfl/boxscore/_/gameId/401873096
+2026,13,LAR,Blake Corum,rec_yds,16.5,UNDER,3,WIN,0.8849557522123894,BET,false,true,https://newsespn.pages.dev/nfl/boxscore/_/gameId/401873096
+2026,13,KC,Emmett Johnson,rec_yds,15.5,OVER,32,WIN,0.8849557522123894,BET,true,true,https://newsespn.pages.dev/nfl/boxscore/_/gameId/401873096
+2026,13,LAR,Kyren Williams,rec_yds,20.5,OVER,1,LOSS,-1,PASS,false,false,https://newsespn.pages.dev/nfl/boxscore/_/gameId/401873096
+2026,13,KC,Josh Downs,rec_yds,39.5,UNDER,86,LOSS,-1,BET,true,true,https://newsespn.pages.dev/nfl/boxscore/_/gameId/401873096
+2026,13,LAR,Xavier Smith,rec_yds,9.5,OVER,0,LOSS,-1,PASS,false,false,https://newsespn.pages.dev/nfl/boxscore/_/gameId/401873096
+2026,13,KC,Cyrus Allen,rec_yds,12.5,OVER,15,WIN,0.8849557522123894,BET,true,true,https://newsespn.pages.dev/nfl/boxscore/_/gameId/401873096
+2026,13,LAR,Konata Mumpfield,rec_yds,44.5,UNDER,33,WIN,0.8849557522123894,BET,true,true,https://newsespn.pages.dev/nfl/boxscore/_/gameId/401873096
+2026,13,KC,Rashee Rice,rec_yds,43.5,OVER,52,WIN,0.8849557522123894,PASS,false,false,https://newsespn.pages.dev/nfl/boxscore/_/gameId/401873096
+2026,13,LAR,Matthew Stafford,qb_rush_yds,0.5,UNDER,12,LOSS,-1,PASS,false,false,https://newsespn.pages.dev/nfl/boxscore/_/gameId/401873096
+2026,13,KC,Patrick Mahomes,qb_rush_yds,11.5,UNDER,26,LOSS,-1,BET,false,false,https://newsespn.pages.dev/nfl/boxscore/_/gameId/401873096
+2026,13,KC,Emmett Johnson,rb_rush_yds,21.5,OVER,-2,LOSS,-1,BET,true,true,https://newsespn.pages.dev/nfl/boxscore/_/gameId/401873096
+2026,13,KC,Kenneth Walker III,rb_rush_yds,60.5,OVER,60,LOSS,-1,BET,true,true,https://newsespn.pages.dev/nfl/boxscore/_/gameId/401873096
+2026,13,LAR,Kyren Williams,rb_rush_yds,38.5,OVER,14,LOSS,-1,BET,false,true,https://newsespn.pages.dev/nfl/boxscore/_/gameId/401873096
+2026,13,LAR,Blake Corum,rb_rush_yds,69.5,OVER,107,WIN,0.8849557522123894,BET,true,true,https://newsespn.pages.dev/nfl/boxscore/_/gameId/401873096
+2026,13,LAR,Myles Garrett,sack_yes,0.5,YES,0,LOSS,-1,PASS,false,false,https://newsespn.pages.dev/nfl/boxscore/_/gameId/401873096
+2026,13,KC,George Karlaftis,sack_yes,0.5,YES,1,WIN,1.4,PASS,false,false,https://newsespn.pages.dev/nfl/boxscore/_/gameId/401873096
+2026,13,LAR,Kobie Turner,sack_yes,0.5,YES,0,LOSS,-1,PASS,false,false,https://newsespn.pages.dev/nfl/boxscore/_/gameId/401873096
+2026,13,LAR,Aaron Donald,sack_yes,0.5,YES,0,LOSS,-1,PASS,false,false,https://newsespn.pages.dev/nfl/boxscore/_/gameId/401873096
+2026,13,KC,Ashton Gillotte,sack_yes,0.5,YES,0,LOSS,-1,PASS,false,false,https://newsespn.pages.dev/nfl/boxscore/_/gameId/401873096
+2026,13,LAR,Braden Fiske,sack_yes,0.5,YES,0,LOSS,-1,PASS,false,false,https://newsespn.pages.dev/nfl/boxscore/_/gameId/401873096
+2026,13,KC,R Mason Thomas,sack_yes,0.5,YES,,UNRESOLVED,,PASS,false,false,https://newsespn.pages.dev/nfl/boxscore/_/gameId/401873096
+2026,13,KC,Drue Tranquill,sack_yes,0.5,YES,0,LOSS,-1,PASS,false,false,https://newsespn.pages.dev/nfl/boxscore/_/gameId/401873096
+2026,13,KC,Nick Bolton,sack_yes,0.5,YES,0,LOSS,-1,PASS,false,false,https://newsespn.pages.dev/nfl/boxscore/_/gameId/401873096
+2026,13,KC,Felix Anudike-Uzomah,sack_yes,0.5,YES,0,LOSS,-1,PASS,false,false,https://newsespn.pages.dev/nfl/boxscore/_/gameId/401873096
