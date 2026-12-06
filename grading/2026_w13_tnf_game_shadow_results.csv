@@ -1,0 +1,4 @@
+season,week,market,pick,odds,actual,grade,hypothetical_units
+2026,13,ml,LA,-108,KC 17 LA 10,LOSS,-1
+2026,13,spread,LA -1.5,100,LA margin -7,LOSS,-1
+2026,13,total,OVER 43.5,-105,27,LOSS,-1
