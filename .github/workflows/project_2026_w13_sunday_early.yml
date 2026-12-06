@@ -119,6 +119,16 @@ jobs:
       - name: Execute refreshed game shadow
         run: |
           python scripts/predict_game_markets.py predictions/drafts/2026_w13_sunday_early_preflight/games.csv --out predictions/drafts/2026_w13_sunday_early_game/game_shadow.csv --model-root models/game_markets_w13_tnf_shadow
+          python - <<'PY'
+          import pandas as pd
+          path="predictions/drafts/2026_w13_sunday_early_game/game_shadow.csv"
+          x=pd.read_csv(path)
+          x["spread_review_note"]=""
+          integer=x.home_spread.mod(1).eq(0)
+          x.loc[integer,"spread_status"]="PASS"
+          x.loc[integer,"spread_review_note"]="Integer spread: push-aware calibration not validated; probability diagnostic only"
+          x.to_csv(path,index=False)
+          PY
           echo GAME_DRAFT_START
           cat predictions/drafts/2026_w13_sunday_early_game/game_shadow.csv
           echo GAME_DRAFT_END
