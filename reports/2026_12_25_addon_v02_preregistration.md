@@ -22,3 +22,7 @@ its game-clustered 95% interval is below zero in development, and it is not wors
 Score the chosen models at the lines recorded in Weeks 2, 3, 12 and 13, separating rows with varied prices from
 default -113/-113 rows. BET rule for this check: probability >= .57 and edge over de-vigged price >= .04.
 No official use follows from any result here.
+
+## Development decision (recorded before the holdout was run)
+N1 for both markets. Receptions N1 .2092 (N2 .2093, B0 .2170, N3 .2201); TE yards N1 .2085 (B0 .2282). Both beat B0 in
+all three folds with intervals below zero. Known weakness going in: TE Overs at 57%+ still claim 65.9% and hit 58.4%.
