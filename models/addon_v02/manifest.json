@@ -1,0 +1,50 @@
+{
+  "scikit_learn": "1.9.1",
+  "completed_games_in_season": 225,
+  "props": {
+    "receptions": {
+      "version": "0.2.0-addon-shadow",
+      "status": "shadow_only",
+      "cutoff_exclusive": [
+        2026,
+        17
+      ],
+      "point_rows": 32835,
+      "participation_zero_rows": 4219,
+      "calibration_rows": 17569,
+      "hazard_rows": 20862,
+      "algorithm": "elastic_net",
+      "feature_set": "baseline",
+      "calibration_years": [
+        2023,
+        2024,
+        2025
+      ],
+      "file": "receptions.joblib",
+      "bytes": 314364,
+      "sha256": "25954f9ec12c7b6f5f3d9fe765852d2f32be1ba1da617ac32201ea4a6222a9f0"
+    },
+    "te_rec_yds": {
+      "version": "0.2.0-addon-shadow",
+      "status": "shadow_only",
+      "cutoff_exclusive": [
+        2026,
+        17
+      ],
+      "point_rows": 8927,
+      "participation_zero_rows": 2145,
+      "calibration_rows": 4727,
+      "hazard_rows": 5298,
+      "algorithm": "elastic_net",
+      "feature_set": "baseline",
+      "calibration_years": [
+        2023,
+        2024,
+        2025
+      ],
+      "file": "te_rec_yds.joblib",
+      "bytes": 124797,
+      "sha256": "8d7084597c541749636733ad5610916355804aed8dd665c62efde3b39fa8f24a"
+    }
+  }
+}
