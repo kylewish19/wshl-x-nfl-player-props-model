@@ -14,6 +14,8 @@ warnings.filterwarnings("ignore")
 ap = argparse.ArgumentParser()
 ap.add_argument("--cache", required=True); ap.add_argument("--stage", choices=["dev", "holdout"], required=True)
 ap.add_argument("--candidate"); ap.add_argument("--out", required=True); ap.add_argument("--rows")
+ap.add_argument("--board", help="archived pregame prop CSVs, comma separated; diagnostic at real lines, holdout stage only")
+ap.add_argument("--board-out")
 a = ap.parse_args(); C = Path(a.cache)
 cfg = yaml.safe_load(Path("config/model_config.yaml").read_text())
 specs = yaml.safe_load(Path("config/champion_specs.yaml").read_text())["champions"]
@@ -96,6 +98,16 @@ def run(prop, year, weeks, models):
     for m, (pt, fn) in res.items():
         out["pt_" + m] = pt; out["p_" + m] = fn(te.line.to_numpy())
         out["crps_" + m] = np.mean([(fn(np.full(len(y), g)) - (y > g)) ** 2 for g in grid], axis=0) * (grid[1] - grid[0]) * len(grid)
+    if a.board and a.stage == "holdout":
+        b = BOARD[BOARD.prop == prop].copy(); pos = {k: i for i, k in enumerate(te.index)}
+        b["pos"] = [pos.get(k, -1) for k in zip(b.season, b.week, b.player_id)]
+        b["n"] = b[b.pos >= 0].groupby("pos").cumcount()
+        for m, (pt, fn) in res.items():
+            b["new_" + m] = np.nan
+            for n in range(int(b.n.max()) + 1 if b.n.notna().any() else 0):
+                z = b[b.n == n]; v = te.line.to_numpy().astype(float).copy(); v[z.pos] = z.line; b.loc[z.index, "new_" + m] = fn(v)[z.pos]
+            b["pt_" + m] = [pt[i] if i >= 0 else np.nan for i in b.pos]
+        b["actual"] = [y[i] if i >= 0 else np.nan for i in b.pos]; BOARD_ROWS.append(b)
     out["prop"] = prop; out["fold"] = f"{year}" + ("" if min(weeks) == 1 and max(weeks) > 16 else f"_w{min(weeks)}-{max(weeks)}")
     return out
 
@@ -118,6 +130,13 @@ def boot(d, m, ref="B0", n=4000):
     return [float(diff.mean()), float(np.quantile(s, .025)), float(np.quantile(s, .975))]
 
 
+BOARD_ROWS = []
+if a.board:
+    from wshlx_nfl_props.enrichment import _clean_team, _name_key
+    BOARD = pd.concat([pd.read_csv(q).assign(source=Path(q).stem) for q in a.board.split(",")], ignore_index=True)
+    ro = pd.read_parquet("data/raw/weekly_rosters.parquet"); ro = ro[ro.season == 2026]
+    ids = ro.assign(k=ro.full_name.map(_name_key), t=ro.team.map(_clean_team)).drop_duplicates(["week", "t", "k", "gsis_id"]).groupby(["week", "t", "k"]).gsis_id.agg(lambda q: q.iloc[0] if len(q) == 1 else None)
+    BOARD["player_id"] = [ids.get((w, _clean_team(t), _name_key(n))) for w, t, n in zip(BOARD.week, BOARD.team, BOARD.player_display_name)]
 DATA = {}; rep = {"stage": a.stage, "K": K, "props": {}}; rows = []
 for prop in PROPS:
     DATA[prop] = load(prop); pop = DATA[prop][3]
@@ -130,6 +149,7 @@ for prop in PROPS:
         pooled={m: metrics(d, m) for m in models}, folds={k: {"n": len(x), **{m: metrics(x, m)["brier"] for m in models}} for k, x in d.groupby("fold")},
         brier_vs_B0={m: boot(d, m) for m in models if m != "B0"})
     del DATA[prop]
+if a.board: pd.concat(BOARD_ROWS, ignore_index=True).drop(columns=["pos", "n"]).to_csv(a.board_out, index=False)
 if a.rows: pd.concat(rows, ignore_index=True).to_parquet(a.rows)
 Path(a.out).write_text(json.dumps(rep, indent=2, default=float))
 for prop, r in rep["props"].items():

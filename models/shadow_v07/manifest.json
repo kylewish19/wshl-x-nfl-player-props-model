@@ -1,0 +1,58 @@
+{
+  "scikit_learn": "1.9.1",
+  "completed_2026_games": 225,
+  "props": {
+    "rec_yds": {
+      "version": "0.7.0-participation-shadow",
+      "status": "shadow_only",
+      "cutoff_exclusive": [
+        2026,
+        17
+      ],
+      "point_rows": 23908,
+      "participation_zero_rows": 2074,
+      "calibration_rows": 12842,
+      "hazard_rows": 15564,
+      "algorithm": "elastic_net",
+      "feature_set": "baseline",
+      "calibration_years": [
+        2023,
+        2024,
+        2025
+      ],
+      "latest_row": [
+        2026,
+        16
+      ],
+      "file": "rec_yds.joblib",
+      "bytes": 235114,
+      "sha256": "7c66b7709adbdbe81555f7a934369aa32366ae834500a3b79cd2bce9abbe4a3a"
+    },
+    "rb_rush_yds": {
+      "version": "0.7.0-participation-shadow",
+      "status": "shadow_only",
+      "cutoff_exclusive": [
+        2026,
+        17
+      ],
+      "point_rows": 9396,
+      "participation_zero_rows": 717,
+      "calibration_rows": 4988,
+      "hazard_rows": 6589,
+      "algorithm": "elastic_net",
+      "feature_set": "baseline",
+      "calibration_years": [
+        2023,
+        2024,
+        2025
+      ],
+      "latest_row": [
+        2026,
+        16
+      ],
+      "file": "rb_rush_yds.joblib",
+      "bytes": 129002,
+      "sha256": "60b8290a55f75a6d72f69be498ef063fa8613230b08b94ec46c9c5bab9a1ea0c"
+    }
+  }
+}
