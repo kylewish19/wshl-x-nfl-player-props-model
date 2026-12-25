@@ -1,0 +1,10 @@
+source,week,team,player_display_name,prop,line,pick,status,actual,grade,v05_grade,units,v05_units,evidence
+sunday_early_player_diagnostic.csv,13,CHI,Daniel Hardy,sack_yes,0.5,YES,PASS,0.0,LOSS,N/A,-1.0,,"independent PBP sack attribution by GSIS ID; confirmed snaps, all team sacks credited"
+sunday_early_player_diagnostic.csv,13,TEN,Calvin Ridley,rec_yds,15.5,OVER,BET,0.0,LOSS,LOSS,-1.0,-1.0,independent completed-pass receiving yards by GSIS ID; confirmed snaps and complete attribution
+sunday_early_player_diagnostic.csv,13,WAS,K'Lavon Chaisson,sack_yes,0.5,YES,PASS,0.0,LOSS,N/A,-1.0,,"independent PBP sack attribution by GSIS ID; confirmed snaps, all team sacks credited"
+sunday_early_player_diagnostic.csv,13,TEN,John Franklin-Myers,sack_yes,0.5,YES,PASS,,UNRESOLVED,N/A,,,participation not confirmed
+prior_unresolved_followup.csv,12,DAL,Ryan Flournoy,rec_yds,30.5,OVER,BET,0.0,LOSS,WIN,-1.0,0.8849557522123894,independent completed-pass receiving yards by GSIS ID; confirmed snaps and complete attribution
+prior_unresolved_followup.csv,12,DAL,James Houston,sack_yes,0.5,YES,PASS,0.0,LOSS,N/A,-1.0,,"independent PBP sack attribution by GSIS ID; confirmed snaps, all team sacks credited"
+prior_unresolved_followup.csv,12,DAL,Von Miller,sack_yes,0.5,YES,PASS,0.0,LOSS,N/A,-1.0,,"independent PBP sack attribution by GSIS ID; confirmed snaps, all team sacks credited"
+prior_unresolved_followup.csv,12,DAL,Elijah Garcia,sack_yes,0.5,YES,PASS,0.0,LOSS,N/A,-1.0,,"independent PBP sack attribution by GSIS ID; confirmed snaps, all team sacks credited"
+prior_unresolved_followup.csv,13,KC,R Mason Thomas,sack_yes,0.5,YES,PASS,0.0,LOSS,N/A,-1.0,,"independent PBP sack attribution by GSIS ID; confirmed snaps, all team sacks credited"
