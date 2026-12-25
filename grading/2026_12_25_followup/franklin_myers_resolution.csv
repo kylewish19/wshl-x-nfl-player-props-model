@@ -1,0 +1,2 @@
+source,season,week,team,player_display_name,prop,line,pick,status,original_grade,grade,units,gsis_id,evidence
+sunday_early_player_diagnostic.csv,2026,13,TEN,John Franklin-Myers,sack_yes,0.5,YES,PASS,UNRESOLVED,VOID,0.0,00-0034805,nflverse weekly roster status INA (inactive) for week 13; no snap-count row

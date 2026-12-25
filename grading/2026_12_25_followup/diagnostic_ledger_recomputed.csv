@@ -1,0 +1,18 @@
+slate,card,rows,wins,losses,pushes,voids,unresolved,hypothetical_units
+2026 W13 Sunday early,v0.3 all,119,56,62,0,1,0,7.1532
+2026 W13 Sunday early,v0.3 raw BET,56,27,29,0,0,0,-5.4199
+2026 W13 Sunday early,Top 10 unreviewed,10,5,5,0,0,0,-0.5752
+2026 W13 Sunday early,strict consensus,41,19,22,0,0,0,-5.1858
+2026 W13 Sunday early,raw outside consensus,15,8,7,0,0,0,-0.2341
+2026 W13 Sunday early,matched v0.3,67,37,30,0,0,0,2.8602
+2026 W13 Sunday early,matched v0.5,67,30,37,0,0,0,-10.3929
+2026 W13 Sunday early,game shadow all,21,12,9,0,0,0,1.4131
+2026 W13 Sunday early,game shadow raw,14,9,5,0,0,0,3.2814
+2026 W12 Thanksgiving,game shadow all,9,1,7,1,0,0,-6.359
+2026 W12 Thanksgiving,game shadow raw,6,1,5,0,0,0,-4.359
+2026 W12 Thanksgiving,v0.3 all,92,34,58,0,0,0,-5.3829
+2026 W12 Thanksgiving,v0.3 raw BET,39,15,24,0,0,0,-10.5571
+2026 W12 MNF,v0.3 all,31,16,15,0,0,0,17.5128
+2026 W12 MNF,v0.3 raw BET,11,6,5,0,0,0,0.3863
+2026 W13 TNF,v0.3 all,31,11,20,0,0,0,-10.1703
+2026 W13 TNF,v0.3 raw BET,14,8,6,0,0,0,1.0796

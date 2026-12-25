@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: wshlx-nfl-player-props
+Version: 0.3.0
+Summary: Leakage-tested NFL player prop modeling pipeline
+Requires-Python: >=3.11

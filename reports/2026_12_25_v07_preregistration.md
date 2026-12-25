@@ -33,3 +33,8 @@ pooled development, and (3) is not worse than B0 in the holdout. Otherwise it st
 Promotion to official is out of scope whatever the result: that needs real FanDuel lines logged pregame.
 Secondary, reported but not used to choose: log loss, CRPS, calibration by bucket, Over/Under hit rates.
 2024, 2025 and weeks 4-11 have been examined before in this project, and weeks 12-13 slates were graded.
+
+## Development decision (recorded before the holdout was run)
+C3 has the lowest pooled development Brier in all three markets, beats B0 in every fold and has a 95% interval
+below zero in each (QB passing only just: upper bound -0.0001). C3 goes to the week 12-16 holdout.
+Holdout point fits use rows through 2026 week 11; calibration residuals come from 2023-2025.
