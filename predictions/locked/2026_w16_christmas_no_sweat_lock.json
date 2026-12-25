@@ -1,0 +1,9 @@
+{
+  "locked_at_utc": "2026-12-25T20:03:51.977952+00:00",
+  "status": "tracking only; separate from Official, Top 10, Raw and shadow cards",
+  "rule": "10 of last 10 this season at a ladder number and model 90%+ = no sweat; other groups labelled",
+  "sha256": {
+    "2026_w16_christmas_no_sweat_legs.csv": "71ec3fd64c9c560d7f5a64d7914d8138ae02eb9836cfb05b03127d194013bda2",
+    "2026_w16_christmas_no_sweat_parlays.csv": "288d0a635bd9880665a15e46aa0e851395ca42e4d046bb526075d728ba5cd1ee"
+  }
+}
