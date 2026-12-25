@@ -12,7 +12,8 @@ from .participation import neighbour_tail, participation_zeros
 from .predict import build_prop_rows
 
 KEY = ["season", "week", "player_id"]
-USAGE = {"rec_yds": ("targets", 1.5), "rb_rush_yds": ("rushing_attempts", 2)}
+USAGE = {"rec_yds": ("targets", 1.5), "rb_rush_yds": ("rushing_attempts", 2),
+         "receptions": ("targets", 1.5), "te_rec_yds": ("targets", 1.5)}  # last two: add-on v0.2 card only
 HAZARD = ["r3vol", "lag", "unst", "ratio", "hist", "snap_l1", "snap_r3", "questionable", "limited", "dnp", "snap_drop"]
 
 

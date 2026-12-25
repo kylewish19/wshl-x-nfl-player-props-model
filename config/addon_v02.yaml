@@ -1,0 +1,15 @@
+version: 0.2.0-addon-shadow
+status: shadow_only
+models:
+  receptions:
+    target: receptions
+    positions: [WR, RB, FB, TE]
+    kind: regression
+    feature_set: baseline
+    algorithm: elastic_net
+  te_rec_yds:
+    target: receiving_yards
+    positions: [TE]
+    kind: regression
+    feature_set: baseline
+    algorithm: elastic_net

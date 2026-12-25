@@ -34,11 +34,13 @@ def participation_zeros(player_stats: pd.DataFrame, snap_counts: pd.DataFrame,
     return out.reset_index(drop=True)
 
 
-def neighbour_tail(point, line, cal_point, cal_resid, k=400, low=None, hazard=None, min_low=20):
+def neighbour_tail(point, line, cal_point, cal_resid, k=400, low=None, hazard=None, min_low=20,
+                   outcomes=False):
     """P(actual > line) from residuals of the k calibration rows with the nearest predicted value.
 
     With `low` (observed calibration flag) and `hazard` (pregame probability for the scored rows), the
-    neighbours are reweighted so their low-usage share equals the hazard.
+    neighbours are reweighted so their low-usage share equals the hazard. `outcomes` compares the neighbours'
+    own results with the line (for counts) instead of shifting their residuals onto this projection.
     """
     order = np.argsort(cal_point, kind="stable")
     cp, cr = np.asarray(cal_point)[order], np.asarray(cal_resid)[order]
@@ -52,5 +54,5 @@ def neighbour_tail(point, line, cal_point, cal_resid, k=400, low=None, hazard=No
             m = lo[near]; n = int(m.sum())
             if min_low <= n <= k - min_low:
                 w = np.where(m, hazard[i] / n, (1 - hazard[i]) / (k - n))
-        out[i] = np.average(p + cr[near] > t, weights=w)
+        out[i] = np.average((cp[near] if outcomes else p) + cr[near] > t + (1e-9 if outcomes else 0), weights=w)
     return out
