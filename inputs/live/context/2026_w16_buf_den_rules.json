@@ -1,0 +1,21 @@
+{
+  "written_before_model_output": true,
+  "sources": ["nflverse snaps/stats through Week 15", "Bills and Broncos final injury reports, Dec 24", "denver forecast: dry, 3-5 mph"],
+  "not_valid_until_confirmed_active": {"Greg Rousseau": "questionable, knee, missed last two games", "Malcolm Roach": "questionable, illness, did not practice"},
+  "fail_both_sides": [
+    {"player": "James Cook", "props": ["rec_yds"], "reason": "under 3 targets a game over last three"},
+    {"player": "Ty Johnson", "props": ["rec_yds"], "reason": "under 3 targets a game over last three"},
+    {"player": "Jonah Coleman", "props": ["rec_yds"], "reason": "receiving role moved to Harvey since Week 13"},
+    {"player": "Troy Franklin", "props": ["rec_yds"], "reason": "low, erratic targets (3, 1, 5)"},
+    {"player": "Keon Coleman", "props": ["rec_yds"], "reason": "benched Week 13, snap share swung 49% to 87%"},
+    {"player": "Ty Johnson", "props": ["rb_rush_yds"], "reason": "under 5 carries a game over last three"},
+    {"player": "Ray Davis", "props": ["rb_rush_yds"], "reason": "under 5 carries a game over last three"},
+    {"player": "RJ Harvey", "props": ["rb_rush_yds"], "reason": "4 carries a game since return; older games reflect a bigger rushing role"}
+  ],
+  "fail_one_side": [
+    {"player": "Jonah Coleman", "prop": "rb_rush_yds", "side": "OVER", "reason": "snap share fell 85% to 46% as Harvey returned; older games inflate the projection"},
+    {"player": "RJ Harvey", "prop": "rec_yds", "side": "UNDER", "reason": "18 targets in three games since return; older games understate the role"},
+    {"player": "Pat Bryant", "prop": "rec_yds", "side": "UNDER", "reason": "8, 6, 9 targets in last three; older games understate the role"},
+    {"player": "Courtland Sutton", "prop": "rec_yds", "side": "OVER", "reason": "role shrinking behind Bryant; 1 or 0 catches in three of last five"}
+  ]
+}
