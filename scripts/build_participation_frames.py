@@ -1,6 +1,10 @@
-import pandas as pd,numpy as np,time
+"""Build research frames from data/raw: frame_full (champion), A (champion history + zero games to score), B (zeros in history)."""
+import sys
+from pathlib import Path
+import pandas as pd,numpy as np
 from wshlx_nfl_props.features import build_feature_frame
 from wshlx_nfl_props.participation import participation_zeros
+OUT=Path(sys.argv[1]); OUT.mkdir(parents=True,exist_ok=True)
 R="data/raw/"; ps=pd.read_parquet(R+"player_stats.parquet"); sc=pd.read_parquet(R+"schedules.parquet")
 pb=pd.read_parquet(R+"pbp.parquet",columns=["season","week","season_type","posteam","defteam","pass_attempt","rush_attempt","sack","qb_hit"])
 z=participation_zeros(ps,pd.read_parquet(R+"snap_counts.parquet"),pd.read_parquet(R+"weekly_rosters.parquet"))
@@ -24,11 +28,13 @@ ctx=[c for c in B.columns if c.startswith("opp_allowed")]
 nx=nx.merge(B[B.participation_zero==1][["season","week","player_id","position_group_model"]+ctx],on=["season","week","player_id"],how="left",validate="one_to_one")
 for c in ["passing_yards","rushing_yards","receiving_yards","targets","rushing_attempts","passing_attempts"]: nx[c]=0.0
 A["participation_zero"]=0; A=pd.concat([A[A.season<2099],nx[nx.history_games.notna()]],ignore_index=True).drop(columns="o")
-A.to_parquet("/home/claude/cache/A.parquet"); B.to_parquet("/home/claude/cache/B.parquet"); print(A.shape,B.shape)
+A.to_parquet(OUT/"A.parquet"); B.to_parquet(OUT/"B.parquet"); print(A.shape,B.shape)
 # identity check against the champion frame
-F=pd.read_parquet("/home/claude/cache/frame_full.parquet"); k=["season","week","player_id"]
+d={p.stem:pd.read_parquet(p) for p in Path(R).glob("*.parquet")}
+F=fin(build_feature_frame(d["player_stats"],d["schedules"],d["pbp"],(3,5,8),auxiliary=d)); F.to_parquet(OUT/"frame_full.parquet"); k=["season","week","player_id"]
 from wshlx_nfl_props.features import model_feature_columns
 num,_=model_feature_columns(F[F.position.isin(["WR","RB","FB"])],"baseline"); num=[c for c in num if c not in k]
 m=F[F.position.isin(["WR","RB","FB"])][k+num].merge(A[A.participation_zero==0][k+[c for c in num if c in A]],on=k,suffixes=("","_a"))
 bad=[c for c in num if c not in k and (c not in A or not np.allclose(m[c].astype(float),m[c+"_a"].astype(float),equal_nan=True))]
 print("rows compared",len(m),"baseline features",len(num),"differing",bad)
+assert not bad, "baseline features differ from the champion frame"

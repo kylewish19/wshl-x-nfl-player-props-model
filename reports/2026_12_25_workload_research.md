@@ -50,6 +50,7 @@ v0.7 also somewhat under-rates Overs for the lowest receiving projections (32% p
 
 ## Using v0.7
 `models/shadow_v07/` (scikit-learn 1.9.1, checksums in manifest.json), trained through 225 games.
+Rebuild: `python scripts/build_participation_frames.py <cache>` then `python scripts/train_v07_shadow.py --cache <cache> --season 2026 --week 16 --through --out <dir>`.
 `python scripts/predict_v07_shadow.py <board.csv> --out <new file>`; refuses games that have kicked off and existing output files.
 Frozen trainer matched all 894 holdout probabilities and the pregame path matched 66 archived rows, both with zero gap.
 Log it beside v0.3 and v0.5 on the same rows. It does not touch Top 10, Raw, Official or consensus.
