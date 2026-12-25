@@ -1,0 +1,58 @@
+name: Live slate draft
+on:
+  push:
+    paths: ['inputs/live/requests/*.json']
+  workflow_dispatch:
+permissions: {contents: read, actions: read}
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12', cache: pip}
+      - run: pip install -q -r requirements.txt 'scikit-learn==1.9.1' && pip install -q -e .
+      - name: Read request
+        run: |
+          f=$(git diff --name-only --diff-filter=A HEAD~1 HEAD -- inputs/live/requests/ | head -1); test -n "$f"; echo "$f"; cat "$f"
+          python -c "import json,sys; r=json.load(open(sys.argv[1])); print('SLATE='+r['slate']); print('PROPS='+r['props_board']); print('GAMES='+r.get('game_board','')); print('SMOKE='+str(r.get('smoke',False)).lower())" "$f" >> "$GITHUB_ENV"
+      - name: Restore pinned models and audited 2026 data
+        env: {GH_TOKEN: '${{ secrets.GITHUB_TOKEN }}'}
+        run: |
+          get() { gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$1/zip" > /tmp/a.zip; mkdir -p "$2"; unzip -oq /tmp/a.zip -d "$2"; }
+          for id in $(python -c "import json; m=json.load(open('reports/2026_12_25_live_manifest.json')); print(m['official']['artifact_id'],m['shadow']['artifact_id'],m['game_markets']['artifact_id'])"); do get "$id" /tmp/m; done
+          find /tmp/m -name '*.joblib' | head -40
+          for r in official challenger_v05 game_markets_w13_tnf_shadow; do p=$(find /tmp/m -type d -name "$r" | head -1); test -n "$p"; mkdir -p "models/$r"; cp -r "$p/." "models/$r/"; done
+          get 17857975459 data/snapshot_2026
+          for i in 1 2 3; do python scripts/update_data.py && break; done
+          python - <<'PY'
+          import json, pandas as pd
+          from pathlib import Path
+          a = json.loads(Path("grading/2026_12_25_catchup/data_audit.json").read_text())
+          for n, m in a["source_tables"].items():
+              f = Path("data/raw") / f"{n}.parquet"; new = pd.read_parquet(next(Path("data/snapshot_2026").rglob(f"{n}.parquet"))); old = pd.read_parquet(f)
+              if m["rows_2026"] != m["rows"] and n != "schedules":
+                  assert len(new) == m["rows_2026"], n; new = pd.concat([old[old.season.ne(2026)], new], ignore_index=True)
+              assert n == "schedules" or len(new) == m["rows"], (n, len(new), m["rows"]); new.to_parquet(f, index=False)
+          print("audited snapshot restored")
+          PY
+      - name: Player props
+        run: python -W ignore scripts/run_live_slate.py "$PROPS" --outdir "out/$SLATE"
+      - name: Game shadow
+        if: env.GAMES != ''
+        run: |
+          python -W ignore scripts/predict_game_markets.py "$GAMES" --out "out/$SLATE/game_shadow.csv" --model-root models/game_markets_w13_tnf_shadow
+          python - <<'PY'
+          import os, pandas as pd
+          p = f"out/{os.environ['SLATE']}/game_shadow.csv"; x = pd.read_csv(p); i = x.home_spread.mod(1).eq(0); j = x.total_line.mod(1).eq(0)
+          x["review_note"] = ""; x.loc[i, "spread_status"] = "PASS"; x.loc[i, "review_note"] = "integer spread: push-aware calibration not validated"; x.loc[j, "total_status"] = "PASS"; x.to_csv(p, index=False)
+          PY
+      - name: Print draft
+        run: |
+          if [ "$SMOKE" = true ]; then python -c "import pandas as pd,os; x=pd.read_csv('out/'+os.environ['SLATE']+'/predictions.csv'); print('SMOKE rows',len(x),'columns',list(x.columns)); print(x.groupby('prop').v05_point.apply(lambda s:s.notna().sum()))"
+          else for f in predictions excluded game_shadow; do [ -f "out/$SLATE/$f.csv" ] && { echo "BEGIN_$f"; cat "out/$SLATE/$f.csv"; echo "END_$f"; }; done; echo BEGIN_provenance; cat "out/$SLATE/provenance.json"; echo; echo END_provenance; fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: 'live-${{ env.SLATE }}', path: out/, retention-days: 90}

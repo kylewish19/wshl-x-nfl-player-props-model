@@ -1,0 +1,16 @@
+season,week,team,player_display_name,prop,line,opponent,sportsbook,observed_at_utc,over_odds,under_odds,yes_odds,away_team,home_team
+2026,16,LAR,Matthew Stafford,qb_pass_yds,200.5,SEA,FanDuel,2026-12-25T18:12:16Z,-110.0,-110.0,,LAR,SEA
+2026,16,SEA,Sam Darnold,qb_pass_yds,200.5,LAR,FanDuel,2026-12-25T18:12:16Z,-110.0,-110.0,,LAR,SEA
+2026,16,LAR,Matthew Stafford,qb_pass_tds,1.5,SEA,FanDuel,2026-12-25T18:12:16Z,-110.0,-110.0,,LAR,SEA
+2026,16,SEA,Sam Darnold,qb_pass_tds,1.5,LAR,FanDuel,2026-12-25T18:12:16Z,-110.0,-110.0,,LAR,SEA
+2026,16,LAR,Matthew Stafford,qb_rush_yds,5.5,SEA,FanDuel,2026-12-25T18:12:16Z,-110.0,-110.0,,LAR,SEA
+2026,16,SEA,Sam Darnold,qb_rush_yds,5.5,LAR,FanDuel,2026-12-25T18:12:16Z,-110.0,-110.0,,LAR,SEA
+2026,16,LAR,Blake Corum,rb_rush_yds,40.5,SEA,FanDuel,2026-12-25T18:12:16Z,-110.0,-110.0,,LAR,SEA
+2026,16,SEA,Zach Charbonnet,rb_rush_yds,40.5,LAR,FanDuel,2026-12-25T18:12:16Z,-110.0,-110.0,,LAR,SEA
+2026,16,SEA,Jaxon Smith-Njigba,rec_yds,40.5,LAR,FanDuel,2026-12-25T18:12:16Z,-110.0,-110.0,,LAR,SEA
+2026,16,SEA,Cooper Kupp,rec_yds,40.5,LAR,FanDuel,2026-12-25T18:12:16Z,-110.0,-110.0,,LAR,SEA
+2026,16,LAR,Konata Mumpfield,rec_yds,40.5,SEA,FanDuel,2026-12-25T18:12:16Z,-110.0,-110.0,,LAR,SEA
+2026,16,LAR,Myles Garrett,sack_yes,0.5,SEA,FanDuel,2026-12-25T18:12:16Z,,,300.0,LAR,SEA
+2026,16,SEA,Byron Murphy II,sack_yes,0.5,LAR,FanDuel,2026-12-25T18:12:16Z,,,300.0,LAR,SEA
+2026,16,SEA,Uchenna Nwosu,sack_yes,0.5,LAR,FanDuel,2026-12-25T18:12:16Z,,,300.0,LAR,SEA
+2026,16,LAR,Nobody Real,qb_pass_yds,200.5,SEA,FanDuel,2026-12-25T18:12:16Z,-110.0,-110.0,,LAR,SEA
