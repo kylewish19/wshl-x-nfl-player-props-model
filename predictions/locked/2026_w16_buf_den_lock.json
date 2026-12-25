@@ -1,0 +1,48 @@
+{
+  "locked_at_utc": "2026-12-25T19:12:24.145213+00:00",
+  "kickoff_utc": "2026-12-25T21:30:00Z",
+  "prices_observed_utc": [
+    "2026-12-25T18:06:57Z",
+    "2026-12-25T18:10:17Z"
+  ],
+  "run_id": 51833090990,
+  "artifact_id": 17866938972,
+  "models": {
+    "status": "ready_for_reviewed_drafts",
+    "training_cutoff": "2026-12-25T05:00:00Z",
+    "completed_games": 225,
+    "scikit_learn": "1.9.1",
+    "run_id": 51809764106,
+    "official": {
+      "version": "0.3.0",
+      "artifact_id": 17858153140,
+      "model_root": "models/official"
+    },
+    "shadow": {
+      "version": "0.5.0-shadow",
+      "artifact_id": 17858535716,
+      "model_root": "models/challenger_v05"
+    },
+    "game_markets": {
+      "artifact_id": 17857733018,
+      "model_root": "models/game_markets_w13_tnf_shadow"
+    },
+    "raw_snapshot_2026_artifact_id": 17857975459
+  },
+  "notes": [
+    "Official = v0.3 raw, valid player, context approved, positive EV, v0.5 agreement",
+    "Allen U41.5 and Nix O8.5 rushing removed by a recent-form check added after output and applied to all 16 raw picks",
+    "v0.7, add-on and game markets are shadow only",
+    "Rousseau and Roach unconfirmed at lock; neither is on a bet card"
+  ],
+  "sha256": {
+    "2026_w16_buf_den_official_card.csv": "af45e31fb212952b4a64ae2283615a2af6ea364090880a96dadcee92887aaa8d",
+    "2026_w16_buf_den_top10_accuracy.csv": "47020709d5013b59a97b4b1566b3174b5266a109141eebd5ba556cbce7a4ef8d",
+    "2026_w16_buf_den_raw_bets.csv": "bad7eeb42616cb15e6108e17cab97b6eda38dcec0e5e178b57eecbd6b22fd11f",
+    "2026_w16_buf_den_strict_consensus.csv": "00ebdb8c87841de2c8d18e4725fe36ebcfb863025f309d70ec4399c1081eba49",
+    "2026_w16_buf_den_v07_shadow.csv": "7d9093a6200d4bc216f90640a95e69e7ce1d0ccf8beb9db1f842ceb73dd7bc19",
+    "2026_w16_buf_den_addon_shadow_card.csv": "11d110fe9dc19fd49bf5fb9735e80b7effe14e4ca5cdd0ad7272e88597c588f8",
+    "2026_w16_buf_den_game_shadow.csv": "e28b941696cb34a88f9e08d1b88110e1fba695618356fff8560e93b47635d635",
+    "2026_w16_buf_den_context_review.csv": "97a914c0dd86c79d8750975deea1d95125ee8145051f62ef8405ec7d5a5f4f30"
+  }
+}
