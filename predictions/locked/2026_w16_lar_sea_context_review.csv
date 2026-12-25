@@ -1,0 +1,31 @@
+season,week,team,player_display_name,prop,line,validity_ok,context_ok,context_reason,last5,side_hits_last5
+2026,16,LAR,Matthew Stafford,qb_pass_yds,197.5,True,False,known data defect: v0.3 has no schedule or injury inputs for Rams rows,249 140 126 236 180,2
+2026,16,SEA,Sam Darnold,qb_pass_yds,227.5,True,True,role and availability checked; no written rule fails it,188 211 137 234 221,4
+2026,16,LAR,Matthew Stafford,qb_pass_tds,0.5,True,False,known data defect: v0.3 has no schedule or injury inputs for Rams rows,3 0 1 0 2,3
+2026,16,SEA,Sam Darnold,qb_pass_tds,1.5,True,True,role and availability checked; no written rule fails it,2 2 0 5 2,1
+2026,16,SEA,Rashid Shaheed,rec_yds,16.5,True,False,under 3 targets a game over last three,8 0 22 17 0,2
+2026,16,LAR,Konata Mumpfield,rec_yds,42.5,True,False,recent-form conflict: this side cleared the line in 1 of last 5,81 69 33 47 45,1
+2026,16,SEA,Cooper Kupp,rec_yds,20.5,True,False,"low, erratic targets (1, 1, 7)",34 38 12 2 46,3
+2026,16,LAR,CJ Daniels,rec_yds,5.5,True,False,under 3 targets a game over last three,22 0 20 12,3
+2026,16,LAR,Blake Corum,rec_yds,10.5,True,True,role and availability checked; no written rule fails it,19 21 3 18 5,3
+2026,16,LAR,Kyren Williams,rec_yds,14.5,True,False,under 3 targets a game over last three,9 19 1 0 15,3
+2026,16,SEA,Tory Horton,rec_yds,4.5,True,False,under 3 targets a game over last three,0 26 22 0 9,3
+2026,16,LAR,Xavier Smith,rec_yds,3.5,True,False,under 3 targets a game over last three,40 4 0 12 3,3
+2026,16,SEA,Emanuel Wilson,rec_yds,12.5,True,False,"role unverified: Charbonnet out, reports conflict on whether Wilson or Mixon leads",0 15 15 0 37,2
+2026,16,LAR,Tutu Atwell,rec_yds,10.5,True,False,under 3 targets a game over last three,16 31 11 48 0,4
+2026,16,SEA,Jaxon Smith-Njigba,rec_yds,97.5,True,True,role and availability checked; no written rule fails it,171 138 32 171 65,2
+2026,16,LAR,Matthew Stafford,qb_rush_yds,0.5,True,False,under 3 carries a game; result turns on kneel-downs,-2 0 12 -4 -2,1
+2026,16,SEA,Sam Darnold,qb_rush_yds,5.5,True,False,under 3 carries a game; result turns on kneel-downs,20 26 8 0 -1,3
+2026,16,LAR,Kyren Williams,rb_rush_yds,20.5,True,False,"4, 6, 6 carries in last three after 12-15 earlier; older games inflate the projection",23 46 14 35 34,4
+2026,16,SEA,Emanuel Wilson,rb_rush_yds,48.5,True,False,"role unverified: Charbonnet out, reports conflict on whether Wilson or Mixon leads",52 100 87 72 49,5
+2026,16,LAR,Blake Corum,rb_rush_yds,73.5,True,True,role and availability checked; no written rule fails it,100 184 107 93 149,5
+2026,16,LAR,Myles Garrett,sack_yes,0.5,False,False,"questionable, knee, limited",3.0 0.0 0.0 0.0 2.0,2
+2026,16,SEA,Uchenna Nwosu,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 0.0 0.0 1.0,1
+2026,16,SEA,DeMarcus Lawrence,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,1.0 1.0 0.0 0.0 0.0,2
+2026,16,LAR,Aaron Donald,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,1.5 0.0 0.0 0.0 0.0,1
+2026,16,SEA,Leonard Williams,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 0.0 1.0 0.0,1
+2026,16,LAR,Braden Fiske,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,1.0 0.0 0.0 0.0 1.0,2
+2026,16,SEA,Byron Murphy II,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,1.0 0.0 1.0 1.0 2.0,4
+2026,16,LAR,Kobie Turner,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 0.0 0.0 0.0,0
+2026,16,SEA,Derick Hall,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 1.0 1.0 0.0 0.0,2
+2026,16,SEA,Ernest Jones,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 0.0 0.0 0.0,0

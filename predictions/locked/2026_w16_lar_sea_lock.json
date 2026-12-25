@@ -1,0 +1,47 @@
+{
+  "locked_at_utc": "2026-12-25T19:31:09.453637+00:00",
+  "kickoff_utc": "2026-12-26T01:15:00+00:00",
+  "prices_observed_utc": [
+    "2026-12-25T19:15:59Z",
+    "2026-12-25T19:19:21Z"
+  ],
+  "run_id": 51835576466,
+  "artifact_id": 17868086999,
+  "models": {
+    "status": "ready_for_reviewed_drafts",
+    "training_cutoff": "2026-12-25T05:00:00Z",
+    "completed_games": 225,
+    "scikit_learn": "1.9.1",
+    "run_id": 51809764106,
+    "official": {
+      "version": "0.3.0",
+      "artifact_id": 17858153140,
+      "model_root": "models/official"
+    },
+    "shadow": {
+      "version": "0.5.0-shadow",
+      "artifact_id": 17858535716,
+      "model_root": "models/challenger_v05"
+    },
+    "game_markets": {
+      "artifact_id": 17857733018,
+      "model_root": "models/game_markets_w13_tnf_shadow"
+    },
+    "raw_snapshot_2026_artifact_id": 17857975459
+  },
+  "notes": [
+    "Official = v0.3 raw, valid player, context approved, positive EV, v0.5 agreement; all rules written before output",
+    "Garrett unconfirmed at lock; not on a bet card",
+    "v0.7, add-on and game markets are shadow only"
+  ],
+  "sha256": {
+    "2026_w16_lar_sea_official_card.csv": "863ffafd5784fb8a7b4a1a5cf46446bae470466907a5501586a10c1a6cbe6ae2",
+    "2026_w16_lar_sea_top10_accuracy.csv": "baca9627e01a82136b9b09c718fa0253a78ef892804adcc25fafb395ebd53183",
+    "2026_w16_lar_sea_raw_bets.csv": "90c76bb594bbcdc73d5c11bf0b6e58fc1d8e8f2c97841c1531e73a0520660b37",
+    "2026_w16_lar_sea_strict_consensus.csv": "193a96958a2872debaca0778a35b421a6f8e20d354c6b0c4b2a3050f63612610",
+    "2026_w16_lar_sea_v07_shadow.csv": "b252f1e81ea29b15cd446f5f1499c1c5300b4daddb5fb35e73ff76dc11b7eb9b",
+    "2026_w16_lar_sea_addon_shadow_card.csv": "ac7e06c7a10f3da0306103a8d176e3c727ae8dddc953b7915376891aa0e1fc5d",
+    "2026_w16_lar_sea_game_shadow.csv": "50cb7c5f7506ac71083df827ee753ac199dcbb6c1bb15c87ad8d8dcc62220dfa",
+    "2026_w16_lar_sea_context_review.csv": "8f3c2b6757d094006338c32fb3d0e95c18e3dbdadde82a93ebb11b5e608f9d93"
+  }
+}

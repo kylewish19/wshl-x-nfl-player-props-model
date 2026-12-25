@@ -1,0 +1,27 @@
+season,week,team,player_display_name,prop,line,opponent,sportsbook,observed_at_utc,over_odds,under_odds,yes_odds,away_team,home_team,reason
+2026,16,LAR,Tutu Atwell,receptions,1.5,SEA,FanDuel,2026-12-25T19:16:31Z,194.0,-270.0,,LAR,SEA,"add-on market, scored separately"
+2026,16,SEA,Emanuel Wilson,receptions,2.5,LAR,FanDuel,2026-12-25T19:16:31Z,130.0,-174.0,,LAR,SEA,"add-on market, scored separately"
+2026,16,SEA,Joe Mixon,receptions,1.5,LAR,FanDuel,2026-12-25T19:16:31Z,124.0,-166.0,,LAR,SEA,"add-on market, scored separately"
+2026,16,LAR,Blake Corum,receptions,1.5,SEA,FanDuel,2026-12-25T19:16:31Z,-128.0,-104.0,,LAR,SEA,"add-on market, scored separately"
+2026,16,LAR,Xavier Smith,receptions,0.5,SEA,FanDuel,2026-12-25T19:16:31Z,-130.0,-102.0,,LAR,SEA,"add-on market, scored separately"
+2026,16,LAR,CJ Daniels,receptions,0.5,SEA,FanDuel,2026-12-25T19:16:47Z,-188.0,140.0,,LAR,SEA,"add-on market, scored separately"
+2026,16,SEA,Tory Horton,receptions,0.5,LAR,FanDuel,2026-12-25T19:16:47Z,-130.0,-102.0,,LAR,SEA,"add-on market, scored separately"
+2026,16,LAR,Kyren Williams,receptions,2.5,SEA,FanDuel,2026-12-25T19:16:47Z,-106.0,-125.0,,LAR,SEA,"add-on market, scored separately"
+2026,16,LAR,Max Klare,receptions,1.5,SEA,FanDuel,2026-12-25T19:16:47Z,154.0,-210.0,,LAR,SEA,"add-on market, scored separately"
+2026,16,SEA,AJ Barner,receptions,2.5,LAR,FanDuel,2026-12-25T19:16:47Z,-102.0,-130.0,,LAR,SEA,"add-on market, scored separately"
+2026,16,LAR,Colby Parkinson,receptions,3.5,SEA,FanDuel,2026-12-25T19:17:03Z,-154.0,116.0,,LAR,SEA,"add-on market, scored separately"
+2026,16,SEA,Rashid Shaheed,receptions,1.5,LAR,FanDuel,2026-12-25T19:17:03Z,-138.0,104.0,,LAR,SEA,"add-on market, scored separately"
+2026,16,SEA,Cooper Kupp,receptions,2.5,LAR,FanDuel,2026-12-25T19:17:03Z,110.0,-146.0,,LAR,SEA,"add-on market, scored separately"
+2026,16,LAR,Tyler Higbee,receptions,2.5,SEA,FanDuel,2026-12-25T19:17:03Z,-154.0,116.0,,LAR,SEA,"add-on market, scored separately"
+2026,16,LAR,Konata Mumpfield,receptions,3.5,SEA,FanDuel,2026-12-25T19:17:03Z,-114.0,-114.0,,LAR,SEA,"add-on market, scored separately"
+2026,16,SEA,Jaxon Smith-Njigba,receptions,6.5,LAR,FanDuel,2026-12-25T19:17:21Z,-138.0,104.0,,LAR,SEA,"add-on market, scored separately"
+2026,16,LAR,Tyler Higbee,te_rec_yds,26.5,SEA,FanDuel,2026-12-25T19:17:52Z,-113.0,-113.0,,LAR,SEA,"add-on market, scored separately"
+2026,16,LAR,Colby Parkinson,te_rec_yds,30.5,SEA,FanDuel,2026-12-25T19:17:52Z,-113.0,-113.0,,LAR,SEA,"add-on market, scored separately"
+2026,16,SEA,AJ Barner,te_rec_yds,18.5,LAR,FanDuel,2026-12-25T19:17:52Z,-113.0,-113.0,,LAR,SEA,"add-on market, scored separately"
+2026,16,LAR,Max Klare,te_rec_yds,11.5,SEA,FanDuel,2026-12-25T19:18:06Z,-113.0,-113.0,,LAR,SEA,"add-on market, scored separately"
+2026,16,SEA,Joe Mixon,rec_yds,4.5,LAR,FanDuel,2026-12-25T19:18:30Z,-113.0,-113.0,,LAR,SEA,roster status DEV
+2026,16,SEA,Joe Mixon,rb_rush_yds,25.5,LAR,FanDuel,2026-12-25T19:18:56Z,-113.0,-113.0,,LAR,SEA,roster status DEV
+2026,16,LAR,Byron Young,sack_yes,0.5,SEA,FanDuel,2026-12-25T19:19:21Z,,,152.0,LAR,SEA,name shared by two players in history
+2026,16,LAR,Quentin Lake,sack_yes,0.5,SEA,FanDuel,2026-12-25T19:19:21Z,,,550.0,LAR,SEA,latest team or position mismatch
+2026,16,SEA,Devon Witherspoon,sack_yes,0.5,LAR,FanDuel,2026-12-25T19:19:21Z,,,550.0,LAR,SEA,latest team or position mismatch
+2026,16,LAR,Trent McDuffie,sack_yes,0.5,SEA,FanDuel,2026-12-25T19:19:21Z,,,800.0,LAR,SEA,latest team or position mismatch
