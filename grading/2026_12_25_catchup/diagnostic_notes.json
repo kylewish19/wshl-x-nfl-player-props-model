@@ -1,0 +1,335 @@
+{
+  "status": "diagnostic_only_no_official_record_change",
+  "official_picks_added": 0,
+  "recorded_prices_warning": "Hypothetical one-unit results at archived draft prices, including default -113 rows not independently verified against screenshots; not actual profit or confirmed FanDuel settlement.",
+  "sack_rule_warning": "Historical model convention is any positive sack; fractional sacks and absent participation are flagged; do not infer inactive player losses.",
+  "raw_prop_losses": [
+    {
+      "player_display_name": "Shedeur Sanders",
+      "team": "CLE",
+      "prop": "qb_pass_yds",
+      "line": 178.5,
+      "pick": "UNDER",
+      "model_probability": 0.8989845002672368,
+      "model_point": 80.69652632879775,
+      "actual": 209.0,
+      "participation_confirmed": true
+    },
+    {
+      "player_display_name": "Jerry Jeudy",
+      "team": "CLE",
+      "prop": "rec_yds",
+      "line": 18.5,
+      "pick": "OVER",
+      "model_probability": 0.8595112684569554,
+      "model_point": 38.70393816775504,
+      "actual": 12.0,
+      "participation_confirmed": true
+    },
+    {
+      "player_display_name": "Drake London",
+      "team": "ATL",
+      "prop": "rec_yds",
+      "line": 82.5,
+      "pick": "UNDER",
+      "model_probability": 0.7633192297729039,
+      "model_point": 73.00349178064593,
+      "actual": 88.0,
+      "participation_confirmed": true
+    },
+    {
+      "player_display_name": "Rachaad White",
+      "team": "WAS",
+      "prop": "rb_rush_yds",
+      "line": 9.5,
+      "pick": "OVER",
+      "model_probability": 0.7548401131172504,
+      "model_point": 23.25016637000701,
+      "actual": 0.0,
+      "participation_confirmed": true
+    },
+    {
+      "player_display_name": "Bijan Robinson",
+      "team": "ATL",
+      "prop": "rec_yds",
+      "line": 32.5,
+      "pick": "UNDER",
+      "model_probability": 0.7329246179086435,
+      "model_point": 25.80900459493469,
+      "actual": 74.0,
+      "participation_confirmed": true
+    },
+    {
+      "player_display_name": "Tony Pollard",
+      "team": "TEN",
+      "prop": "rb_rush_yds",
+      "line": 79.5,
+      "pick": "UNDER",
+      "model_probability": 0.6971938220578638,
+      "model_point": 74.24603739303781,
+      "actual": 105.0,
+      "participation_confirmed": true
+    },
+    {
+      "player_display_name": "Bucky Irving",
+      "team": "TB",
+      "prop": "rec_yds",
+      "line": 18.5,
+      "pick": "UNDER",
+      "model_probability": 0.6947586564199983,
+      "model_point": 14.570703325087722,
+      "actual": 33.0,
+      "participation_confirmed": true
+    },
+    {
+      "player_display_name": "Denzel Boston",
+      "team": "CLE",
+      "prop": "rec_yds",
+      "line": 32.5,
+      "pick": "OVER",
+      "model_probability": 0.6867282618081341,
+      "model_point": 42.51877512298232,
+      "actual": 19.0,
+      "participation_confirmed": true
+    },
+    {
+      "player_display_name": "D'Andre Swift",
+      "team": "CHI",
+      "prop": "rec_yds",
+      "line": 15.5,
+      "pick": "OVER",
+      "model_probability": 0.6822381486918229,
+      "model_point": 25.279941047950537,
+      "actual": 0.0,
+      "participation_confirmed": true
+    },
+    {
+      "player_display_name": "Trevor Lawrence",
+      "team": "JAX",
+      "prop": "qb_rush_yds",
+      "line": 11.5,
+      "pick": "UNDER",
+      "model_probability": 0.6729021913415286,
+      "model_point": 8.588482340713512,
+      "actual": 46.0,
+      "participation_confirmed": true
+    },
+    {
+      "player_display_name": "Jayden Daniels",
+      "team": "WAS",
+      "prop": "qb_pass_yds",
+      "line": 187.5,
+      "pick": "OVER",
+      "model_probability": 0.672367717797969,
+      "model_point": 228.81407554297238,
+      "actual": 0.0,
+      "participation_confirmed": true
+    },
+    {
+      "player_display_name": "Stefon Diggs",
+      "team": "WAS",
+      "prop": "rec_yds",
+      "line": 46.5,
+      "pick": "OVER",
+      "model_probability": 0.6717036525343235,
+      "model_point": 55.81373962849197,
+      "actual": 30.0,
+      "participation_confirmed": true
+    },
+    {
+      "player_display_name": "D'Andre Swift",
+      "team": "CHI",
+      "prop": "rb_rush_yds",
+      "line": 45.5,
+      "pick": "OVER",
+      "model_probability": 0.666521644550794,
+      "model_point": 55.08826703274261,
+      "actual": 35.0,
+      "participation_confirmed": true
+    },
+    {
+      "player_display_name": "Jahmyr Gibbs",
+      "team": "DET",
+      "prop": "rb_rush_yds",
+      "line": 103.5,
+      "pick": "OVER",
+      "model_probability": 0.664998912334131,
+      "model_point": 113.02248961303576,
+      "actual": 34.0,
+      "participation_confirmed": true
+    },
+    {
+      "player_display_name": "Shedeur Sanders",
+      "team": "CLE",
+      "prop": "qb_pass_tds",
+      "line": 0.5,
+      "pick": "UNDER",
+      "model_probability": 0.6616679064434654,
+      "model_point": 0.41299150081262764,
+      "actual": 2.0,
+      "participation_confirmed": true
+    },
+    {
+      "player_display_name": "Tre Harris",
+      "team": "LAC",
+      "prop": "rec_yds",
+      "line": 33.5,
+      "pick": "OVER",
+      "model_probability": 0.6554701666522753,
+      "model_point": 42.21160803513493,
+      "actual": 9.0,
+      "participation_confirmed": true
+    },
+    {
+      "player_display_name": "Trevor Lawrence",
+      "team": "JAX",
+      "prop": "qb_pass_yds",
+      "line": 221.5,
+      "pick": "OVER",
+      "model_probability": 0.6392303580972741,
+      "model_point": 257.1624453905602,
+      "actual": 149.0,
+      "participation_confirmed": true
+    },
+    {
+      "player_display_name": "Ameer Abdullah",
+      "team": "JAX",
+      "prop": "rb_rush_yds",
+      "line": 27.5,
+      "pick": "UNDER",
+      "model_probability": 0.6358494670437242,
+      "model_point": 25.882704036823874,
+      "actual": 51.0,
+      "participation_confirmed": true
+    },
+    {
+      "player_display_name": "Jakobi Meyers",
+      "team": "JAX",
+      "prop": "rec_yds",
+      "line": 54.5,
+      "pick": "UNDER",
+      "model_probability": 0.6347465676539159,
+      "model_point": 53.47291907848643,
+      "actual": 83.0,
+      "participation_confirmed": true
+    },
+    {
+      "player_display_name": "Cam Ward",
+      "team": "TEN",
+      "prop": "qb_rush_yds",
+      "line": 15.5,
+      "pick": "OVER",
+      "model_probability": 0.6344200962052379,
+      "model_point": 21.021776045404916,
+      "actual": 7.0,
+      "participation_confirmed": true
+    },
+    {
+      "player_display_name": "Elic Ayomanor",
+      "team": "TEN",
+      "prop": "rec_yds",
+      "line": 25.5,
+      "pick": "OVER",
+      "model_probability": 0.6327605560832398,
+      "model_point": 33.25780715881111,
+      "actual": 24.0,
+      "participation_confirmed": true
+    },
+    {
+      "player_display_name": "Rachaad White",
+      "team": "WAS",
+      "prop": "rec_yds",
+      "line": 4.5,
+      "pick": "OVER",
+      "model_probability": 0.6243847681547362,
+      "model_point": 11.863022014671643,
+      "actual": 0.0,
+      "participation_confirmed": true
+    },
+    {
+      "player_display_name": "Ladd McConkey",
+      "team": "LAC",
+      "prop": "rec_yds",
+      "line": 41.5,
+      "pick": "UNDER",
+      "model_probability": 0.6238666781797773,
+      "model_point": 40.91586799749576,
+      "actual": 112.0,
+      "participation_confirmed": true
+    },
+    {
+      "player_display_name": "Justin Herbert",
+      "team": "LAC",
+      "prop": "qb_rush_yds",
+      "line": 23.5,
+      "pick": "OVER",
+      "model_probability": 0.6167824692677712,
+      "model_point": 28.566499822598338,
+      "actual": 14.0,
+      "participation_confirmed": true
+    },
+    {
+      "player_display_name": "Justin Herbert",
+      "team": "LAC",
+      "prop": "qb_pass_yds",
+      "line": 185.5,
+      "pick": "UNDER",
+      "model_probability": 0.6076964190272581,
+      "model_point": 168.5712816953142,
+      "actual": 189.0,
+      "participation_confirmed": true
+    },
+    {
+      "player_display_name": "Xavier Restrepo",
+      "team": "TEN",
+      "prop": "rec_yds",
+      "line": 12.5,
+      "pick": "UNDER",
+      "model_probability": 0.5977894827735084,
+      "model_point": 12.828520014050929,
+      "actual": 49.0,
+      "participation_confirmed": true
+    },
+    {
+      "player_display_name": "Ameer Abdullah",
+      "team": "JAX",
+      "prop": "rec_yds",
+      "line": 6.5,
+      "pick": "UNDER",
+      "model_probability": 0.592349538036439,
+      "model_point": 6.982069448395425,
+      "actual": 18.0,
+      "participation_confirmed": true
+    },
+    {
+      "player_display_name": "Dylan Sampson",
+      "team": "CLE",
+      "prop": "rec_yds",
+      "line": 20.5,
+      "pick": "OVER",
+      "model_probability": 0.5701580174423625,
+      "model_point": 25.94391079587179,
+      "actual": 6.0,
+      "participation_confirmed": true
+    }
+  ],
+  "unverified_participation_rows": 2,
+  "fractional_sack_rows": 4,
+  "prior_unresolved_inventory": [
+    {
+      "file": "grading/2026_w12_mnf_boxscore_diagnostic.csv",
+      "unresolved_or_pending": 7
+    },
+    {
+      "file": "grading/2026_w12_thanksgiving_automated_diagnostic.csv",
+      "unresolved_or_pending": 4
+    },
+    {
+      "file": "grading/2026_w13_tnf_boxscore_diagnostic.csv",
+      "unresolved_or_pending": 1
+    }
+  ],
+  "prior_followup_count": 12,
+  "prior_followup_resolved": 7,
+  "recommendations": "Inspect volume and efficiency error on high-confidence misses, compare raw vs consensus and top10 and market-specific calibration; no retrospective parameter tuning or promotion on one slate."
+}

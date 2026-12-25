@@ -1,0 +1,136 @@
+{
+  "cutoff_utc": "2026-12-25 05:00:00+00:00",
+  "previous_completed_games": 180,
+  "expected_completed_games": 225,
+  "completed_games": 225,
+  "new_games": 45,
+  "new_games_by_week": {
+    "13": 13,
+    "14": 15,
+    "15": 16,
+    "16": 1
+  },
+  "all_games_by_week": {
+    "1": 16,
+    "2": 16,
+    "3": 16,
+    "4": 16,
+    "5": 15,
+    "6": 14,
+    "7": 14,
+    "8": 14,
+    "9": 15,
+    "10": 14,
+    "11": 13,
+    "12": 16,
+    "13": 14,
+    "14": 15,
+    "15": 16,
+    "16": 1
+  },
+  "coverage": {
+    "player_stats": {
+      "rows_2026": 15576,
+      "expected_team_weeks": 450,
+      "missing": [],
+      "extra": []
+    },
+    "team_stats": {
+      "rows_2026": 450,
+      "expected_team_weeks": 450,
+      "missing": [],
+      "extra": []
+    },
+    "snap_counts": {
+      "rows_2026": 21010,
+      "expected_team_weeks": 450,
+      "missing": [],
+      "extra": []
+    },
+    "pbp": {
+      "rows_2026": 39177,
+      "expected_team_weeks": 450,
+      "missing": [],
+      "extra": []
+    }
+  },
+  "missing_game_ids": [],
+  "extra_game_ids": [],
+  "missing_schedule_finals": [],
+  "pbp_score_mismatches": {},
+  "later_scored_games": [],
+  "source_tables": {
+    "adv_rush": {
+      "rows": 13652,
+      "rows_2026": 1794,
+      "columns": 16
+    },
+    "ngs_receiving": {
+      "rows": 8507,
+      "rows_2026": 1156,
+      "columns": 23
+    },
+    "player_stats": {
+      "rows": 110314,
+      "rows_2026": 15576,
+      "columns": 150
+    },
+    "schedules": {
+      "rows": 7548,
+      "rows_2026": 272,
+      "columns": 46
+    },
+    "snap_counts": {
+      "rows": 153627,
+      "rows_2026": 21010,
+      "columns": 16
+    },
+    "ngs_rushing": {
+      "rows": 3613,
+      "rows_2026": 506,
+      "columns": 22
+    },
+    "adv_pass": {
+      "rows": 4003,
+      "rows_2026": 531,
+      "columns": 24
+    },
+    "adv_def": {
+      "rows": 46477,
+      "rows_2026": 6337,
+      "columns": 29
+    },
+    "injuries": {
+      "rows": 34355,
+      "rows_2026": 5204,
+      "columns": 17
+    },
+    "weekly_rosters": {
+      "rows": 271192,
+      "rows_2026": 39250,
+      "columns": 36
+    },
+    "adv_rec": {
+      "rows": 26315,
+      "rows_2026": 3580,
+      "columns": 17
+    },
+    "ngs_passing": {
+      "rows": 3541,
+      "rows_2026": 491,
+      "columns": 29
+    },
+    "team_stats": {
+      "rows": 3298,
+      "rows_2026": 450,
+      "columns": 138
+    },
+    "pbp": {
+      "rows": 286461,
+      "rows_2026": 39177,
+      "columns": 372
+    }
+  },
+  "core_pass": true,
+  "source": "nflverse via existing nflreadpy loader; snapshot not a pregame historical odds source"
+}

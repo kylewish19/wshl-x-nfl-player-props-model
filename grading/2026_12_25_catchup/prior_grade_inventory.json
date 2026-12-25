@@ -1,0 +1,14 @@
+[
+  {
+    "file": "grading/2026_w12_mnf_boxscore_diagnostic.csv",
+    "unresolved_or_pending": 7
+  },
+  {
+    "file": "grading/2026_w12_thanksgiving_automated_diagnostic.csv",
+    "unresolved_or_pending": 4
+  },
+  {
+    "file": "grading/2026_w13_tnf_boxscore_diagnostic.csv",
+    "unresolved_or_pending": 1
+  }
+]
