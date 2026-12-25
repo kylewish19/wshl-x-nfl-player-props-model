@@ -32,3 +32,10 @@ Official use needs the model to at least match the market.
 ## Run
 `python scripts/predict_addon_v02.py <board.csv> --out <new file>` with scikit-learn 1.9.1. Columns: season, week, team, opponent,
 player_display_name, prop (receptions or te_rec_yds), line, sportsbook, observed_at_utc, over_odds, under_odds. Refuses started games.
+
+
+## Correction (added later on December 25)
+FanDuel really does post -113/-113 pregame: the screenshots for BUF @ DEN show it on 21 of 24 yardage rows. The archived
+-113/-113 prices described in this report as "default" or "not a price test" may therefore be genuine offered prices. They remain
+unverified for Weeks 12-13, but the comparisons with the market should be read as probable real-price tests, not dismissed.
+Counts and scores are unchanged.

@@ -59,3 +59,10 @@ Log it beside v0.3 and v0.5 on the same rows. It does not touch Top 10, Raw, Off
 1. Log v0.7 with real captured FanDuel prices on every slate; review after about 200 matched rows across 4+ slates.
 2. Pre-register the Rams fix as a champion data-correction candidate.
 3. QB passing: starter-change and early-exit risk, since this approach failed there.
+
+
+## Correction (added later on December 25)
+FanDuel really does post -113/-113 pregame: the screenshots for BUF @ DEN show it on 21 of 24 yardage rows. The archived
+-113/-113 prices described in this report as "default" or "not a price test" may therefore be genuine offered prices. They remain
+unverified for Weeks 12-13, but the comparisons with the market should be read as probable real-price tests, not dismissed.
+Counts and scores are unchanged.
