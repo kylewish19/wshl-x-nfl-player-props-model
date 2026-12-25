@@ -32,3 +32,9 @@ Note: initial CSV summaries precede supplementary adjudication; the revised acco
 - Existing v0.3 champion, v0.5 shadow and game markets shadow remain unchanged. Prior Dec 6 artifacts 15997135643, 15997271578, 15996702475 are available until March 6, 2027.
 - First Dec 25 refit run 51809531774 observed original game model scikit-learn 1.9.1 vs runner 1.10.0 incompatibility. Retrying with exact 1.9.1 in run 51809764106; use pinned refit artifacts only after successful job verification. No change to estimator specs. Before new live inference pin compatible dependency and check actual FanDuel lines; no invented odds or prospective credit.
 
+## Verified final refit results
+All three scikit-learn 1.9.1 jobs succeeded in workflow 51809764106. Use these artifacts for subsequent manual projections, not the failed unpinned job:
+- v0.3 champion: 17858153140 (six frozen specifications verified; latest season 2026, week 16 for each; QB markets 3,401 training rows each, RB rushing 8,601, receiving 21,531, sacks 30,441).
+- v0.5 challenger: 17858535716 (three frozen volume/efficiency specifications, original historical residual counts preserved; week 16).
+- game markets shadow: 17857733018 (five frozen estimators, 1,584 score training games, 1,578 non-tie win training games; 15 remaining week 16 games; 99.67% future lag coverage and serialized inference passed for all five).
+- Artifacts expire March 25, 2027. CI test job 51809764190 passed. Raw snapshot and prior records preserved. No promotion, no new picks, no changes to frozen algorithm selection or official records.
