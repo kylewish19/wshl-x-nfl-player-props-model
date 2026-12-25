@@ -1,0 +1,22 @@
+{
+  "written_before_model_output": true,
+  "recent_form_check": "fail when the picked side cleared the line in 1 or fewer of the player's last 5 games",
+  "sources": ["nflverse snaps/stats through Week 15", "therams.com and seahawks.com final injury reports, Dec 24"],
+  "not_valid_until_confirmed_active": {"Myles Garrett": "questionable, knee, limited"},
+  "fail_both_sides": [
+    {"player": "Matthew Stafford", "props": ["qb_pass_yds", "qb_pass_tds"], "reason": "known data defect: v0.3 has no schedule or injury inputs for Rams rows"},
+    {"player": "Matthew Stafford", "props": ["qb_rush_yds"], "reason": "under 3 carries a game; result turns on kneel-downs"},
+    {"player": "Sam Darnold", "props": ["qb_rush_yds"], "reason": "under 3 carries a game; result turns on kneel-downs"},
+    {"player": "Emanuel Wilson", "props": ["rb_rush_yds", "rec_yds"], "reason": "role unverified: Charbonnet out, reports conflict on whether Wilson or Mixon leads"},
+    {"player": "Rashid Shaheed", "props": ["rec_yds"], "reason": "under 3 targets a game over last three"},
+    {"player": "Cooper Kupp", "props": ["rec_yds"], "reason": "low, erratic targets (1, 1, 7)"},
+    {"player": "CJ Daniels", "props": ["rec_yds"], "reason": "under 3 targets a game over last three"},
+    {"player": "Kyren Williams", "props": ["rec_yds"], "reason": "under 3 targets a game over last three"},
+    {"player": "Tory Horton", "props": ["rec_yds"], "reason": "under 3 targets a game over last three"},
+    {"player": "Xavier Smith", "props": ["rec_yds"], "reason": "under 3 targets a game over last three"},
+    {"player": "Tutu Atwell", "props": ["rec_yds"], "reason": "under 3 targets a game over last three"}
+  ],
+  "fail_one_side": [
+    {"player": "Kyren Williams", "prop": "rb_rush_yds", "side": "OVER", "reason": "4, 6, 6 carries in last three after 12-15 earlier; older games inflate the projection"}
+  ]
+}

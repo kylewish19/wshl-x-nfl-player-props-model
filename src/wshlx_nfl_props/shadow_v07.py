@@ -99,9 +99,13 @@ def score_board(board, models, d):
     ro["k"] = ro.full_name.map(_name_key) + "|" + ro.team.map(_clean_team).replace({"LAR": "LA"})
     ids = ro.drop_duplicates(["k", "gsis_id"]).groupby("k").gsis_id.agg(lambda q: q.iloc[0] if len(q) == 1 else None)
     b["player_id"] = [ids.get(f"{_name_key(n)}|{t}") for n, t in zip(b.player_display_name, b.team)]
+    act = ro.drop_duplicates("gsis_id").set_index("gsis_id").status; last = ps.groupby("player_id").season.max()
     names = ps.sort_values(["season", "week"]).drop_duplicates("player_id", keep="last").set_index("player_id").player_display_name
     b["player_display_name_board"] = b.player_display_name; b["player_display_name"] = b.player_id.map(names)
     b["v07_note"] = np.where(b.player_id.isna(), "not on target-week roster or ambiguous", np.where(b.player_display_name.isna(), "no stat history", ""))
+    # Practice-squad, injured or long-absent players have no usable current role.
+    b.loc[b.v07_note.eq("") & b.player_id.map(act).ne("ACT"), "v07_note"] = "not on the active roster"
+    b.loc[b.v07_note.eq("") & b.player_id.map(last).ne(season), "v07_note"] = "no games this season"
     ok = b[b.v07_note.eq("")].copy(); b[["v07_point", "v07_low_usage_probability", "v07_probability_over"]] = np.nan
     if len(ok):
         fa, fb = (build_prop_rows(h, ok, d["schedules"], pbp=before(d["pbp"])) for h in (ps, pd.concat([ps, z], ignore_index=True)))
