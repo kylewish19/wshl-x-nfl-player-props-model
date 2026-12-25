@@ -1,0 +1,70 @@
+name: December 25 catch-up audit and frozen grading
+on:
+  push:
+    paths:
+      - '.github/workflows/catchup_2026_12_25.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+jobs:
+  catchup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -r requirements.txt && pip install -e .
+      - name: Download existing 2021-current data sources
+        run: |
+          for attempt in 1 2 3; do
+            python scripts/update_data.py
+            if python - <<'PY'
+          from wshlx_nfl_props.data import load_raw
+          d=load_raw()
+          assert all(k in d and not d[k].empty for k in ["player_stats","team_stats","snap_counts","pbp","schedules","injuries","weekly_rosters"])
+          PY
+            then break; fi
+            if [ "$attempt" = 3 ]; then exit 1; fi
+          done
+      - name: Grade frozen drafts and audit data
+        run: python scripts/audit_grade_2026_12_25_catchup.py
+      - name: Save new grades and audit without touching historical records
+        run: |
+          git config user.name "wshl-x-data-audit"
+          git config user.email "actions@users.noreply.github.com"
+          git add -f grading/2026_12_25_catchup/
+          git commit -m "Archive Dec 25 NFL data audit and frozen Dec 6 diagnostic grades"
+          git push origin HEAD:main
+      - name: Check complete coverage before authorizing refit
+        run: |
+          python - <<'PY'
+          import json
+          a=json.load(open("grading/2026_12_25_catchup/data_audit.json"))
+          assert a["core_pass"], "Data coverage audit incomplete; no refit authorized"
+          PY
+      - name: Archive verified 2026 data snapshot
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import pandas as pd
+          target=Path("data/snapshot_2026")
+          target.mkdir(exist_ok=True)
+          for f in Path("data/raw").glob("*.parquet"):
+              x=pd.read_parquet(f)
+              if "season" in x.columns:
+                  x=x[x.season.eq(2026)]
+              if len(x): x.to_parquet(target/f.name,index=False)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nfl-20261225-catchup-reports
+          retention-days: 90
+          path: grading/2026_12_25_catchup/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nfl-20261225-audited-2026-data
+          retention-days: 90
+          path: data/snapshot_2026/
