@@ -15,7 +15,7 @@ from wshlx_nfl_props.reporting import KEY
 
 ADDON = {"receptions", "te_rec_yds"}; SHARED = ["qb_pass_yds", "rb_rush_yds", "rec_yds"]
 # Reviewed book-to-roster spellings only. (team, book name) -> roster name.
-ALIAS = {("DEN", "Quandarrius Robinson"): "Que Robinson"}
+ALIAS = {("DEN", "Quandarrius Robinson"): "Que Robinson", ("IND", "JT Tuimoloau"): "Jaylahn Tuimoloau"}
 
 
 def main():

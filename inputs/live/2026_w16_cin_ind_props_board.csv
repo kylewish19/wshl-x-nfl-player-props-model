@@ -1,0 +1,47 @@
+season,week,team,player_display_name,prop,line,opponent,sportsbook,observed_at_utc,over_odds,under_odds,yes_odds,away_team,home_team
+2026,16,IND,Anthony Richardson,qb_pass_yds,196.5,CIN,FanDuel,2026-12-26T15:43:14Z,-113.0,-113.0,,CIN,IND
+2026,16,CIN,Joe Burrow,qb_pass_yds,294.5,IND,FanDuel,2026-12-26T15:43:14Z,-113.0,-113.0,,CIN,IND
+2026,16,IND,Anthony Richardson,qb_pass_tds,1.5,CIN,FanDuel,2026-12-26T15:43:14Z,205.0,-280.0,,CIN,IND
+2026,16,CIN,Joe Burrow,qb_pass_tds,2.5,IND,FanDuel,2026-12-26T15:43:14Z,-130.0,100.0,,CIN,IND
+2026,16,IND,Ashton Dulin,receptions,1.5,CIN,FanDuel,2026-12-26T15:51:49Z,118.0,-158.0,,CIN,IND
+2026,16,CIN,Dohnte Meyers,receptions,0.5,IND,FanDuel,2026-12-26T15:51:49Z,-225.0,164.0,,CIN,IND
+2026,16,CIN,Samaje Perine,receptions,1.5,IND,FanDuel,2026-12-26T15:51:49Z,116.0,-154.0,,CIN,IND
+2026,16,CIN,Jack Endries,receptions,1.5,IND,FanDuel,2026-12-26T15:51:49Z,-102.0,-130.0,,CIN,IND
+2026,16,CIN,Andrei Iosivas,receptions,1.5,IND,FanDuel,2026-12-26T15:51:49Z,168.0,-230.0,,CIN,IND
+2026,16,IND,Deion Burks,receptions,0.5,CIN,FanDuel,2026-12-26T15:51:49Z,-125.0,-106.0,,CIN,IND
+2026,16,CIN,Mike Gesicki,receptions,1.5,IND,FanDuel,2026-12-26T15:52:06Z,-172.0,128.0,,CIN,IND
+2026,16,IND,Anthony Gould,receptions,2.5,CIN,FanDuel,2026-12-26T15:52:06Z,-118.0,-112.0,,CIN,IND
+2026,16,IND,Jonathan Taylor,receptions,3.5,CIN,FanDuel,2026-12-26T15:52:06Z,104.0,-138.0,,CIN,IND
+2026,16,IND,Laquon Treadwell,receptions,2.5,CIN,FanDuel,2026-12-26T15:52:06Z,-102.0,-130.0,,CIN,IND
+2026,16,CIN,Chase Brown,receptions,3.5,IND,FanDuel,2026-12-26T15:52:06Z,112.0,-148.0,,CIN,IND
+2026,16,CIN,Tee Higgins,receptions,4.5,IND,FanDuel,2026-12-26T15:52:06Z,-138.0,104.0,,CIN,IND
+2026,16,CIN,Ja'Marr Chase,receptions,6.5,IND,FanDuel,2026-12-26T15:52:14Z,-188.0,140.0,,CIN,IND
+2026,16,IND,Tyler Warren,receptions,4.5,CIN,FanDuel,2026-12-26T15:52:14Z,-130.0,-102.0,,CIN,IND
+2026,16,CIN,Mike Gesicki,te_rec_yds,22.5,IND,FanDuel,2026-12-26T15:52:38Z,-113.0,-113.0,,CIN,IND
+2026,16,IND,Anthony Gould,rec_yds,33.5,CIN,FanDuel,2026-12-26T15:52:38Z,-113.0,-113.0,,CIN,IND
+2026,16,IND,Laquon Treadwell,rec_yds,29.5,CIN,FanDuel,2026-12-26T15:52:38Z,-113.0,-113.0,,CIN,IND
+2026,16,IND,Ashton Dulin,rec_yds,15.5,CIN,FanDuel,2026-12-26T15:52:38Z,-113.0,-113.0,,CIN,IND
+2026,16,CIN,Andrei Iosivas,rec_yds,10.5,IND,FanDuel,2026-12-26T15:52:53Z,-113.0,-113.0,,CIN,IND
+2026,16,CIN,Jack Endries,te_rec_yds,10.5,IND,FanDuel,2026-12-26T15:52:53Z,-113.0,-113.0,,CIN,IND
+2026,16,CIN,Dohnte Meyers,rec_yds,7.5,IND,FanDuel,2026-12-26T15:52:53Z,-113.0,-113.0,,CIN,IND
+2026,16,IND,Deion Burks,rec_yds,4.5,CIN,FanDuel,2026-12-26T15:52:53Z,-113.0,-113.0,,CIN,IND
+2026,16,CIN,Ja'Marr Chase,rec_yds,95.5,IND,FanDuel,2026-12-26T15:53:06Z,-113.0,-113.0,,CIN,IND
+2026,16,CIN,Tee Higgins,rec_yds,74.5,IND,FanDuel,2026-12-26T15:53:06Z,-113.0,-113.0,,CIN,IND
+2026,16,IND,Tyler Warren,te_rec_yds,44.5,CIN,FanDuel,2026-12-26T15:53:06Z,-113.0,-113.0,,CIN,IND
+2026,16,CIN,Joe Burrow,qb_rush_yds,8.5,IND,FanDuel,2026-12-26T15:53:41Z,-113.0,-113.0,,CIN,IND
+2026,16,CIN,Samaje Perine,rb_rush_yds,24.5,IND,FanDuel,2026-12-26T15:53:41Z,-113.0,-113.0,,CIN,IND
+2026,16,IND,Seth McGowan,rb_rush_yds,21.5,CIN,FanDuel,2026-12-26T15:53:41Z,-113.0,-113.0,,CIN,IND
+2026,16,IND,Anthony Richardson,qb_rush_yds,49.5,CIN,FanDuel,2026-12-26T15:53:41Z,-113.0,-113.0,,CIN,IND
+2026,16,CIN,Chase Brown,rb_rush_yds,53.5,IND,FanDuel,2026-12-26T15:53:41Z,-113.0,-113.0,,CIN,IND
+2026,16,IND,Jonathan Taylor,rb_rush_yds,57.5,CIN,FanDuel,2026-12-26T15:53:41Z,-113.0,-113.0,,CIN,IND
+2026,16,CIN,Boye Mafe,sack_yes,0.5,IND,FanDuel,2026-12-26T15:54:40Z,,,-108.0,CIN,IND
+2026,16,IND,Adetomiwa Adebawore,sack_yes,0.5,CIN,FanDuel,2026-12-26T15:54:40Z,,,134.0,CIN,IND
+2026,16,IND,Laiatu Latu,sack_yes,0.5,CIN,FanDuel,2026-12-26T15:54:40Z,,,142.0,CIN,IND
+2026,16,CIN,Dexter Lawrence II,sack_yes,0.5,IND,FanDuel,2026-12-26T15:54:40Z,,,220.0,CIN,IND
+2026,16,IND,Arden Key,sack_yes,0.5,CIN,FanDuel,2026-12-26T15:54:40Z,,,220.0,CIN,IND
+2026,16,CIN,Myles Murphy,sack_yes,0.5,IND,FanDuel,2026-12-26T15:54:40Z,,,230.0,CIN,IND
+2026,16,CIN,Jonathan Allen,sack_yes,0.5,IND,FanDuel,2026-12-26T15:54:40Z,,,320.0,CIN,IND
+2026,16,IND,JT Tuimoloau,sack_yes,0.5,CIN,FanDuel,2026-12-26T15:54:40Z,,,350.0,CIN,IND
+2026,16,CIN,Cedric Johnson,sack_yes,0.5,IND,FanDuel,2026-12-26T15:54:40Z,,,520.0,CIN,IND
+2026,16,CIN,Demetrius Knight Jr.,sack_yes,0.5,IND,FanDuel,2026-12-26T15:54:40Z,,,630.0,CIN,IND
+2026,16,CIN,Barrett Carter,sack_yes,0.5,IND,FanDuel,2026-12-26T15:54:40Z,,,680.0,CIN,IND

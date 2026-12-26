@@ -1,0 +1,98 @@
+{
+  "written_before_model_output": true,
+  "recent_form_check": "fail when the picked side cleared the line in 1 or fewer of the player's last 5 games",
+  "sources": [
+    "nflverse snaps/stats/rosters through Week 15",
+    "final injury reports of Dec 24 as reported by heavy.com and NBC Sports"
+  ],
+  "not_valid_until_confirmed_active": {
+    "Chase Brown": "questionable, ankle",
+    "Samaje Perine": "workload depends on whether Chase Brown plays",
+    "Jonathan Allen": "questionable, did not practice",
+    "Joe Burrow": "ribs, limited all week, no designation"
+  },
+  "fail_both_sides": [
+    {
+      "player": "Joe Burrow",
+      "props": [
+        "qb_rush_yds"
+      ],
+      "reason": "under 3 carries a game over last three (1, 6, 1); result turns on kneel-downs"
+    },
+    {
+      "player": "Seth McGowan",
+      "props": [
+        "rb_rush_yds"
+      ],
+      "reason": "role unclear: inactive Weeks 12 and 14, 4 carries on 16% of snaps in return"
+    },
+    {
+      "player": "Ashton Dulin",
+      "props": [
+        "rec_yds"
+      ],
+      "reason": "under 3 targets a game over last three"
+    },
+    {
+      "player": "Dohnte Meyers",
+      "props": [
+        "rec_yds"
+      ],
+      "reason": "under 3 targets a game over last three"
+    },
+    {
+      "player": "Deion Burks",
+      "props": [
+        "rec_yds"
+      ],
+      "reason": "under 3 targets a game over last three"
+    },
+    {
+      "player": "Andrei Iosivas",
+      "props": [
+        "rec_yds"
+      ],
+      "reason": "under 3 targets a game over last three (6, 0, 2); snaps fell when Higgins returned"
+    },
+    {
+      "player": "Cedric Johnson",
+      "props": [
+        "sack_yes"
+      ],
+      "reason": "ruled out on final injury report"
+    },
+    {
+      "player": "Arden Key",
+      "props": [
+        "sack_yes"
+      ],
+      "reason": "back from ankle after missing Weeks 14-15; snaps unknown"
+    }
+  ],
+  "fail_one_side": [
+    {
+      "player": "Anthony Richardson",
+      "prop": "qb_pass_yds",
+      "side": "UNDER",
+      "reason": "starter only since Week 12; relief games (2 attempts, 1-2 carries) pull the projection down"
+    },
+    {
+      "player": "Anthony Richardson",
+      "prop": "qb_pass_tds",
+      "side": "UNDER",
+      "reason": "starter only since Week 12; relief games (2 attempts, 1-2 carries) pull the projection down"
+    },
+    {
+      "player": "Anthony Richardson",
+      "prop": "qb_rush_yds",
+      "side": "UNDER",
+      "reason": "starter only since Week 12; relief games (2 attempts, 1-2 carries) pull the projection down"
+    },
+    {
+      "player": "Anthony Gould",
+      "prop": "rec_yds",
+      "side": "UNDER",
+      "reason": "0 targets a game until Week 9, 5 and 6 in last two; older games pull the projection down"
+    }
+  ]
+}
