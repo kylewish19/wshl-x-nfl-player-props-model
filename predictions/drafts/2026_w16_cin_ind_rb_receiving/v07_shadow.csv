@@ -1,0 +1,4 @@
+season,week,team,player_display_name,prop,line,opponent,sportsbook,observed_at_utc,over_odds,under_odds,yes_odds,away_team,home_team,player_id,v07_note,v07_point,v07_low_usage_probability,v07_probability_over,v07_version,v07_scored_at_utc
+2026,16,IND,Jonathan Taylor,rec_yds,24.5,CIN,FanDuel,2026-12-26T15:52:38Z,-113.0,-113.0,,CIN,IND,00-0036223,,27.883434724146372,0.16137722546277267,0.4945962142056229,0.7.0-participation-shadow,2026-12-26T16:34:17.470908+00:00
+2026,16,CIN,Chase Brown,rec_yds,19.5,IND,FanDuel,2026-12-26T15:52:38Z,-113.0,-113.0,,CIN,IND,00-0038597,,27.17717787873564,0.22206541783164932,0.5407624954444771,0.7.0-participation-shadow,2026-12-26T16:34:17.470908+00:00
+2026,16,CIN,Samaje Perine,rec_yds,7.5,IND,FanDuel,2026-12-26T15:52:53Z,-113.0,-113.0,,CIN,IND,00-0033526,below tested usage or history minimum,,,,0.7.0-participation-shadow,2026-12-26T16:34:17.470908+00:00

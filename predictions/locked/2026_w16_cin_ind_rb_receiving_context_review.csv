@@ -1,0 +1,4 @@
+season,week,team,player_display_name,prop,line,validity_ok,context_ok,context_reason,last5,side_hits_last5
+2026,16,IND,Jonathan Taylor,rec_yds,24.5,True,True,role and availability checked; no written rule fails it,20 6 46 28 30,3
+2026,16,CIN,Chase Brown,rec_yds,19.5,False,False,"questionable, ankle",30 3 37 30 3,3
+2026,16,CIN,Samaje Perine,rec_yds,7.5,False,False,under 3 targets a game over last three,71 0 0 7 11,3

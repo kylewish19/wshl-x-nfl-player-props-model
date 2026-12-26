@@ -1,0 +1,20 @@
+{
+  "locked_at_utc": "2026-12-26T16:42:25.260766+00:00",
+  "kickoff_utc": "2026-12-26 21:30:00+00:00",
+  "supplement_to": "2026_w16_cin_ind",
+  "run_id": 51976081357,
+  "artifact_id": 17923401101,
+  "notes": [
+    "Adds three running back receiving yards lines left out of the main run by mistake. The main locked files are unchanged.",
+    "No separate Top 10 or game card: the main slate's Top 10 would be the same with these three included.",
+    "Chase Brown over 19.5 is a raw bet only; it is on hold until he is confirmed active."
+  ],
+  "sha256": {
+    "2026_w16_cin_ind_rb_receiving_predictions.csv": "65946303c0605b67f4a147cf99c7ab0d941f423b9033f63b2873b623bef18c7c",
+    "2026_w16_cin_ind_rb_receiving_context_review.csv": "e9fa38b5d48fc6308600f69ae1ae02601e0a883aa74e35f41653323a4df1b0ec",
+    "2026_w16_cin_ind_rb_receiving_raw_bets.csv": "2cd17b4d6dc6b917d74b4fc664fc23b19edca6b7403d244f823ffd81d0c32d15",
+    "2026_w16_cin_ind_rb_receiving_official_card.csv": "db3278db755a6be9f991c36794f2399d63aab07a99fae8baed2dcb483b1df8e1",
+    "2026_w16_cin_ind_rb_receiving_v07_shadow.csv": "2f6edc6d9ba610920c6b40209ab8467713f3546392daed8b6ba9836650388a18",
+    "2026_w16_cin_ind_rb_receiving_alt_line_check.csv": "feefcfa0882ebb5213a92758294f70b61886352cc9442828c5890830275aef6c"
+  }
+}

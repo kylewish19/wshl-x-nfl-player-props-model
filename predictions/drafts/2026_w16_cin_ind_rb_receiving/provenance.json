@@ -1,0 +1,30 @@
+{
+  "status": "draft_only",
+  "created_at_utc": "2026-12-26T16:35:09.628160+00:00",
+  "board": "inputs/live/2026_w16_cin_ind_rb_receiving_props_board.csv",
+  "board_sha256": "35b6d74008eecb6988d6368867dd9492e94f7f79f7a46e9201754d17339f1805",
+  "scored": 3,
+  "excluded": 0,
+  "manifest": {
+    "status": "ready_for_reviewed_drafts",
+    "training_cutoff": "2026-12-25T05:00:00Z",
+    "completed_games": 225,
+    "scikit_learn": "1.9.1",
+    "run_id": 51809764106,
+    "official": {
+      "version": "0.3.0",
+      "artifact_id": 17858153140,
+      "model_root": "models/official"
+    },
+    "shadow": {
+      "version": "0.5.0-shadow",
+      "artifact_id": 17858535716,
+      "model_root": "models/challenger_v05"
+    },
+    "game_markets": {
+      "artifact_id": 17857733018,
+      "model_root": "models/game_markets_w13_tnf_shadow"
+    },
+    "raw_snapshot_2026_artifact_id": 17857975459
+  }
+}
