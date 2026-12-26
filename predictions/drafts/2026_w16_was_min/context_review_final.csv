@@ -1,0 +1,36 @@
+season,week,team,player_display_name,prop,line,validity_ok,context_ok,context_reason,last5,side_hits_last5
+2026,16,WAS,Jayden Daniels,qb_pass_yds,187.5,True,False,left Week 13 after 4 attempts; that game pulls the projection down,289 160 0 79 192,3
+2026,16,MIN,Kirk Cousins,qb_pass_yds,244.5,True,True,role and availability checked; no written rule fails it,235 186 382 266 262,2
+2026,16,MIN,Kirk Cousins,qb_pass_tds,1.5,True,True,role and availability checked; no written rule fails it,0 1 2 0 3,2
+2026,16,WAS,Jayden Daniels,qb_pass_tds,0.5,True,True,role and availability checked; no written rule fails it,0 0 0 1 2,2
+2026,16,MIN,Aaron Jones,rec_yds,16.5,True,True,role and availability checked; no written rule fails it,13 10 32 33 21,2
+2026,16,MIN,Cody White,rec_yds,5.5,True,False,under 3 targets a game over last three,22 0 0 0 16,2
+2026,16,MIN,Myles Price,rec_yds,13.5,True,True,role and availability checked; no written rule fails it,6 49 26 0 20,3
+2026,16,WAS,Rachaad White,rec_yds,5.5,True,False,under 3 targets a game over last three,0 4 0 4 34,1
+2026,16,WAS,Austin Ekeler,rec_yds,7.5,True,False,under 3 targets a game over last three,3 9 27 2 0,2
+2026,16,WAS,Jacory Croskey-Merritt,rec_yds,3.5,True,False,under 3 targets a game over last three,23 3 4 4 0,3
+2026,16,MIN,Jordan Mason,rec_yds,1.5,True,False,under 3 targets a game over last three,-1 7 0 2 2,2
+2026,16,WAS,Van Jefferson,rec_yds,8.5,True,False,under 3 targets a game over last three; role may grow with Burks out,58 0 27 4 0,2
+2026,16,WAS,Stefon Diggs,rec_yds,40.5,False,False,"knee/foot, limited, no designation",45 66 30 48 74,4
+2026,16,WAS,Antonio Williams,rec_yds,42.5,True,True,role and availability checked; no written rule fails it,25 42 122 32 46,2
+2026,16,MIN,Jordan Addison,rec_yds,49.5,True,True,role and availability checked; no written rule fails it,66 28 21 60 91,2
+2026,16,WAS,Austin Ekeler,rb_rush_yds,15.5,True,False,under 5 carries a game over last three,41 30 5 26 25,4
+2026,16,MIN,Kirk Cousins,qb_rush_yds,0.5,True,False,line is 0.5; result turns on kneel-downs,0 -2 4 -1 3,2
+2026,16,WAS,Rachaad White,rb_rush_yds,4.5,True,False,under 5 carries a game over last three,0 12 0 21 0,2
+2026,16,WAS,Jayden Daniels,qb_rush_yds,26.5,True,True,role and availability checked; no written rule fails it,55 27 4 75 21,3
+2026,16,MIN,Aaron Jones,rb_rush_yds,33.5,True,True,role and availability checked; no written rule fails it,30 40 56 34 32,3
+2026,16,WAS,Jacory Croskey-Merritt,rb_rush_yds,49.5,True,True,role and availability checked; no written rule fails it,54 14 45 130 34,2
+2026,16,MIN,Jordan Mason,rb_rush_yds,45.5,True,True,role and availability checked; no written rule fails it,38 58 55 38 26,3
+2026,16,MIN,Dallas Turner,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 0.0 0.5 0.0,0
+2026,16,MIN,Eric Wilson,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,1.0 0.0 1.0 0.0 0.5,2
+2026,16,WAS,Odafe Oweh,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,1.0 1.0 0.0 0.0 0.0,2
+2026,16,WAS,K'Lavon Chaisson,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.5 0.0 0.0 0.0,0
+2026,16,MIN,Jalen Redmond,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 1.5 1.0 0.5 0.0,2
+2026,16,MIN,Blake Cashman,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 0.0 1.0 0.0,1
+2026,16,WAS,Tim Settle,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,1.5 0.0 0.0 0.0 1.0,2
+2026,16,MIN,Levi Drake Rodriguez,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 0.0 0.0 0.5,0
+2026,16,WAS,Jer'Zhan Newton,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 0.0 1.0 0.0,1
+2026,16,WAS,Frankie Luvu,sack_yes,0.5,False,False,"questionable, ankle/hand",0.0 0.0 0.0 0.0 0.0,0
+2026,16,WAS,Shy Tuttle,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 0.0 0.0 0.0,0
+2026,16,WAS,Sonny Styles,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 0.0 0.0 0.0,0
+2026,16,MIN,Caleb Banks,sack_yes,0.5,True,False,about 10% of snaps lately,0.0 0.0 0.0 0.0 0.0,0

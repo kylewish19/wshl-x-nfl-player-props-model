@@ -1,0 +1,48 @@
+{
+  "locked_at_utc": "2026-12-26T16:59:58.841707+00:00",
+  "kickoff_utc": "2026-12-27T01:00:00+00:00",
+  "prices_observed_utc": [
+    "2026-12-26T16:22:43Z",
+    "2026-12-26T16:32:36Z"
+  ],
+  "run_id": 51978174262,
+  "artifact_id": 17923664834,
+  "models": {
+    "status": "ready_for_reviewed_drafts",
+    "training_cutoff": "2026-12-25T05:00:00Z",
+    "completed_games": 225,
+    "scikit_learn": "1.9.1",
+    "run_id": 51809764106,
+    "official": {
+      "version": "0.3.0",
+      "artifact_id": 17858153140,
+      "model_root": "models/official"
+    },
+    "shadow": {
+      "version": "0.5.0-shadow",
+      "artifact_id": 17858535716,
+      "model_root": "models/challenger_v05"
+    },
+    "game_markets": {
+      "artifact_id": 17857733018,
+      "model_root": "models/game_markets_w13_tnf_shadow"
+    },
+    "raw_snapshot_2026_artifact_id": 17857975459
+  },
+  "notes": [
+    "Locked before the inactive lists. Any pick on a player ruled inactive is void.",
+    "Stefon Diggs over 40.5 receiving yards passes every rule except the pre-written confirmed-active hold; it can only become official in a separate supplement written before kickoff once he is confirmed active.",
+    "Justin Jefferson receiving yards has no main-model number: the main run refuses names shared by two players in history."
+  ],
+  "sha256": {
+    "2026_w16_was_min_official_card.csv": "20fac2b3c8bb570fe8f18174ea9393936ec79b3d8e0439b4c5fc66412172348e",
+    "2026_w16_was_min_top10_accuracy.csv": "125788157ba687d9c6eb49594840c6867dd7d59ac7da94b170177cc6d7626070",
+    "2026_w16_was_min_raw_bets.csv": "c24514c1ca07a26ca7614bc73768b9aae130aa794816630370011002c6da41c0",
+    "2026_w16_was_min_strict_consensus.csv": "27a1d7243fcfed7ae4c019d317ff6ad51f341432ebca8c0d84bce7b40544b37b",
+    "2026_w16_was_min_v07_shadow.csv": "3e7d9cdcc5fdb2cfdc68087380b3e7e892fcdb8b53411cc114e7b5a2bfa0f392",
+    "2026_w16_was_min_addon_shadow_card.csv": "64c48ed2e4dd883f99ced41da62195e2461b9c66a35f35e2acfbb7686d1d20b0",
+    "2026_w16_was_min_game_shadow.csv": "cc58c26b1953c7fea93933d6ae97e55da6d847320b07536a33fb810865eabcc0",
+    "2026_w16_was_min_context_review.csv": "a19b9bf7966bdff56d347fff34ae41b16eeb58a63c4938a9a85c1bd2036370f5",
+    "2026_w16_was_min_price_anchor_shadow.csv": "0282d7437e505858eb0dcdf5dca68c53104befa70b2ad411f758de3acc2e2028"
+  }
+}

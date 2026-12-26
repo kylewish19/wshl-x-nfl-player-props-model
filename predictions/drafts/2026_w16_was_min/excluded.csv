@@ -1,0 +1,22 @@
+season,week,team,player_display_name,prop,line,opponent,sportsbook,observed_at_utc,over_odds,under_odds,yes_odds,away_team,home_team,reason
+2026,16,WAS,Jacory Croskey-Merritt,receptions,0.5,MIN,FanDuel,2026-12-26T16:29:16Z,-225.0,164.0,,WAS,MIN,"add-on market, scored separately"
+2026,16,WAS,Jaden Bradley,receptions,1.5,MIN,FanDuel,2026-12-26T16:29:16Z,162.0,-220.0,,WAS,MIN,"add-on market, scored separately"
+2026,16,MIN,Cody White,receptions,0.5,WAS,FanDuel,2026-12-26T16:29:16Z,116.0,-154.0,,WAS,MIN,"add-on market, scored separately"
+2026,16,MIN,Myles Price,receptions,1.5,WAS,FanDuel,2026-12-26T16:29:16Z,-122.0,-108.0,,WAS,MIN,"add-on market, scored separately"
+2026,16,MIN,Ben Yurosek,receptions,0.5,WAS,FanDuel,2026-12-26T16:29:16Z,-106.0,-125.0,,WAS,MIN,"add-on market, scored separately"
+2026,16,WAS,Austin Ekeler,receptions,1.5,MIN,FanDuel,2026-12-26T16:29:16Z,-106.0,-125.0,,WAS,MIN,"add-on market, scored separately"
+2026,16,WAS,Van Jefferson,receptions,0.5,MIN,FanDuel,2026-12-26T16:29:43Z,-230.0,168.0,,WAS,MIN,"add-on market, scored separately"
+2026,16,WAS,Rachaad White,receptions,1.5,MIN,FanDuel,2026-12-26T16:29:43Z,134.0,-180.0,,WAS,MIN,"add-on market, scored separately"
+2026,16,MIN,Jordan Mason,receptions,0.5,WAS,FanDuel,2026-12-26T16:29:43Z,-138.0,104.0,,WAS,MIN,"add-on market, scored separately"
+2026,16,MIN,Aaron Jones,receptions,2.5,WAS,FanDuel,2026-12-26T16:29:43Z,-102.0,-130.0,,WAS,MIN,"add-on market, scored separately"
+2026,16,WAS,Chigoziem Okonkwo,receptions,3.5,MIN,FanDuel,2026-12-26T16:29:43Z,-102.0,-130.0,,WAS,MIN,"add-on market, scored separately"
+2026,16,MIN,Justin Jefferson,receptions,6.5,WAS,FanDuel,2026-12-26T16:29:43Z,-148.0,112.0,,WAS,MIN,"add-on market, scored separately"
+2026,16,WAS,Stefon Diggs,receptions,3.5,MIN,FanDuel,2026-12-26T16:29:56Z,-158.0,118.0,,WAS,MIN,"add-on market, scored separately"
+2026,16,MIN,Jordan Addison,receptions,3.5,WAS,FanDuel,2026-12-26T16:29:56Z,-158.0,118.0,,WAS,MIN,"add-on market, scored separately"
+2026,16,WAS,Antonio Williams,receptions,3.5,MIN,FanDuel,2026-12-26T16:29:56Z,-166.0,124.0,,WAS,MIN,"add-on market, scored separately"
+2026,16,MIN,T.J. Hockenson,receptions,4.5,WAS,FanDuel,2026-12-26T16:29:56Z,-122.0,-108.0,,WAS,MIN,"add-on market, scored separately"
+2026,16,WAS,Chigoziem Okonkwo,te_rec_yds,29.5,MIN,FanDuel,2026-12-26T16:30:19Z,-113.0,-113.0,,WAS,MIN,"add-on market, scored separately"
+2026,16,WAS,Jaden Bradley,rec_yds,8.5,MIN,FanDuel,2026-12-26T16:30:19Z,-113.0,-113.0,,WAS,MIN,insufficient history
+2026,16,MIN,Ben Yurosek,te_rec_yds,4.5,WAS,FanDuel,2026-12-26T16:30:19Z,126.0,-162.0,,WAS,MIN,"add-on market, scored separately"
+2026,16,MIN,Justin Jefferson,rec_yds,78.5,WAS,FanDuel,2026-12-26T16:30:29Z,-113.0,-113.0,,WAS,MIN,name shared by two players in history
+2026,16,MIN,T.J. Hockenson,te_rec_yds,48.5,WAS,FanDuel,2026-12-26T16:30:41Z,-113.0,-113.0,,WAS,MIN,"add-on market, scored separately"
