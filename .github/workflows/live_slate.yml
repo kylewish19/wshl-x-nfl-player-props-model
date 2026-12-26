@@ -1,6 +1,7 @@
 name: Live slate draft
 on:
   push:
+    branches: ['live/**']
     paths: ['inputs/live/requests/*.json']
   workflow_dispatch:
 permissions: {contents: read, actions: read}
