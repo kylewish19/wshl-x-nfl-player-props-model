@@ -56,3 +56,13 @@ def neighbour_tail(point, line, cal_point, cal_resid, k=400, low=None, hazard=No
                 w = np.where(m, hazard[i] / n, (1 - hazard[i]) / (k - n))
         out[i] = np.average((cp[near] if outcomes else p) + cr[near] > t + (1e-9 if outcomes else 0), weights=w)
     return out
+
+
+def price_matched_point(point, main_line, fair_over, cal_point, cal_resid, k=400, low=None, hazard=None):
+    """Projection at which P(over main_line) equals the fair price, keeping the neighbour error shape."""
+    grid = np.linspace(0, max(float(np.max(cal_point)), float(main_line) * 1.6), 241)
+    hz = None if hazard is None else np.full(len(grid), hazard)
+    p = np.maximum.accumulate(neighbour_tail(grid, np.full(len(grid), float(main_line)), cal_point, cal_resid, k, low, hz))
+    if not p[0] < fair_over < p[-1]: return np.nan
+    i = int(np.searchsorted(p, fair_over)); a, b = p[i - 1], p[i]
+    return float(grid[i - 1] + (grid[i] - grid[i - 1]) * (fair_over - a) / max(b - a, 1e-9))

@@ -1,0 +1,112 @@
+{
+ "numbers": 681,
+ "props": 285,
+ "hit_rate": 0.806,
+ "mean_chance": {
+  "MODEL": 0.777,
+  "PRICE": 0.814,
+  "BLEND": 0.798
+ },
+ "brier": {
+  "MODEL": 0.15138,
+  "PRICE": 0.14419,
+  "BLEND": 0.14565
+ },
+ "log_loss": {
+  "MODEL": 0.48037,
+  "PRICE": 0.45792,
+  "BLEND": 0.46266
+ },
+ "by_family": {
+  "receptions": {
+   "MODEL": 0.11001,
+   "PRICE": 0.10475,
+   "BLEND": 0.10562
+  },
+  "yards": {
+   "MODEL": 0.16646,
+   "PRICE": 0.15857,
+   "BLEND": 0.16025
+  }
+ },
+ "by_prop": {
+  "rb_rush_yds": {
+   "n": 122,
+   "MODEL": 0.16941,
+   "PRICE": 0.17095,
+   "BLEND": 0.16994
+  },
+  "rec_yds": {
+   "n": 269,
+   "MODEL": 0.13834,
+   "PRICE": 0.12779,
+   "BLEND": 0.13071
+  },
+  "receptions": {
+   "n": 182,
+   "MODEL": 0.11001,
+   "PRICE": 0.10475,
+   "BLEND": 0.10562
+  },
+  "te_rec_yds": {
+   "n": 108,
+   "MODEL": 0.23318,
+   "PRICE": 0.22127,
+   "BLEND": 0.22286
+  }
+ },
+ "christmas": {
+  "MODEL": 0.09314,
+  "PRICE": 0.08515,
+  "BLEND": 0.08713,
+  "n": 126
+ },
+ "versus_model": {
+  "PRICE": [
+   -0.01652,
+   0.00206
+  ],
+  "BLEND": [
+   -0.01123,
+   -0.00057
+  ]
+ },
+ "high": {
+  "MODEL": {
+   "0.85+": {
+    "legs": 242,
+    "stated": 0.914,
+    "hit": 0.897
+   },
+   "0.90+": {
+    "legs": 141,
+    "stated": 0.943,
+    "hit": 0.922
+   }
+  },
+  "PRICE": {
+   "0.85+": {
+    "legs": 301,
+    "stated": 0.918,
+    "hit": 0.907
+   },
+   "0.90+": {
+    "legs": 184,
+    "stated": 0.946,
+    "hit": 0.924
+   }
+  },
+  "BLEND": {
+   "0.85+": {
+    "legs": 266,
+    "stated": 0.915,
+    "hit": 0.91
+   },
+   "0.90+": {
+    "legs": 160,
+    "stated": 0.943,
+    "hit": 0.925
+   }
+  }
+ }
+}

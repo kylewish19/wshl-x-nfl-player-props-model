@@ -7,6 +7,7 @@ from wshlx_nfl_props.data import load_raw
 from wshlx_nfl_props.features import normalize_player_stats
 from wshlx_nfl_props.predict import build_prop_rows
 from wshlx_nfl_props.models import load_model
+from wshlx_nfl_props.ladder import ladder_chance
 from wshlx_nfl_props.shadow_v07 import score_board
 
 warnings.filterwarnings("ignore"); C, QB, OUT, SL = Path(sys.argv[1]), sys.argv[2], sys.argv[3], sys.argv[4:]
@@ -17,6 +18,7 @@ d = load_raw(); B = pd.read_parquet(C / "B.parquet"); cur = B[(B.season == 2026)
 sc = d["schedules"].copy(); d["schedules"] = sc
 for s in SL:  # pregame lines come from the captured board, so projections match the locked run
     g = pd.read_csv(f"inputs/live/{s}_game_board.csv").iloc[0]; k = sc.season.eq(g.season) & sc.week.eq(g.week) & sc.home_team.eq(g.home_team) & sc.game_type.eq("REG"); assert k.sum() == 1; sc.loc[k, "spread_line"], sc.loc[k, "total_line"] = -float(g.home_spread), float(g.total_line)
+    sc.loc[k, ["temp", "wind"]] = np.nan  # filled in only after a game, so never available pregame
 rows = []
 for s in SL:
     D = Path("predictions/locked"); p = pd.read_csv(D / f"{s}_context_review.csv"); m = pd.read_csv(Path("predictions/drafts") / s / "predictions.csv"); a = pd.read_csv(D / f"{s}_addon_shadow_card.csv"); v = pd.read_csv(D / f"{s}_v07_shadow.csv"); off = pd.read_csv(D / f"{s}_official_card.csv")
@@ -42,11 +44,15 @@ for i, r in x[x.prop.isin(STEP) & x.n_games.eq(10)].iterrows():
     for w, k in ((10, 0), (9, 1), (8, 2)): n = np.floor(z[k] / step) * step; S.append(dict(i=i, w=w, n=n)) if n >= lo else None
 S = pd.DataFrame(S); S = S.join(x[["season", "week", "team", "opponent", "player_id", "board_name", "prop", "slate", "away_team", "home_team"]], on="i"); S["line"] = S.n - .5; S["chance"] = np.nan
 mods = {"rec_yds": "models/shadow_v07", "rb_rush_yds": "models/shadow_v07", "receptions": "models/addon_v02", "te_rec_yds": "models/addon_v02"}; mods = {k: joblib.load(Path(v) / f"{k}.joblib") for k, v in mods.items()}
-y = S[S.prop.isin(mods)].rename(columns={"board_name": "player_display_name"}).drop(columns="chance"); y["key"] = y.index; o = score_board(y.drop_duplicates(["player_id", "prop", "line"]), mods, d)[["player_id", "prop", "line", "v07_probability_over"]]
-S = S.reset_index().merge(o, on=["player_id", "prop", "line"], how="left").set_index("index"); S["chance"] = S.v07_probability_over
+y = S[S.prop.isin(mods)].rename(columns={"board_name": "player_display_name"}).drop(columns="chance"); y["key"] = y.index; o = score_board(y.drop_duplicates(["player_id", "prop", "line"]), mods, d)[["player_id", "prop", "line", "v07_probability_over", "v07_low_usage_probability"]]
+S = S.reset_index().merge(o, on=["player_id", "prop", "line"], how="left").set_index("index"); S["chance_model"] = S.v07_probability_over
+# From December 26, 2026 the leg chance is centred on FanDuel's main line and price (tested better than the model's own centre).
+S["chance"] = [ladder_chance(mods[r.prop], r.v07_low_usage_probability, x.line[r.i], x.over_odds[r.i], x.under_odds[r.i], [r.n])[0] if r.prop in mods else np.nan for r in S.itertuples()]
+# Only weeks before the slate: once a game is played, its own stats must never reach its features.
+wk = int(x.week.iloc[0]); assert x.week.nunique() == 1; early = lambda f: f[f.season * 100 + f.week < 202600 + wk]; hist, hpbp = early(d["player_stats"]), early(d["pbp"])
 # QB passing from the v0.3 recipe. First prove this local copy reproduces the locked GitHub numbers.
-h = normalize_player_stats(d["player_stats"]); nm = h.sort_values(["season", "week"]).drop_duplicates("player_id", keep="last").set_index("player_id").player_display_name
-q = x[x.prop.isin(["qb_pass_yds", "qb_pass_tds"])].copy(); f = q.assign(player_display_name=q.player_id.map(nm), team=q.team.map(raw), opponent=q.opponent.map(raw)); Z = build_prop_rows(d["player_stats"], f, d["schedules"], pbp=d["pbp"], auxiliary={"injuries": d["injuries"]}); Z.index = q.index
+h = normalize_player_stats(hist); nm = h.sort_values(["season", "week"]).drop_duplicates("player_id", keep="last").set_index("player_id").player_display_name
+q = x[x.prop.isin(["qb_pass_yds", "qb_pass_tds"])].copy(); f = q.assign(player_display_name=q.player_id.map(nm), team=q.team.map(raw), opponent=q.opponent.map(raw)); Z = build_prop_rows(hist, f, d["schedules"], pbp=hpbp, auxiliary={"injuries": d["injuries"]}); Z.index = q.index
 def prob(prop, row, line):
     m = load_model(prop, root=QB); r = row.copy()
     for c in m.categorical_features: r[c] = r[c].astype(object).where(r[c].notna(), "__MISSING__").astype(str)
