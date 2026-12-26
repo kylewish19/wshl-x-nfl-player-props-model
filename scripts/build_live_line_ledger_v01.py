@@ -1,0 +1,16 @@
+import sys; sys.path.insert(0,"scripts")
+import numpy as np,pandas as pd
+from pathlib import Path
+from price_anchor import GROUP,fair_over
+from wshlx_nfl_props.enrichment import _clean_team,_name_key
+S={"2026-11-26 THU":"2026_w12_thanksgiving_pregame_props.csv","2026-11-30 MNF":"2026_w12_mnf_pregame_props.csv","2026-12-03 TNF":"2026_w13_tnf_pregame_props.csv","2026-12-06 SUN":"2026_w13_sunday_early_pregame_props.csv"}
+C=["slate","week","team","player_display_name","prop","line","over_odds","under_odds","model_over","y","hindsight","source"]; R=[]
+ps=pd.read_parquet("data/raw/player_stats.parquet"); ps=ps[(ps.season==2026)&(ps.season_type=="REG")]; key=lambda w,t,n:f"{int(w)}{_clean_team(t)}{_name_key(n)}"; ps["k"]=[key(*z) for z in zip(ps.week,ps.team,ps.player_display_name)]; d=ps.drop_duplicates("k").set_index("k"); st=dict(qb_pass_yds="passing_yards",qb_pass_tds="passing_tds",qb_rush_yds="rushing_yards")
+for s,f in S.items():
+    x=pd.read_csv("predictions/drafts/"+f); x=x[x.prop.isin(st)].copy(); x["model_over"]=np.where(x.pick=="OVER",x.model_probability,1-x.model_probability); a=[d.loc[key(w,t,n),st[p]] for w,t,n,p in zip(x.week,x.team,x.player_display_name,x.prop)]; x["y"]=(np.array(a)>x.line).astype(int); R.append(x.assign(slate=s,hindsight=False,source="v0.3 live draft"))
+nm={v[:-4]:k for k,v in S.items()}
+b=pd.read_csv("reports/2026_12_25_v07_archived_board_check.csv"); b=b[b.prop.isin(["rec_yds","rb_rush_yds"])&b.new_C3.notna()]; R.append(b.assign(slate=b.source.map(nm),model_over=b.new_C3,y=(b.actual>b.line).astype(int),hindsight=True,source="v0.7 scored later from earlier weeks"))
+b=pd.read_csv("reports/2026_12_25_addon_v02_archived_board_check.csv"); b=b[b.addon_v02_probability_over.notna()&b.actual.notna()]; sl={"2026_w2_nyg_lar_addon_props":"2026-09-21 W2","2026_w3_atl_gb_addon_props":"2026-09-24 W3","2026_w12_thanksgiving_props_board":"2026-11-26 THU","2026_w12_mnf_props_board":"2026-11-30 MNF","2026_w13_tnf_props_board":"2026-12-03 TNF","2026_w13_sunday_early_props_board":"2026-12-06 SUN"}; R.append(b.assign(slate=b.source.map(sl),model_over=b.addon_v02_probability_over,y=(b.actual>b.line).astype(int),hindsight=True,source="add-on scored later from earlier weeks"))
+g=pd.read_csv("grading/2026_w16_christmas/player_grades.csv"); g=g[g.actual.notna()&g.prop.ne("sack_yes")]; g["y"]=(g.actual>g.line).astype(int); g["slate"]=np.where(g.slate.str.contains("buf"),"2026-12-25 a","2026-12-25 b"); g["model_over"]=np.where(g.prop.str.startswith("qb_"),np.where(g.pick=="OVER",g.model_probability,1-g.model_probability),np.where(g.card_type=="addon",g.probability_over,g.v07_probability_over)); R.append(g.assign(hindsight=False,source="live lock"))
+L=pd.concat([r[C] for r in R],ignore_index=True); L=L[L.model_over.notna()&L.over_odds.notna()&L.under_odds.notna()]; assert L.slate.notna().all() and not L.duplicated(["slate","team","player_display_name","prop","line"]).any()
+L["group"]=L.prop.map(GROUP); L["fair_over"]=fair_over(L.over_odds,L.under_odds); Path("grading/live_line_ledger").mkdir(exist_ok=True); L.sort_values(["slate","group"]).to_csv("grading/live_line_ledger/ledger.csv",index=False); print(L.groupby(["group","slate"]).size().unstack(fill_value=0).to_string(),len(L))

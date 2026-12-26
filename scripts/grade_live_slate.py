@@ -25,7 +25,7 @@ def tally(x, card, slate, g="grade", u="units", p=None):
     return r
 
 
-OUT.mkdir(parents=True, exist_ok=False); P, G, T = [], [], []
+OUT.mkdir(parents=True, exist_ok=False); P, G, T, N = [], [], [], []
 for s in SL:
     k = json.loads((L / f"{s}_lock.json").read_text()); assert pd.Timestamp(k["locked_at_utc"]) < pd.Timestamp(k["kickoff_utc"])
     for f, h in k["sha256"].items(): assert hashlib.sha256((L / f).read_bytes()).hexdigest() == h, f"{f} changed since lock"
@@ -36,6 +36,8 @@ for s in SL:
     x[["actual", "evidence"]] = [actual(w, i, p) for w, i, p in zip(x.week, x.player_id, x.prop)]; x["odds"] = np.where(x.pick.eq("YES"), x.yes_odds, np.where(x.pick.eq("OVER"), x.over_odds, x.under_odds)); x["grade"] = [grade(*t) for t in zip(x.actual, x.line, x.pick)]; x["units"] = [units(*t) for t in zip(x.grade, x.odds)]
     x["v05_grade"] = [grade(b, c, d) if isinstance(d, str) else None for b, c, d in zip(x.actual, x.line, x.v05_pick)]; x["v05_units"] = [units(b, u if c == "UNDER" else o) if isinstance(b, str) else np.nan for b, c, o, u in zip(x.v05_grade, x.v05_pick, x.over_odds, x.under_odds)]
     x["v07_pick"] = np.where(x.v07_probability_over.isna(), None, np.where(x.v07_probability_over >= .5, "OVER", "UNDER")); x["v07_grade"] = [grade(b, c, d) if isinstance(d, str) else None for b, c, d in zip(x.actual, x.line, x.v07_pick)]; x["v07_units"] = [units(b, u if c == "UNDER" else o) if isinstance(b, str) else np.nan for b, c, o, u in zip(x.v07_grade, x.v07_pick, x.over_odds, x.under_odds)]; x["fractional_sack"] = x.prop.eq("sack_yes") & x.actual.mod(1).gt(0); P.append(x)
+    if (L / f"{s}_price_anchor_shadow.csv").exists():
+        z = pd.read_csv(L / f"{s}_price_anchor_shadow.csv").assign(slate=s); z["actual"] = [actual(w, i, p)[0] for w, i, p in zip(z.week, z.player_id, z.prop)]; z["grade"] = [grade(*t) for t in zip(z.actual, z.line, z.pick)]; z["units"] = [units(*t) for t in zip(z.grade, z.selected_odds)]; N.append(z)
     g = pd.read_csv(L / f"{s}_game_shadow.csv").iloc[0]; c = lambda t: {"LAR": "LA"}.get(t, t); r = sc[(sc.week == g.week) & (sc.home_team == c(g.home_team))]; assert len(r) == 1; r = r.iloc[0]; mg, tot = r.home_score - r.away_score, r.home_score + r.away_score
     for mk in ("spread", "ml", "total"):
         pk = str(g[mk + "_pick"]); t = pk.split()[0]; home = c(t) == c(g.home_team)
@@ -44,6 +46,9 @@ for s in SL:
         else: d, o = mg * (1 if home else -1), g.home_ml if home else g.away_ml
         q = "WIN" if d > 0 else "LOSS" if d < 0 else "PUSH"; G.append(dict(slate=s, market=mk, pick=pk, status=g[mk + "_status"], probability=g[mk + "_probability"], odds=o, away_score=r.away_score, home_score=r.home_score, model_away=g.model_away_points, model_home=g.model_home_points, grade=q, units=units(q, o)))
 P, G = pd.concat(P, ignore_index=True), pd.DataFrame(G)
+if N:
+    N = pd.concat(N, ignore_index=True); N.to_csv(OUT / "price_anchor_grades.csv", index=False); v = N[N.grade.isin(["WIN", "LOSS"])]; y = (v.actual > v.line).astype(int)
+    T += [tally(N[N.status.eq("ANCHOR_BET")], "Price anchor bets", s) for s in ["BOTH"]] if N.status.eq("ANCHOR_BET").any() else []; (OUT / "price_anchor_brier.json").write_text(json.dumps({"rows": len(v), "price": float(((v.fair_over - y) ** 2).mean()), "model": float(((v.model_over - y) ** 2).mean()), "anchored": float(((v.anchored_over - y) ** 2).mean())}))
 for s in [*SL, "BOTH"]:
     x = P if s == "BOTH" else P[P.slate == s]; g = G if s == "BOTH" else G[G.slate == s]; m, a = x[x.card_type.eq("champion")], x[x.card_type.eq("addon")]; v5, v7 = m[m.v05_grade.notna()], m[m.v07_grade.notna()]
     T += [tally(m[m[c].eq(True)], n, s, p="model_probability") for c, n in (("official_card", "Official"), ("top10_accuracy", "Top 10"), ("raw_bets", "Raw bet"), ("strict_consensus", "Strict consensus"))] + [tally(m, "v0.3 all props", s, p="model_probability"), tally(v5, "v0.3 on v0.5 rows", s), tally(v5, "v0.5", s, "v05_grade", "v05_units"), tally(v7, "v0.3 on v0.7 rows", s), tally(v7, "v0.7", s, "v07_grade", "v07_units"), tally(a[a.status.eq("SHADOW_BET")], "Add-on shadow bets", s, p="model_probability"), tally(a, "Add-on all", s, p="model_probability"), tally(g[g.status.eq("BET")], "Game shadow bets", s), tally(g, "Game shadow all", s)]
