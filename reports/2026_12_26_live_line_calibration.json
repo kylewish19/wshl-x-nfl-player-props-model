@@ -1,0 +1,142 @@
+{
+ "rows": 222,
+ "zero_filled": [
+  "Ryan Flournoy",
+  "Calvin Ridley",
+  "Tory Horton"
+ ],
+ "raw": {
+  "record": "67-81",
+  "hit": 0.453,
+  "claimed": 0.684,
+  "units": -21.72
+ },
+ "raw_by_slate": {
+  "W12 Thanksgiving": {
+   "record": "15-24",
+   "hit": 0.385,
+   "claimed": 0.678,
+   "units": -10.56
+  },
+  "W12 MNF": {
+   "record": "6-5",
+   "hit": 0.545,
+   "claimed": 0.67,
+   "units": 0.39
+  },
+  "W13 TNF": {
+   "record": "8-6",
+   "hit": 0.571,
+   "claimed": 0.742,
+   "units": 1.08
+  },
+  "W13 Sunday early": {
+   "record": "27-29",
+   "hit": 0.482,
+   "claimed": 0.674,
+   "units": -5.42
+  },
+  "W16 BUF@DEN": {
+   "record": "9-7",
+   "hit": 0.562,
+   "claimed": 0.674,
+   "units": 0.96
+  },
+  "W16 LAR@SEA": {
+   "record": "2-10",
+   "hit": 0.167,
+   "claimed": 0.703,
+   "units": -8.17
+  }
+ },
+ "raw_by_prop": {
+  "qb_pass_tds": {
+   "record": "2-4",
+   "hit": 0.333,
+   "claimed": 0.709,
+   "units": -2.66
+  },
+  "qb_pass_yds": {
+   "record": "4-10",
+   "hit": 0.286,
+   "claimed": 0.641,
+   "units": -6.46
+  },
+  "qb_rush_yds": {
+   "record": "9-9",
+   "hit": 0.5,
+   "claimed": 0.681,
+   "units": -0.71
+  },
+  "rb_rush_yds": {
+   "record": "13-17",
+   "hit": 0.433,
+   "claimed": 0.706,
+   "units": -5.5
+  },
+  "rec_yds": {
+   "record": "39-41",
+   "hit": 0.487,
+   "claimed": 0.682,
+   "units": -6.4
+  }
+ },
+ "raw_by_side": {
+  "OVER": {
+   "record": "38-47",
+   "hit": 0.447,
+   "claimed": 0.682,
+   "units": -12.94
+  },
+  "UNDER": {
+   "record": "29-34",
+   "hit": 0.46,
+   "claimed": 0.686,
+   "units": -8.78
+  }
+ },
+ "raw_by_claimed": {
+  "[0.57, 0.62)": {
+   "record": "14-21",
+   "hit": 0.4,
+   "claimed": 0.596,
+   "units": -8.49
+  },
+  "[0.62, 0.67)": {
+   "record": "17-21",
+   "hit": 0.447,
+   "claimed": 0.642,
+   "units": -5.71
+  },
+  "[0.67, 0.72)": {
+   "record": "14-19",
+   "hit": 0.424,
+   "claimed": 0.693,
+   "units": -6.98
+  },
+  "[0.72, 0.77)": {
+   "record": "11-9",
+   "hit": 0.55,
+   "claimed": 0.745,
+   "units": 0.73
+  },
+  "[0.77, 1.0)": {
+   "record": "11-11",
+   "hit": 0.5,
+   "claimed": 0.826,
+   "units": -1.27
+  }
+ },
+ "brier": {
+  "model": 0.2869,
+  "market": 0.2498
+ },
+ "model_weight_vs_market": {
+  "best": -0.18,
+  "ci95": [
+   -0.51,
+   0.18
+  ],
+  "note": "0 = trust the price only, 1 = trust the model fully"
+ }
+}

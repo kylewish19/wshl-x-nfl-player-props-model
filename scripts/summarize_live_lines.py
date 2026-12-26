@@ -1,0 +1,17 @@
+"""Pool every archived v0.3 live draft since Thanksgiving at its recorded FanDuel line. Diagnostic; sacks excluded. Args: out.json"""
+import json, sys
+import numpy as np, pandas as pd
+from pathlib import Path
+from sklearn.linear_model import LogisticRegression
+from wshlx_nfl_props.enrichment import _clean_team, _name_key
+S = {"W12 Thanksgiving": "2026_w12_thanksgiving_pregame_props.csv", "W12 MNF": "2026_w12_mnf_pregame_props.csv", "W13 TNF": "2026_w13_tnf_pregame_props.csv", "W13 Sunday early": "2026_w13_sunday_early_pregame_props.csv", "W16 BUF@DEN": "2026_w16_buf_den/predictions.csv", "W16 LAR@SEA": "2026_w16_lar_sea/predictions.csv"}
+STAT = dict(qb_pass_yds="passing_yards", qb_pass_tds="passing_tds", qb_rush_yds="rushing_yards", rb_rush_yds="rushing_yards", rec_yds="receiving_yards")
+x = pd.concat([pd.read_csv(Path("predictions/drafts") / f).assign(slate=s) for s, f in S.items()], ignore_index=True); x = x[x.prop.isin(STAT)].copy(); ps = pd.read_parquet("data/raw/player_stats.parquet"); ps = ps[(ps.season == 2026) & (ps.season_type == "REG")]
+ps["k"] = ps.week.astype(str) + ps.team.map(_clean_team) + ps.player_display_name.map(_name_key); x["k"] = x.week.astype(int).astype(str) + x.team.map(_clean_team) + x.player_display_name.map(_name_key); d = ps.drop_duplicates("k").set_index("k")
+x["actual"] = [d.loc[k, STAT[p]] if k in d.index else 0.0 for k, p in zip(x.k, x.prop)]; x["zero_filled"] = ~x.k.isin(d.index)  # earlier grading confirmed each of these played with zero
+x["y"] = (x.actual > x.line).astype(int); im = lambda o: np.where(o > 0, 100 / (o + 100), -o / (100 - o)); x["mkt"] = im(x.over_odds) / (im(x.over_odds) + im(x.under_odds)); x["p"] = np.where(x.pick == "OVER", x.model_probability, 1 - x.model_probability); x["win"] = np.where(x.pick == "OVER", x.y, 1 - x.y); o = np.where(x.pick == "OVER", x.over_odds, x.under_odds); x["u"] = np.where(x.win == 1, np.where(o > 0, o / 100, 100 / np.abs(o)), -1.); r = x[x.status == "BET"]
+f = lambda z: dict(record=f"{int(z.win.sum())}-{int((1-z.win).sum())}", hit=round(float(z.win.mean()), 3), claimed=round(float(z.model_probability.mean()), 3), units=round(float(z.u.sum()), 2)); L = lambda q: np.log(np.clip(q, .02, .98) / (1 - np.clip(q, .02, .98)))
+out = dict(rows=len(x), zero_filled=x[x.zero_filled].player_display_name.tolist(), raw=f(r), raw_by_slate={k: f(z) for k, z in r.groupby("slate", sort=False)}, raw_by_prop={k: f(z) for k, z in r.groupby("prop")}, raw_by_side={k: f(z) for k, z in r.groupby("pick")}, raw_by_claimed={str(k): f(z) for k, z in r.groupby(pd.cut(r.model_probability, [.57, .62, .67, .72, .77, 1], right=False), observed=True)}, brier=dict(model=round(float(((x.p - x.y) ** 2).mean()), 4), market=round(float(((x.mkt - x.y) ** 2).mean()), 4)))
+gp = x.k.to_numpy(); u = np.unique(gp); rng = np.random.default_rng(42); idx = {k: np.where(gp == k)[0] for k in u}; X = (L(x.p) - L(x.mkt)).to_numpy(); M = L(x.mkt).to_numpy(); Y = x.y.to_numpy()
+def w(i): g = np.linspace(-1, 1.5, 251); q = 1 / (1 + np.exp(-(M[i][:, None] + X[i][:, None] * g))); return g[np.argmin(-(Y[i][:, None] * np.log(q) + (1 - Y[i][:, None]) * np.log(1 - q)).mean(0))]
+bs = [w(np.concatenate([idx[k] for k in rng.choice(u, len(u))])) for _ in range(1000)]; out["model_weight_vs_market"] = dict(best=round(float(w(np.arange(len(x)))), 2), ci95=[round(float(v), 2) for v in np.quantile(bs, [.025, .975])], note="0 = trust the price only, 1 = trust the model fully"); Path(sys.argv[1]).write_text(json.dumps(out, indent=1)); print(json.dumps(out, indent=1))

@@ -1,0 +1,33 @@
+{
+ "completed_games": 228,
+ "expected_team_weeks": 456,
+ "sources": {
+  "player_stats": {
+   "rows": 15779,
+   "missing": [],
+   "extra": []
+  },
+  "team_stats": {
+   "rows": 456,
+   "missing": [],
+   "extra": []
+  },
+  "snap_counts": {
+   "rows": 21288,
+   "missing": [],
+   "extra": []
+  },
+  "pbp": {
+   "rows": 37520,
+   "missing": [],
+   "extra": []
+  }
+ },
+ "revised_old_rows": {
+  "changed": 0,
+  "dropped": 0,
+  "examples": []
+ },
+ "pbp_games": 228,
+ "pbp_score_mismatch": 0
+}
