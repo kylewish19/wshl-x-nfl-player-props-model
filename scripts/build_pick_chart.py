@@ -27,7 +27,10 @@ for s in SL:
     m["official"] = [(n, q, l) in set(zip(off.player_display_name, off.prop, off.line)) for n, q, l in zip(m.player_display_name, m.prop, m.line)]
     a = a[a.probability_over.notna()].assign(board_name=lambda q: q.player_display_name, v07_probability_over=np.nan, official=False, context_ok=np.nan, context_reason="")
     c = ["season", "week", "team", "opponent", "player_id", "board_name", "prop", "line", "over_odds", "under_odds", "yes_odds", "away_team", "home_team", "kickoff_utc", "model_point", "pick", "model_probability", "status", "v07_probability_over", "official", "context_ok", "context_reason"]
-    rows.append(pd.concat([m[c], a[c]], ignore_index=True).assign(slate=s))
+    # players the main run refused (such as a shared name) still get last-10 data and alternate pricing from the v0.7 shadow
+    w = v[v.v07_probability_over.notna()]; w = w[[(i, q) not in set(zip(m.player_id, m.prop)) for i, q in zip(w.player_id, w.prop)]]
+    w = w.assign(board_name=w.player_display_name, kickoff_utc=m.kickoff_utc.iloc[0], model_point=w.v07_point, pick=np.where(w.v07_probability_over >= .5, "OVER", "UNDER"), model_probability=np.maximum(w.v07_probability_over, 1 - w.v07_probability_over), status="", official=False, context_ok=np.nan, context_reason="v0.7 only")
+    rows.append(pd.concat([m[c], a[c], w.reindex(columns=c)], ignore_index=True).assign(slate=s))
 x = pd.concat(rows, ignore_index=True); cur = cur[cur.week < x.week.min()]
 allp = cur.groupby(["opponent_team", "grp"])[sorted(set(STAT.values()))].sum(); gp = cur.groupby("opponent_team").week.nunique(); per = allp.div(gp, axis=0, level=0); rank = per.groupby(level=1).rank(ascending=False, method="min").astype(int); avg = per.groupby(level=1).mean()
 raw = lambda t: "LA" if t == "LAR" else t

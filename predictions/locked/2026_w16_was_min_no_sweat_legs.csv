@@ -1,0 +1,12 @@
+season,week,game,team,player_id,board_name,prop,n,hits,chance,tier,main,def_rank,leg,locked_at_utc,fanduel_price,offered
+2026,16,WAS @ MIN,MIN,00-0036322,Justin Jefferson,receptions,3.0,10,0.9689824711455146,No sweat,6.5,6.0,Justin Jefferson 3+ receptions,2026-12-26T17:06:12.667238+00:00,,False
+2026,16,WAS @ MIN,WAS,00-0040242,Jacory Croskey-Merritt,rb_rush_yds,10.0,10,0.9410011827994406,No sweat,49.5,15.0,Jacory Croskey-Merritt 10+ rushing yards,2026-12-26T17:06:12.667238+00:00,,False
+2026,16,WAS @ MIN,MIN,00-0036322,Justin Jefferson,receptions,4.0,9,0.9208685931431833,"Model 90%+, not 10 of 10",6.5,6.0,Justin Jefferson 4+ receptions,2026-12-26T17:06:12.667238+00:00,,False
+2026,16,WAS @ MIN,MIN,00-0036322,Justin Jefferson,rec_yds,30.0,10,0.913070508268323,No sweat,78.5,12.0,Justin Jefferson 30+ receiving yards,2026-12-26T17:06:12.667238+00:00,,False
+2026,16,WAS @ MIN,WAS,00-0041040,Antonio Williams,receptions,2.0,10,0.8619397463772738,"10 of 10, model under 90%",3.5,27.0,Antonio Williams 2+ receptions,2026-12-26T17:06:12.667238+00:00,-1450.0,True
+2026,16,WAS @ MIN,MIN,00-0033293,Aaron Jones,rb_rush_yds,15.0,10,0.8320397980946972,"10 of 10, model under 90%",33.5,23.0,Aaron Jones 15+ rushing yards,2026-12-26T17:06:12.667238+00:00,-800.0,True
+2026,16,WAS @ MIN,WAS,00-0041040,Antonio Williams,rec_yds,15.0,10,0.8291118341218688,"10 of 10, model under 90%",42.5,27.0,Antonio Williams 15+ receiving yards,2026-12-26T17:06:12.667238+00:00,-1000.0,True
+2026,16,WAS @ MIN,MIN,00-0037525,Jordan Mason,rb_rush_yds,20.0,10,0.7995550407662173,"10 of 10, model under 90%",45.5,23.0,Jordan Mason 20+ rushing yards,2026-12-26T17:06:12.667238+00:00,-700.0,True
+2026,16,WAS @ MIN,MIN,00-0029604,Kirk Cousins,qb_pass_yds,175.0,10,0.7781934794227686,"10 of 10, model under 90%",244.5,3.0,Kirk Cousins 175+ passing yards,2026-12-26T17:06:12.667238+00:00,-750.0,True
+2026,16,WAS @ MIN,WAS,00-0031588,Stefon Diggs,receptions,3.0,10,0.7254022466631281,"10 of 10, model under 90%",3.5,27.0,Stefon Diggs 3+ receptions,2026-12-26T17:06:12.667238+00:00,-390.0,True
+2026,16,WAS @ MIN,WAS,00-0031588,Stefon Diggs,rec_yds,30.0,10,0.6317535550558466,"10 of 10, model under 90%",40.5,27.0,Stefon Diggs 30+ receiving yards,2026-12-26T17:06:12.667238+00:00,-225.0,True
