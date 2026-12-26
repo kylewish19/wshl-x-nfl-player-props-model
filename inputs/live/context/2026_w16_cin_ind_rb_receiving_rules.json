@@ -1,0 +1,23 @@
+{
+  "written_before_model_output": true,
+  "supplement_to": "2026_w16_cin_ind",
+  "why": "three running back receiving yards lines were on the board but wrongly recorded as unsupported and left out of the main run",
+  "recent_form_check": "fail when the picked side cleared the line in 1 or fewer of the player's last 5 games",
+  "sources": [
+    "same as 2026_w16_cin_ind_rules.json"
+  ],
+  "not_valid_until_confirmed_active": {
+    "Chase Brown": "questionable, ankle",
+    "Samaje Perine": "workload depends on whether Chase Brown plays"
+  },
+  "fail_both_sides": [
+    {
+      "player": "Samaje Perine",
+      "props": [
+        "rec_yds"
+      ],
+      "reason": "under 3 targets a game over last three"
+    }
+  ],
+  "fail_one_side": []
+}

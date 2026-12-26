@@ -1,0 +1,4 @@
+season,week,team,player_display_name,prop,line,opponent,sportsbook,observed_at_utc,over_odds,under_odds,yes_odds,away_team,home_team
+2026,16,IND,Jonathan Taylor,rec_yds,24.5,CIN,FanDuel,2026-12-26T15:52:38Z,-113.0,-113.0,,CIN,IND
+2026,16,CIN,Chase Brown,rec_yds,19.5,IND,FanDuel,2026-12-26T15:52:38Z,-113.0,-113.0,,CIN,IND
+2026,16,CIN,Samaje Perine,rec_yds,7.5,IND,FanDuel,2026-12-26T15:52:53Z,-113.0,-113.0,,CIN,IND
