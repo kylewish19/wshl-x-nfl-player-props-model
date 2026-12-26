@@ -1,0 +1,11 @@
+{
+  "locked_at_utc": "2026-12-26T16:18:16.387359+00:00",
+  "kickoff_utc": "2026-12-26 21:30:00+00:00",
+  "status": "tracking only; separate from Official, Top 10, Raw and shadow cards",
+  "rule": "10 of last 10 this season at a ladder number and chance 90%+ = no sweat; chance starts from FanDuel's main line",
+  "result": "five numbers met the rule but none was on the FanDuel screens, so there are no no-sweat plays or parlays for this game",
+  "sha256": {
+    "2026_w16_cin_ind_no_sweat_legs.csv": "3f1c1556355137c5c37784558c8b797d949935d8b16723fe8942939cd6ff92d4",
+    "2026_w16_cin_ind_alt_line_check.csv": "6d99b0f14d3f1975fcefe0e217b9ff0df83a83bc8ef6f773e451e0ea8a5bd31f"
+  }
+}

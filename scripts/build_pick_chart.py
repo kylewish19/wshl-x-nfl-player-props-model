@@ -1,6 +1,6 @@
 """Chart data for reviewed slates: last 10 games, defense rank vs position, steady numbers and no-sweat legs.
 Reads locked drafts; never changes them. Args: cache_dir qb_model_root out.pkl slate [slate ...]"""
-import pickle, sys, warnings
+import os, pickle, sys, warnings
 from pathlib import Path
 import joblib, numpy as np, pandas as pd
 from wshlx_nfl_props.data import load_raw
@@ -16,8 +16,9 @@ STEP = {"rec_yds": (5, 10), "te_rec_yds": (5, 10), "rb_rush_yds": (5, 10), "qb_p
 GRP = {"QB": "QB", "RB": "RB", "FB": "RB", "WR": "WR", "TE": "TE"}; DEFSTAT = {**STAT}
 d = load_raw(); B = pd.read_parquet(C / "B.parquet"); cur = B[(B.season == 2026) & B.position.isin(GRP)].copy(); cur["receptions"] = cur.receptions.fillna(0); cur["grp"] = cur.position.map(GRP)
 sc = d["schedules"].copy(); d["schedules"] = sc
-for s in SL:  # pregame lines come from the captured board, so projections match the locked run
-    g = pd.read_csv(f"inputs/live/{s}_game_board.csv").iloc[0]; k = sc.season.eq(g.season) & sc.week.eq(g.week) & sc.home_team.eq(g.home_team) & sc.game_type.eq("REG"); assert k.sum() == 1; sc.loc[k, "spread_line"], sc.loc[k, "total_line"] = -float(g.home_spread), float(g.total_line)
+for s in SL:  # pregame lines come from the captured board; set CHART_SNAPSHOT_LINES=1 (with the snapshot's data) when the locked run used older lines
+    g = pd.read_csv(f"inputs/live/{s}_game_board.csv").iloc[0]; k = sc.season.eq(g.season) & sc.week.eq(g.week) & sc.home_team.eq(g.home_team) & sc.game_type.eq("REG"); assert k.sum() == 1
+    if not os.environ.get("CHART_SNAPSHOT_LINES"): sc.loc[k, "spread_line"], sc.loc[k, "total_line"] = -float(g.home_spread), float(g.total_line)
     sc.loc[k, ["temp", "wind"]] = np.nan  # filled in only after a game, so never available pregame
 rows = []
 for s in SL:

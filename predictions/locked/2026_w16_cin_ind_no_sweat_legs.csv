@@ -1,0 +1,13 @@
+season,week,game,team,player_id,board_name,prop,n,hits,chance,tier,main,def_rank,leg,locked_at_utc,fanduel_price,offered
+2026,16,CIN @ IND,CIN,00-0036900,Ja'Marr Chase,rec_yds,15.0,10,1.0,No sweat,95.5,17.0,Ja'Marr Chase 15+ receiving yards,2026-12-26T16:18:16.387359+00:00,,False
+2026,16,CIN @ IND,CIN,00-0036900,Ja'Marr Chase,rec_yds,30.0,9,0.9824284958294777,"Model 90%+, not 10 of 10",95.5,17.0,Ja'Marr Chase 30+ receiving yards,2026-12-26T16:18:16.387359+00:00,,False
+2026,16,CIN @ IND,CIN,00-0036442,Joe Burrow,qb_pass_yds,125.0,10,0.9716729021913415,No sweat,294.5,23.0,Joe Burrow 125+ passing yards,2026-12-26T16:18:16.387359+00:00,,False
+2026,16,CIN @ IND,IND,00-0036223,Jonathan Taylor,rb_rush_yds,15.0,10,0.9499166980643663,No sweat,57.5,20.0,Jonathan Taylor 15+ rushing yards,2026-12-26T16:18:16.387359+00:00,,False
+2026,16,CIN @ IND,CIN,00-0036410,Tee Higgins,rec_yds,20.0,10,0.9432948017595856,No sweat,74.5,17.0,Tee Higgins 20+ receiving yards,2026-12-26T16:18:16.387359+00:00,,False
+2026,16,CIN @ IND,IND,00-0040128,Tyler Warren,receptions,2.0,9,0.9256313384229354,"Model 90%+, not 10 of 10",4.5,7.0,Tyler Warren 2+ receptions,2026-12-26T16:18:16.387359+00:00,,False
+2026,16,CIN @ IND,CIN,00-0036410,Tee Higgins,receptions,2.0,10,0.9182517607241781,No sweat,4.5,23.0,Tee Higgins 2+ receptions,2026-12-26T16:18:16.387359+00:00,,False
+2026,16,CIN @ IND,IND,00-0036223,Jonathan Taylor,rb_rush_yds,20.0,9,0.9170795479955958,"Model 90%+, not 10 of 10",57.5,20.0,Jonathan Taylor 20+ rushing yards,2026-12-26T16:18:16.387359+00:00,,False
+2026,16,CIN @ IND,CIN,00-0036442,Joe Burrow,qb_pass_yds,175.0,9,0.9096739711384286,"Model 90%+, not 10 of 10",294.5,23.0,Joe Burrow 175+ passing yards,2026-12-26T16:18:16.387359+00:00,,False
+2026,16,CIN @ IND,IND,00-0040128,Tyler Warren,te_rec_yds,15.0,9,0.909603512359895,"Model 90%+, not 10 of 10",44.5,1.0,Tyler Warren 15+ receiving yards,2026-12-26T16:18:16.387359+00:00,-1450.0,True
+2026,16,CIN @ IND,CIN,00-0036442,Joe Burrow,qb_pass_tds,1.0,8,0.9033080126998948,"Model 90%+, not 10 of 10",2.5,13.0,Joe Burrow 1+ passing TDs,2026-12-26T16:18:16.387359+00:00,,False
+2026,16,CIN @ IND,IND,00-0036223,Jonathan Taylor,receptions,2.0,10,0.8516899728787244,"10 of 10, model under 90%",3.5,13.0,Jonathan Taylor 2+ receptions,2026-12-26T16:18:16.387359+00:00,-750.0,True
