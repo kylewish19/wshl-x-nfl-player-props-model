@@ -1,0 +1,5 @@
+season,week,team,player_display_name,prop,line,opponent,sportsbook,observed_at_utc,over_odds,under_odds,yes_odds,away_team,home_team
+2026,16,WAS,Jayden Daniels,qb_pass_yds,187.5,MIN,FanDuel,2026-12-26T16:22:43Z,-113,-113,,WAS,MIN
+2026,16,MIN,Kirk Cousins,qb_pass_yds,244.5,WAS,FanDuel,2026-12-26T16:22:43Z,-113,-113,,WAS,MIN
+2026,16,MIN,Kirk Cousins,qb_pass_tds,1.5,WAS,FanDuel,2026-12-26T16:22:43Z,-160,122,,WAS,MIN
+2026,16,WAS,Jayden Daniels,qb_pass_tds,0.5,MIN,FanDuel,2026-12-26T16:22:43Z,-215,162,,WAS,MIN
