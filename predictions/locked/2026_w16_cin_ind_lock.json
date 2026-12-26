@@ -1,0 +1,47 @@
+{
+  "locked_at_utc": "2026-12-26T16:05:24.510920+00:00",
+  "kickoff_utc": "2026-12-26T21:30:00+00:00",
+  "prices_observed_utc": [
+    "2026-12-26T15:43:14Z",
+    "2026-12-26T15:54:40Z"
+  ],
+  "run_id": 51971626712,
+  "artifact_id": 17921875216,
+  "models": {
+    "status": "ready_for_reviewed_drafts",
+    "training_cutoff": "2026-12-25T05:00:00Z",
+    "completed_games": 225,
+    "scikit_learn": "1.9.1",
+    "run_id": 51809764106,
+    "official": {
+      "version": "0.3.0",
+      "artifact_id": 17858153140,
+      "model_root": "models/official"
+    },
+    "shadow": {
+      "version": "0.5.0-shadow",
+      "artifact_id": 17858535716,
+      "model_root": "models/challenger_v05"
+    },
+    "game_markets": {
+      "artifact_id": 17857733018,
+      "model_root": "models/game_markets_w13_tnf_shadow"
+    },
+    "raw_snapshot_2026_artifact_id": 17857975459
+  },
+  "notes": [
+    "Locked before the inactive lists. Any pick on a player ruled inactive is void.",
+    "Joe Burrow under 2.5 passing TDs (+100) passes every rule except the pre-written confirmed-active hold; it can only become official in a separate supplement written before kickoff once he is confirmed active."
+  ],
+  "sha256": {
+    "2026_w16_cin_ind_official_card.csv": "f07c78f87cccc20946d0fb6a71cfb46e68222d8688b45947b60334c655f2e8f8",
+    "2026_w16_cin_ind_top10_accuracy.csv": "cec40f3418ac7760219153268f21cb64a826bf18751f751fc63ca7cef4303179",
+    "2026_w16_cin_ind_raw_bets.csv": "9d48e8f34144704083e2283f1c5a838af2185c12199f7e5b6bcd97284f598868",
+    "2026_w16_cin_ind_strict_consensus.csv": "9fd673a9e9938dc282fab31d767268d53e6f4a44d2dc2b77c69e77454e1a87e6",
+    "2026_w16_cin_ind_v07_shadow.csv": "6ce52d614b41ba7294d8f8ada63453da96769966b00a5478ed366616866f4dc2",
+    "2026_w16_cin_ind_addon_shadow_card.csv": "28820186bd5b5fd8226f4d28de3ad2dd1eb79f02b7cdba84bbf3b008c801ca62",
+    "2026_w16_cin_ind_game_shadow.csv": "c5a4a44dd062c7d977e9e1f5890c66045fe8f886bd81e7d29340fa8fed6d4e50",
+    "2026_w16_cin_ind_context_review.csv": "460275893ddfcaa44d82ac7d428b45a425e82a65f1998b02074ea42780517031",
+    "2026_w16_cin_ind_price_anchor_shadow.csv": "633dfbffd4979df67955912714c7b005d1ec331051f1a51824c74eae9b5a155e"
+  }
+}
