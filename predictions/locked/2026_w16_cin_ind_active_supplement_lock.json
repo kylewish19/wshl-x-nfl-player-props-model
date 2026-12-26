@@ -1,0 +1,37 @@
+{
+  "locked_at_utc": "2026-12-26T20:13:26.002844+00:00",
+  "kickoff_utc": "2026-12-26 21:30:00+00:00",
+  "supplement_to": "2026_w16_cin_ind",
+  "official_added": [
+    "Joe Burrow under 2.5 passing TDs (+100, price observed 2026-12-26T15:43Z; not re-checked after the inactives)"
+  ],
+  "inactives": {
+    "CIN": [
+      "Chase Brown",
+      "Swayze Bozeman",
+      "Cedric Johnson",
+      "Brian Parker",
+      "Jacob Bayer",
+      "Colbie Young",
+      "Landon Robinson"
+    ],
+    "IND": [
+      "Shane Buechele",
+      "Easton Kilty",
+      "Wanya Morris",
+      "C.J. Ravenell",
+      "Justin Walley"
+    ]
+  },
+  "void_if_ungraded": [
+    "Every Chase Brown and Cedric Johnson row in the main and running back receiving files is void: ruled inactive before kickoff"
+  ],
+  "sources": [
+    "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chase-brown-is-inactive-for-the-bengals-on-saturday-afternoon",
+    "https://sports.yahoo.com/nfl/live/bengals-colts-score-live-updates-highlights-stats-week-16-saturday-200648110.html"
+  ],
+  "note": "Model output, lines and the main locked files are unchanged. Model numbers were made before Brown was ruled out.",
+  "sha256": {
+    "2026_w16_cin_ind_active_supplement_official_card.csv": "79f90a78127781c89d398871a3e44e8663310867ec005eb9c1b1eaf452104cdb"
+  }
+}
