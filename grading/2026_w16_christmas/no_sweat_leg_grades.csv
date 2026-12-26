@@ -1,0 +1,13 @@
+season,week,game,team,player_id,board_name,prop,n,hits,chance,tier,main,def_rank,leg,locked_at_utc,fanduel_price,actual,grade
+2026,16,LAR @ SEA,LAR,00-0039738,Blake Corum,rb_rush_yds,15.0,10,0.9933213175848143,No sweat,73.5,31.0,Blake Corum 15+ rushing yards,2026-12-25T20:03:51.977952+00:00,,56.0,WIN
+2026,16,LAR @ SEA,SEA,00-0038543,Jaxon Smith-Njigba,receptions,2.0,10,0.9452029442716504,No sweat,6.5,29.0,Jaxon Smith-Njigba 2+ receptions,2026-12-25T20:03:51.977952+00:00,,9.0,WIN
+2026,16,BUF @ DEN,BUF,00-0034827,D.J. Moore,rec_yds,10.0,10,0.9259995648674538,No sweat,55.5,30.0,D.J. Moore 10+ receiving yards,2026-12-25T20:03:51.977952+00:00,,70.0,WIN
+2026,16,LAR @ SEA,SEA,00-0038797,Emanuel Wilson,rb_rush_yds,10.0,9,0.9123054236452759,"Model 90%+, not 10 of 10",48.5,29.0,Emanuel Wilson 10+ rushing yards,2026-12-25T20:03:51.977952+00:00,,113.0,WIN
+2026,16,LAR @ SEA,LAR,00-0039738,Blake Corum,rb_rush_yds,40.0,9,0.9112186962095881,"Model 90%+, not 10 of 10",73.5,31.0,Blake Corum 40+ rushing yards,2026-12-25T20:03:51.977952+00:00,,56.0,WIN
+2026,16,BUF @ DEN,BUF,00-0037261,Khalil Shakir,receptions,2.0,10,0.8912143680962674,"10 of 10, model under 90%",4.5,30.0,Khalil Shakir 2+ receptions,2026-12-25T20:03:51.977952+00:00,,7.0,WIN
+2026,16,LAR @ SEA,SEA,00-0038543,Jaxon Smith-Njigba,rec_yds,30.0,10,0.8859520307099387,"10 of 10, model under 90%",97.5,29.0,Jaxon Smith-Njigba 30+ receiving yards,2026-12-25T20:03:51.977952+00:00,,121.0,WIN
+2026,16,LAR @ SEA,SEA,00-0034869,Sam Darnold,qb_pass_yds,125.0,10,0.8647781934794228,"10 of 10, model under 90%",227.5,29.0,Sam Darnold 125+ passing yards,2026-12-25T20:03:51.977952+00:00,,173.0,WIN
+2026,16,BUF @ DEN,DEN,00-0036613,Jaylen Waddle,rec_yds,10.0,10,0.862679015368037,"10 of 10, model under 90%",38.5,14.0,Jaylen Waddle 10+ receiving yards,2026-12-25T20:03:51.977952+00:00,,49.0,WIN
+2026,16,LAR @ SEA,LAR,00-0037840,Kyren Williams,rb_rush_yds,10.0,10,0.8263775625828018,"10 of 10, model under 90%",20.5,31.0,Kyren Williams 10+ rushing yards,2026-12-25T20:03:51.977952+00:00,,14.0,WIN
+2026,16,BUF @ DEN,BUF,00-0037261,Khalil Shakir,rec_yds,25.0,10,0.7981852821918867,"10 of 10, model under 90%",53.5,30.0,Khalil Shakir 25+ receiving yards,2026-12-25T20:03:51.977952+00:00,,103.0,WIN
+2026,16,BUF @ DEN,BUF,00-0037248,James Cook,rb_rush_yds,50.0,10,0.7758090369795572,"10 of 10, model under 90%",92.5,14.0,James Cook 50+ rushing yards,2026-12-25T20:03:51.977952+00:00,,56.0,WIN

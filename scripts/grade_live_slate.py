@@ -1,0 +1,58 @@
+"""Grade locked live slates from nflverse. Verifies lock hashes and pregame timestamps first; writes a new folder only.
+Args: outdir slate [slate ...]"""
+import hashlib, json, sys
+from pathlib import Path
+import numpy as np, pandas as pd
+
+OUT = Path(sys.argv[1]); SL = sys.argv[2:]; L = Path("predictions/locked"); R = Path("data/raw")
+STAT = dict(qb_pass_yds="passing_yards", qb_pass_tds="passing_tds", qb_rush_yds="rushing_yards", rb_rush_yds="rushing_yards", rec_yds="receiving_yards", te_rec_yds="receiving_yards", receptions="receptions", sack_yes="def_sacks")
+ps = pd.read_parquet(R / "player_stats.parquet"); ps = ps[(ps.season == 2026) & (ps.season_type == "REG")].set_index(["week", "player_id"]); sn = pd.read_parquet(R / "snap_counts.parquet"); sn = sn[sn.season == 2026]
+ro = pd.read_parquet(R / "weekly_rosters.parquet"); ro = ro[ro.season == 2026]; ids = ro.dropna(subset=["pfr_id", "gsis_id"]).drop_duplicates("pfr_id").set_index("pfr_id").gsis_id; sn["pid"] = sn.pfr_player_id.map(ids); played = sn.set_index(["week", "pid"])[["offense_snaps", "defense_snaps"]].max(axis=1)
+sc = pd.read_parquet(R / "schedules.parquet"); sc = sc[sc.season == 2026]
+
+
+def actual(w, pid, prop):
+    if (w, pid) in ps.index: return float(ps.loc[(w, pid), STAT[prop]]), "stat row"
+    if (w, pid) in played.index and np.max(played.loc[(w, pid)]) > 0: return 0.0, "snaps, no stat row"
+    return np.nan, "did not play"
+
+
+def units(g, o): return 0.0 if g in ("PUSH", "VOID") else -1.0 if g == "LOSS" else np.nan if pd.isna(o) else o / 100 if o > 0 else 100 / abs(o)
+def grade(a, line, side): return "VOID" if np.isnan(a) else "PUSH" if a == line else "WIN" if (a > line) == (side != "UNDER") else "LOSS"
+def tally(x, card, slate, g="grade", u="units", p=None):
+    c = x[g].value_counts(); w, l = int(c.get("WIN", 0)), int(c.get("LOSS", 0)); r = dict(slate=slate, card=card, wins=w, losses=l, push_void=int(len(x) - w - l), units=round(float(x[u].sum()), 3), hit=round(w / max(w + l, 1), 3))
+    if p: r["claimed"] = round(float(x.loc[x[g].isin(["WIN", "LOSS"]), p].mean()), 3)
+    return r
+
+
+OUT.mkdir(parents=True, exist_ok=False); P, G, T = [], [], []
+for s in SL:
+    k = json.loads((L / f"{s}_lock.json").read_text()); assert pd.Timestamp(k["locked_at_utc"]) < pd.Timestamp(k["kickoff_utc"])
+    for f, h in k["sha256"].items(): assert hashlib.sha256((L / f).read_bytes()).hexdigest() == h, f"{f} changed since lock"
+    m = pd.read_csv(Path("predictions/drafts") / s / "predictions.csv"); key = ["player_display_name", "prop", "line"]; has = lambda n: set(map(tuple, pd.read_csv(L / f"{s}_{n}.csv")[key].to_numpy()))
+    for n in ("official_card", "top10_accuracy", "raw_bets", "strict_consensus"): z = has(n); m[n] = [t in z for t in map(tuple, m[key].to_numpy())]; assert m[n].sum() == len(z)
+    m = m.merge(pd.read_csv(L / f"{s}_v07_shadow.csv")[["player_id", "prop", "v07_probability_over", "v07_point", "v07_low_usage_probability"]], on=["player_id", "prop"], how="left").merge(pd.read_csv(L / f"{s}_context_review.csv")[key + ["context_ok", "context_reason"]], on=key, how="left"); m["card_type"] = "champion"
+    a = pd.read_csv(L / f"{s}_addon_shadow_card.csv"); a = a[a.probability_over.notna()].assign(card_type="addon", board_name=lambda q: q.player_display_name); x = pd.concat([m, a], ignore_index=True).assign(slate=s)
+    x[["actual", "evidence"]] = [actual(w, i, p) for w, i, p in zip(x.week, x.player_id, x.prop)]; x["odds"] = np.where(x.pick.eq("YES"), x.yes_odds, np.where(x.pick.eq("OVER"), x.over_odds, x.under_odds)); x["grade"] = [grade(*t) for t in zip(x.actual, x.line, x.pick)]; x["units"] = [units(*t) for t in zip(x.grade, x.odds)]
+    x["v05_grade"] = [grade(b, c, d) if isinstance(d, str) else None for b, c, d in zip(x.actual, x.line, x.v05_pick)]; x["v05_units"] = [units(b, u if c == "UNDER" else o) if isinstance(b, str) else np.nan for b, c, o, u in zip(x.v05_grade, x.v05_pick, x.over_odds, x.under_odds)]
+    x["v07_pick"] = np.where(x.v07_probability_over.isna(), None, np.where(x.v07_probability_over >= .5, "OVER", "UNDER")); x["v07_grade"] = [grade(b, c, d) if isinstance(d, str) else None for b, c, d in zip(x.actual, x.line, x.v07_pick)]; x["v07_units"] = [units(b, u if c == "UNDER" else o) if isinstance(b, str) else np.nan for b, c, o, u in zip(x.v07_grade, x.v07_pick, x.over_odds, x.under_odds)]; x["fractional_sack"] = x.prop.eq("sack_yes") & x.actual.mod(1).gt(0); P.append(x)
+    g = pd.read_csv(L / f"{s}_game_shadow.csv").iloc[0]; c = lambda t: {"LAR": "LA"}.get(t, t); r = sc[(sc.week == g.week) & (sc.home_team == c(g.home_team))]; assert len(r) == 1; r = r.iloc[0]; mg, tot = r.home_score - r.away_score, r.home_score + r.away_score
+    for mk in ("spread", "ml", "total"):
+        pk = str(g[mk + "_pick"]); t = pk.split()[0]; home = c(t) == c(g.home_team)
+        if mk == "total": d, o = (tot - g.total_line) * (1 if t == "OVER" else -1), g.over_odds if t == "OVER" else g.under_odds
+        elif mk == "spread": d, o = (mg + g.home_spread) * (1 if home else -1), g.home_spread_odds if home else g.away_spread_odds
+        else: d, o = mg * (1 if home else -1), g.home_ml if home else g.away_ml
+        q = "WIN" if d > 0 else "LOSS" if d < 0 else "PUSH"; G.append(dict(slate=s, market=mk, pick=pk, status=g[mk + "_status"], probability=g[mk + "_probability"], odds=o, away_score=r.away_score, home_score=r.home_score, model_away=g.model_away_points, model_home=g.model_home_points, grade=q, units=units(q, o)))
+P, G = pd.concat(P, ignore_index=True), pd.DataFrame(G)
+for s in [*SL, "BOTH"]:
+    x = P if s == "BOTH" else P[P.slate == s]; g = G if s == "BOTH" else G[G.slate == s]; m, a = x[x.card_type.eq("champion")], x[x.card_type.eq("addon")]; v5, v7 = m[m.v05_grade.notna()], m[m.v07_grade.notna()]
+    T += [tally(m[m[c].eq(True)], n, s, p="model_probability") for c, n in (("official_card", "Official"), ("top10_accuracy", "Top 10"), ("raw_bets", "Raw bet"), ("strict_consensus", "Strict consensus"))] + [tally(m, "v0.3 all props", s, p="model_probability"), tally(v5, "v0.3 on v0.5 rows", s), tally(v5, "v0.5", s, "v05_grade", "v05_units"), tally(v7, "v0.3 on v0.7 rows", s), tally(v7, "v0.7", s, "v07_grade", "v07_units"), tally(a[a.status.eq("SHADOW_BET")], "Add-on shadow bets", s, p="model_probability"), tally(a, "Add-on all", s, p="model_probability"), tally(g[g.status.eq("BET")], "Game shadow bets", s), tally(g, "Game shadow all", s)]
+P.to_csv(OUT / "player_grades.csv", index=False); G.to_csv(OUT / "game_shadow_grades.csv", index=False); pd.DataFrame(T).to_csv(OUT / "summary.csv", index=False)
+f = L / "2026_w16_christmas_no_sweat_legs.csv"
+if f.exists():
+    k = json.loads((L / "2026_w16_christmas_no_sweat_lock.json").read_text()); assert all(hashlib.sha256((L / n).read_bytes()).hexdigest() == h for n, h in k["sha256"].items()); l = pd.read_csv(f); l["actual"] = [actual(w, i, p)[0] for w, i, p in zip(l.week, l.player_id, l.prop)]; l["grade"] = np.where(l.actual >= l.n, "WIN", "LOSS"); l.to_csv(OUT / "no_sweat_leg_grades.csv", index=False)
+    pr = pd.read_csv(L / "2026_w16_christmas_no_sweat_parlays.csv"); nm = {v: k for k, v in {**STAT}.items()}; lookup = P.drop_duplicates(["board_name", "prop"]).set_index(["board_name", "prop"]).actual; tr = {"receiving yards": ("rec_yds", "te_rec_yds"), "receptions": ("receptions",), "rushing yards": ("rb_rush_yds",), "passing yards": ("qb_pass_yds",)}; res = []
+    for q in pr.itertuples(index=False):
+        for z in q[1:5]:
+            if isinstance(z, str): n = next(t for t in tr if z.endswith(t)); h = z[:-len(n)].strip().rsplit(" ", 1); v = next(lookup[(h[0], w)] for w in tr[n] if (h[0], w) in lookup.index); res.append(dict(parlay=q[0], leg=z, need=int(h[1][:-1]), actual=v, hit=v >= int(h[1][:-1])))
+    pd.DataFrame(res).to_csv(OUT / "no_sweat_parlay_grades.csv", index=False)
