@@ -1,0 +1,26 @@
+season,week,team,player_display_name,prop,line,validity_ok,context_ok,context_reason,last5,side_hits_last5
+2026,16,NYJ,Adonai Mitchell,rec_yds,29.5,True,True,role and availability checked; no written rule fails it,59 30 65 1 49,4
+2026,16,NYJ,Braelon Allen,rb_rush_yds,58.5,True,True,role and availability checked; no written rule fails it,40 75 54 62 86,3
+2026,16,NYJ,Braelon Allen,rec_yds,8.5,True,False,"under 3 targets a game over last three (2, 3, 3)",6 9 20 11 10,4
+2026,16,NYJ,Breece Hall,rb_rush_yds,41.5,True,True,role and availability checked; no written rule fails it,41 86 23 41 40,4
+2026,16,NYJ,Breece Hall,rec_yds,16.5,True,True,role and availability checked; no written rule fails it,67 14 0 15 9,1
+2026,16,NE,Corey Kiner,rb_rush_yds,20.5,True,True,role and availability checked; no written rule fails it,25 28 16 11 22,3
+2026,16,NYJ,David Bailey,sack_yes,0.5,False,False,"questionable, hamstring",0.0 2.0 2.0 1.0 0.5,3
+2026,16,NE,DeMario Douglas,rec_yds,26.5,True,True,role and availability checked; no written rule fails it,4 18 76 51 25,2
+2026,16,NE,Dre'Mont Jones,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 1.0 0.0 0.0 0.0,1
+2026,16,NE,Gabe Jacas,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.5 0.0 0.0 1.0 1.0,2
+2026,16,NYJ,Garrett Wilson,rec_yds,52.5,True,True,role and availability checked; no written rule fails it,106 39 94 46 77,3
+2026,16,NYJ,Geno Smith,qb_pass_tds,1.5,True,True,role and availability checked; no written rule fails it,0 3 1 1 2,3
+2026,16,NYJ,Geno Smith,qb_pass_yds,211.5,True,True,role and availability checked; no written rule fails it,148 176 243 171 261,2
+2026,16,NYJ,Geno Smith,qb_rush_yds,4.5,True,False,"under 3 carries a game over last three (2, 3, 2)",0 4 -2 26 -1,4
+2026,16,NYJ,Kingsley Enagbare,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 1.0 1.0 0.0,2
+2026,16,NE,Mack Hollins,rec_yds,31.5,True,True,role and availability checked; no written rule fails it,48 32 42 14 33,4
+2026,16,NE,Milton Williams,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,1.0 0.0 0.0 0.0 0.0,1
+2026,16,NYJ,Omar Cooper Jr.,rec_yds,25.5,True,False,"under 3 targets a game over last three (0, 5, 1)",103 115 58 19 14,3
+2026,16,NE,Rhamondre Stevenson,rec_yds,19.5,False,False,"questionable, knee",1 31 24 1 43,3
+2026,16,NE,Rhamondre Stevenson,rb_rush_yds,66.5,False,False,"questionable, knee",4 109 92 34 81,2
+2026,16,NE,Romeo Doubs,rec_yds,25.5,True,True,role and availability checked; no written rule fails it,16 42 29 54 27,4
+2026,16,NE,Tommy DeVito,qb_pass_tds,1.5,False,False,"questionable, chest",1 2 2 0 2,2
+2026,16,NE,Tommy DeVito,qb_pass_yds,188.5,False,False,"questionable, chest",81 188 265 163 255,3
+2026,16,NE,Tommy DeVito,qb_rush_yds,11.5,False,False,"questionable, chest",19 12 31 3 2,2
+2026,16,NYJ,Will McDonald IV,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 1.0 0.0 0.0 0.0,1

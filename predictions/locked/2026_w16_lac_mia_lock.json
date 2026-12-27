@@ -1,0 +1,46 @@
+{
+  "locked_at_utc": "2026-12-27T16:35:25.086060+00:00",
+  "kickoff_utc": "2026-12-27T18:00:00+00:00",
+  "prices_observed_utc": [
+    "2026-12-27T15:34:35Z",
+    "2026-12-27T15:42:14Z"
+  ],
+  "run_id": 52135806967,
+  "artifact_id": 17987515563,
+  "models": {
+    "status": "ready_for_reviewed_drafts",
+    "training_cutoff": "2026-12-25T05:00:00Z",
+    "completed_games": 225,
+    "scikit_learn": "1.9.1",
+    "run_id": 51809764106,
+    "official": {
+      "version": "0.3.0",
+      "artifact_id": 17858153140,
+      "model_root": "models/official"
+    },
+    "shadow": {
+      "version": "0.5.0-shadow",
+      "artifact_id": 17858535716,
+      "model_root": "models/challenger_v05"
+    },
+    "game_markets": {
+      "artifact_id": 17857733018,
+      "model_root": "models/game_markets_w13_tnf_shadow"
+    },
+    "raw_snapshot_2026_artifact_id": 17857975459
+  },
+  "notes": [
+    "Locked before official inactives could be found. Prices from the 11:10 AM ET FanDuel feed (LAC at MIA from the 10:30s AM screenshots). Questionable players are on hold."
+  ],
+  "sha256": {
+    "2026_w16_lac_mia_official_card.csv": "6b5df90a0858234ca6d6ccf7c0fba3aa7c40ee0eb04d6ae1d9037c49ffec629a",
+    "2026_w16_lac_mia_top10_accuracy.csv": "1327d35801b6639818cd4f34d6979b84476930660df1d2ae6475b187b7938232",
+    "2026_w16_lac_mia_raw_bets.csv": "0821b9d28cb5323d9168ec6b15a959faad1a938821f1bbc5affa43e473d99948",
+    "2026_w16_lac_mia_strict_consensus.csv": "c1c4e25a73e6721d88fa57aa55c6033b83c6fe747f6ba07f8d4f43b3aeeeac37",
+    "2026_w16_lac_mia_v07_shadow.csv": "bf157e9318b701951693b02fba67435c585f32791906c9d53e89886192351012",
+    "2026_w16_lac_mia_addon_shadow_card.csv": "7ac648fdd6779b7730e3e073fb7e35c3b92bf88a70766ab3fd3f6f10739487f7",
+    "2026_w16_lac_mia_game_shadow.csv": "3003d8e4e313337f6e6394e639f85fbe7b5de78a38a9e330b7456c466a3272c0",
+    "2026_w16_lac_mia_context_review.csv": "e60172fa68dcee2cb24cbec57e588d4df6ff185d3df9cbd039f31ed15555586f",
+    "2026_w16_lac_mia_price_anchor_shadow.csv": "7137e796c0bd86e8b8792dff54423350423f6e5919d7a95f358bf86107a89d46"
+  }
+}

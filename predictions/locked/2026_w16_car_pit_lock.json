@@ -1,0 +1,46 @@
+{
+  "locked_at_utc": "2026-12-27T16:35:25.739957+00:00",
+  "kickoff_utc": "2026-12-27T18:00:00+00:00",
+  "prices_observed_utc": [
+    "2026-12-27T16:10:25.452Z",
+    "2026-12-27T16:10:25.452Z"
+  ],
+  "run_id": 52135815263,
+  "artifact_id": 17986879002,
+  "models": {
+    "status": "ready_for_reviewed_drafts",
+    "training_cutoff": "2026-12-25T05:00:00Z",
+    "completed_games": 225,
+    "scikit_learn": "1.9.1",
+    "run_id": 51809764106,
+    "official": {
+      "version": "0.3.0",
+      "artifact_id": 17858153140,
+      "model_root": "models/official"
+    },
+    "shadow": {
+      "version": "0.5.0-shadow",
+      "artifact_id": 17858535716,
+      "model_root": "models/challenger_v05"
+    },
+    "game_markets": {
+      "artifact_id": 17857733018,
+      "model_root": "models/game_markets_w13_tnf_shadow"
+    },
+    "raw_snapshot_2026_artifact_id": 17857975459
+  },
+  "notes": [
+    "Locked before official inactives could be found. Prices from the 11:10 AM ET FanDuel feed (LAC at MIA from the 10:30s AM screenshots). Questionable players are on hold."
+  ],
+  "sha256": {
+    "2026_w16_car_pit_official_card.csv": "310e97edcbe06c72579a5ed50e90e0be22f5259db30ee7d94dc052e820a10395",
+    "2026_w16_car_pit_top10_accuracy.csv": "a03d2b8413db29c0efeca28ceebc32826d4dcf6b074ee5b8f4920eb5fe590611",
+    "2026_w16_car_pit_raw_bets.csv": "7b56716ea6baa4009ae4ecad47268d6b3bd900db69efae5782b2531b0d47a411",
+    "2026_w16_car_pit_strict_consensus.csv": "e3f5ce2cceeb9a4280d7a2157c7ee396382175f318a5f58f48b28573c815dd19",
+    "2026_w16_car_pit_v07_shadow.csv": "ec67809e37c28af9ca06d603037994fcdf5fc8f1368536295009617dd18f96c6",
+    "2026_w16_car_pit_addon_shadow_card.csv": "475da362a9e11e3a111f141c4a03baa132dc3f35b96a4edbcc05204f3a46bfac",
+    "2026_w16_car_pit_game_shadow.csv": "1f08e170b17e5f995a3eb1e14a5d8fe8b00733e2fedeacaee5c02e41e482c58b",
+    "2026_w16_car_pit_context_review.csv": "aaea433295288cf8977d153583a4ef1bccc3e7f51875d440908e32335f415fc0",
+    "2026_w16_car_pit_price_anchor_shadow.csv": "9d27fe969b776094037f1c71ee892ebde5363811d3444d32c6330652fbbc08ea"
+  }
+}

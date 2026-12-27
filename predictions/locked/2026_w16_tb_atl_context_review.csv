@@ -1,0 +1,26 @@
+season,week,team,player_display_name,prop,line,validity_ok,context_ok,context_reason,last5,side_hits_last5
+2026,16,TB,Baker Mayfield,qb_pass_tds,1.5,True,True,role and availability checked; no written rule fails it,2 1 1 4 0,3
+2026,16,TB,Baker Mayfield,qb_pass_yds,209.5,True,True,role and availability checked; no written rule fails it,187 323 234 306 167,2
+2026,16,TB,Baker Mayfield,qb_rush_yds,14.5,True,True,role and availability checked; no written rule fails it,36 20 20 0 32,1
+2026,16,ATL,Brandon Dorlus,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.5 0.0 0.0 0.0 0.0,0
+2026,16,ATL,Brian Robinson,rb_rush_yds,65.5,True,False,first carries since Week 6 came last week; role with Bijan Robinson out unknown,50 62 16 1 36,5
+2026,16,ATL,Brian Robinson,rec_yds,9.5,True,False,Daniel Jones makes his first Falcons start; no games with these receivers,0 5 0 9 12,4
+2026,16,TB,Calijah Kancey,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 1.0 0.0 0.0 0.0,1
+2026,16,ATL,Chris Blair,rec_yds,16.5,True,False,Daniel Jones makes his first Falcons start; no games with these receivers,0 0 26 19 13,3
+2026,16,TB,Chris Godwin Jr.,rec_yds,11.5,True,False,16% of snaps last week,16 13 39 34 0,4
+2026,16,TB,Emeka Egbuka,rec_yds,36.5,True,True,role and availability checked; no written rule fails it,18 74 57 39 21,3
+2026,16,ATL,Jahan Dotson,rec_yds,38.5,True,False,Daniel Jones makes his first Falcons start; no games with these receivers,95 16 63 7 80,2
+2026,16,TB,Jalen McMillan,rec_yds,28.5,True,False,snaps rose from 32% to 57%; older games pull the projection down,0 0 22 25,4
+2026,16,ATL,James Pearce Jr.,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 0.5 0.0,0
+2026,16,TB,Josh Williams,rb_rush_yds,8.5,True,False,"under 5 carries a game over last three (0, 0, 2)",0 0 0 7,4
+2026,16,TB,Josh Williams,rec_yds,18.5,True,False,"under 3 targets a game over last three (0, 3, 5)",0 0 47 35,2
+2026,16,ATL,Khalil Herbert,rb_rush_yds,8.5,True,False,"under 5 carries a game over last three (0, 0, 0)",7 0 0 0 0,5
+2026,16,ATL,Khalil Herbert,rec_yds,8.5,True,False,Daniel Jones makes his first Falcons start; no games with these receivers,2 7 0 29 19,3
+2026,16,TB,Rueben Bain Jr.,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 0.5 0.0 0.0,0
+2026,16,TB,Sean Tucker,rb_rush_yds,77.5,True,False,4 then 21 carries with Irving out; older games pull the projection down,0 0 0 24 93,4
+2026,16,TB,Sean Tucker,rec_yds,4.5,True,False,"under 3 targets a game over last three (1, 0, 2)",0 9 0 0 0,4
+2026,16,TB,Ted Hurst III,rec_yds,36.5,True,False,recent-form conflict: this side cleared the line in 1 of last 5,56 46 37 75 29,1
+2026,16,TB,Tez Johnson,rec_yds,7.5,True,False,"under 3 targets a game over last three (0, 4, 2)",17 23 0 14 16,4
+2026,16,TB,Yaya Diaby,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 1.0 0.5 0.0 2.0,2
+2026,16,ATL,Za'Darius Smith,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 1.0 0.0 1.0,2
+2026,16,ATL,Zachariah Branch,rec_yds,31.5,True,False,Daniel Jones makes his first Falcons start; no games with these receivers,9 0 14 22 81,4

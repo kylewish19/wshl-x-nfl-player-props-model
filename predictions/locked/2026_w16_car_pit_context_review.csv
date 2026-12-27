@@ -1,0 +1,22 @@
+season,week,team,player_display_name,prop,line,validity_ok,context_ok,context_reason,last5,side_hits_last5
+2026,16,PIT,Alex Highsmith,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 2.0 0.0 0.0 0.0,1
+2026,16,CAR,Bryce Young,qb_pass_tds,1.5,True,True,role and availability checked; no written rule fails it,2 2 2 4 4,5
+2026,16,CAR,Bryce Young,qb_pass_yds,228.5,True,True,role and availability checked; no written rule fails it,254 304 255 312 340,5
+2026,16,CAR,Bryce Young,qb_rush_yds,2.5,True,False,"under 3 carries a game over last three (0, 3, 1)",-2 0 0 -3 9,4
+2026,16,CAR,Chuba Hubbard,rb_rush_yds,80.5,True,True,role and availability checked; no written rule fails it,120 198 51 174 100,4
+2026,16,CAR,Chuba Hubbard,rec_yds,19.5,True,True,role and availability checked; no written rule fails it,0 22 41 21 10,3
+2026,16,CAR,Derrick Brown,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 0.0 1.0 0.0,1
+2026,16,PIT,DK Metcalf,rec_yds,43.5,True,False,Will Howard makes his first start; no games with these receivers,2 36 59 91 67,3
+2026,16,PIT,Germie Bernard,rec_yds,26.5,True,False,Will Howard makes his first start; no games with these receivers,40 58 7 26 46,3
+2026,16,CAR,Jaelan Phillips,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 1.0 0.0 0.0 0.0,1
+2026,16,CAR,Jalen Coker,rec_yds,39.5,False,False,"questionable, quadricep",47 162 10 90 18,3
+2026,16,PIT,Jaylen Warren,rb_rush_yds,54.5,True,True,role and availability checked; no written rule fails it,28 46 63 42 19,4
+2026,16,PIT,Jaylen Warren,rec_yds,17.5,True,False,Will Howard makes his first start; no games with these receivers,1 0 24 22 10,3
+2026,16,CAR,Jonathon Brooks,rb_rush_yds,16.5,True,True,role and availability checked; no written rule fails it,14 16 4 35 45,2
+2026,16,PIT,Michael Pittman,rec_yds,8.5,True,False,Will Howard makes his first start; no games with these receivers,15 7 29 7 -1,2
+2026,16,PIT,Nick Herbig,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,1.0 0.0 1.0 0.0 0.0,2
+2026,16,PIT,Rico Dowdle,rb_rush_yds,37.5,True,True,role and availability checked; no written rule fails it,15 71 0 8 38,3
+2026,16,PIT,Rico Dowdle,rec_yds,8.5,True,False,Will Howard makes his first start; no games with these receivers,19 3 -7 7 20,2
+2026,16,PIT,Roman Wilson,rec_yds,5.5,True,False,Will Howard makes his first start; no games with these receivers,43 37 31 20 0,4
+2026,16,PIT,T.J. Watt,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 1.0 0.0 3.0,2
+2026,16,CAR,Tetairoa McMillan,rec_yds,67.5,True,False,recent-form conflict: this side cleared the line in 0 of last 5,71 77 94 71 171,0

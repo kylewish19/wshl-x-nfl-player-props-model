@@ -1,0 +1,46 @@
+{
+  "locked_at_utc": "2026-12-27T16:35:26.392052+00:00",
+  "kickoff_utc": "2026-12-27T18:00:00+00:00",
+  "prices_observed_utc": [
+    "2026-12-27T16:10:26.248Z",
+    "2026-12-27T16:10:26.248Z"
+  ],
+  "run_id": 52135823086,
+  "artifact_id": 17985629520,
+  "models": {
+    "status": "ready_for_reviewed_drafts",
+    "training_cutoff": "2026-12-25T05:00:00Z",
+    "completed_games": 225,
+    "scikit_learn": "1.9.1",
+    "run_id": 51809764106,
+    "official": {
+      "version": "0.3.0",
+      "artifact_id": 17858153140,
+      "model_root": "models/official"
+    },
+    "shadow": {
+      "version": "0.5.0-shadow",
+      "artifact_id": 17858535716,
+      "model_root": "models/challenger_v05"
+    },
+    "game_markets": {
+      "artifact_id": 17857733018,
+      "model_root": "models/game_markets_w13_tnf_shadow"
+    },
+    "raw_snapshot_2026_artifact_id": 17857975459
+  },
+  "notes": [
+    "Locked before official inactives could be found. Prices from the 11:10 AM ET FanDuel feed (LAC at MIA from the 10:30s AM screenshots). Questionable players are on hold."
+  ],
+  "sha256": {
+    "2026_w16_ne_nyj_official_card.csv": "e1a6a85eaf4ba2104a0cf221615d5626e1e2514dc50de9a0dc06236269111d62",
+    "2026_w16_ne_nyj_top10_accuracy.csv": "ed1e36c078849ad8245a8720d2e55c0eaa5cc0db917ab34f29771b1d3e55acc5",
+    "2026_w16_ne_nyj_raw_bets.csv": "34a43e6b09441502c90f092d5688b36c2908465fa41eae94282669efb86d8d9c",
+    "2026_w16_ne_nyj_strict_consensus.csv": "804bca9136e1f708708e8b1c7f01628229871fef428bc729db0e7bcf4151fa31",
+    "2026_w16_ne_nyj_v07_shadow.csv": "5338be19bc257e25b66f5eb955d2ed18efd27f6b872ab718332620231b2def13",
+    "2026_w16_ne_nyj_addon_shadow_card.csv": "39f1f26cdb3695a59b6254102bf90930a699080a5433a8f5242ed1dfcd4e2cbe",
+    "2026_w16_ne_nyj_game_shadow.csv": "5d6ce5d6f0238f15fe3f384e297058841515624de2abd387d38ee6942f1c6506",
+    "2026_w16_ne_nyj_context_review.csv": "3031a72f2fb8420ec661318ba760d370d83d02cfb47d4843c16f5fa2601c225e",
+    "2026_w16_ne_nyj_price_anchor_shadow.csv": "cc19d9a1047c1a3814da2b180a14168000c8ab7dbb336d55513d17cf9d3b298c"
+  }
+}
