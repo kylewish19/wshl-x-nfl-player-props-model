@@ -13,12 +13,15 @@ STAT = [(r"passing_(yards|yds)$", "pass_yds"), (r"passing_(tds|touchdowns)$", "p
 def get(path, key, tries=3):
     for i in range(tries):
         try:
-            with urllib.request.urlopen(urllib.request.Request(BASE + path, headers={"x-api-key": key, "accept": "application/json", "user-agent": "wshl-x-props/1.0"}), timeout=30) as r:
+            with urllib.request.urlopen(urllib.request.Request(BASE + path, headers={"x-api-key": key, "accept": "application/json", "user-agent": "wshl-x-props/1.0"}), timeout=20) as r:
                 time.sleep(.6); return json.loads(r.read()), r.headers.get("X-Requests-Remaining-Today")
         except urllib.error.HTTPError as e:
             m = re.sub(re.escape(key), "***", e.read().decode(errors="replace"))[:300]
             if e.code in (429, 502, 503) and i < tries - 1 and "daily_limit" not in m: time.sleep(3 * (i + 1)); continue
             raise SystemExit(f"feed error {e.code}: {m}")
+        except (urllib.error.URLError, TimeoutError) as e:
+            if i == tries - 1: raise SystemExit(f"feed did not answer: {type(e).__name__}")
+            time.sleep(3 * (i + 1))
 
 
 def family(k):
