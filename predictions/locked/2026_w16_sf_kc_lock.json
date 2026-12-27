@@ -1,0 +1,46 @@
+{
+  "locked_at_utc": "2026-12-27T16:32:29.337466+00:00",
+  "kickoff_utc": "2026-12-27T21:25:00+00:00",
+  "prices_observed_utc": [
+    "2026-12-27T16:13:47.927Z",
+    "2026-12-27T16:13:47.927Z"
+  ],
+  "run_id": 52135986750,
+  "artifact_id": 17987290407,
+  "models": {
+    "status": "ready_for_reviewed_drafts",
+    "training_cutoff": "2026-12-25T05:00:00Z",
+    "completed_games": 225,
+    "scikit_learn": "1.9.1",
+    "run_id": 51809764106,
+    "official": {
+      "version": "0.3.0",
+      "artifact_id": 17858153140,
+      "model_root": "models/official"
+    },
+    "shadow": {
+      "version": "0.5.0-shadow",
+      "artifact_id": 17858535716,
+      "model_root": "models/challenger_v05"
+    },
+    "game_markets": {
+      "artifact_id": 17857733018,
+      "model_root": "models/game_markets_w13_tnf_shadow"
+    },
+    "raw_snapshot_2026_artifact_id": 17857975459
+  },
+  "notes": [
+    "Locked before official inactives were posted. Prop prices from the 11:13 AM ET FanDuel feed, game lines from the 10:46 AM ET screenshot. Questionable players are on hold."
+  ],
+  "sha256": {
+    "2026_w16_sf_kc_official_card.csv": "a69e2b4362b2edaa5cae1a9439eae54f18f8eb685204b594448ff9ad64dcae86",
+    "2026_w16_sf_kc_top10_accuracy.csv": "7b86f8a352bcd07fed97a71abf53cc266ed64cf54d09d7f76a203ab5e2b9317c",
+    "2026_w16_sf_kc_raw_bets.csv": "5ba5ae162967dcdccac4d243d13171241d650efabb2adf6cee75e0e769e30e7c",
+    "2026_w16_sf_kc_strict_consensus.csv": "9e5bf101eb34af0e73152605f1041be881d07e02ae85a0c7df58b8cbad983194",
+    "2026_w16_sf_kc_v07_shadow.csv": "ecb9bdd872b29795ef3e37b734ed839063a9fd9fd9b5e2db355be06660ea61c8",
+    "2026_w16_sf_kc_addon_shadow_card.csv": "933a68b27fa3233fcc9919186ac53564d968535d22ba1129084303a8f0a05bc3",
+    "2026_w16_sf_kc_game_shadow.csv": "42a2db9e08d57b6c87e8f91994b0b9712aabfd1e084607ff4abd02ea1713acfc",
+    "2026_w16_sf_kc_context_review.csv": "32ccf7a85da7cd5eb78647de9bb12cf96630baa39b0709be17231d903742b0b8",
+    "2026_w16_sf_kc_price_anchor_shadow.csv": "d9144a4e5f251a9740c92e61c9d183b04c095c720166f2f7ddaf03b14adff7ee"
+  }
+}

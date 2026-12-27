@@ -1,0 +1,33 @@
+season,week,team,player_display_name,prop,line,validity_ok,context_ok,context_reason,last5,side_hits_last5
+2026,16,JAX,Arik Armstead,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 0.0 0.0 0.0,0
+2026,16,JAX,Bhayshul Tuten,rb_rush_yds,65.5,True,True,role and availability checked; no written rule fails it,29 88 33 79 70,2
+2026,16,JAX,Bhayshul Tuten,rec_yds,13.5,True,False,"under 3 targets a game over last three (3, 1, 2)",0 25 20 0 -1,3
+2026,16,JAX,Brian Thomas Jr.,rec_yds,13.5,True,False,recent-form conflict: this side cleared the line in 1 of last 5,18 7 0 10 0,1
+2026,16,DAL,CeeDee Lamb,rec_yds,85.5,True,True,role and availability checked; no written rule fails it,72 132 134 99 21,2
+2026,16,JAX,Chris Rodriguez Jr.,rb_rush_yds,9.5,True,True,role and availability checked; no written rule fails it,5 28 38 17 15,4
+2026,16,DAL,Dak Prescott,qb_pass_tds,1.5,True,True,role and availability checked; no written rule fails it,5 4 2 1 0,3
+2026,16,DAL,Dak Prescott,qb_pass_yds,261.5,True,True,role and availability checked; no written rule fails it,343 325 291 193 181,2
+2026,16,DAL,Dak Prescott,qb_rush_yds,12.5,True,True,role and availability checked; no written rule fails it,7 9 19 21 48,3
+2026,16,DAL,Donovan Ezeiruaku,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,1.0 0.5 1.0 0.0 0.0,2
+2026,16,JAX,Foyesade Oluokun,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 0.0 0.0 0.0,0
+2026,16,DAL,George Pickens,rec_yds,72.5,True,True,role and availability checked; no written rule fails it,145 102 67 23 90,2
+2026,16,JAX,J.K. Dobbins,rb_rush_yds,31.5,True,True,role and availability checked; no written rule fails it,13 18 0 47 53,2
+2026,16,JAX,Jakobi Meyers,rec_yds,47.5,True,True,role and availability checked; no written rule fails it,85 60 83 88 0,4
+2026,16,DAL,James Houston,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.5 2.0 0.0 0.0,1
+2026,16,DAL,Javonte Williams,rb_rush_yds,52.5,True,True,role and availability checked; no written rule fails it,63 67 101 32 65,4
+2026,16,DAL,Javonte Williams,rec_yds,12.5,True,False,"under 3 targets a game over last three (3, 3, 2)",4 24 22 14 13,1
+2026,16,JAX,Jordan Davis,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.5 0.0 0.0 1.0,1
+2026,16,JAX,Josh Cameron,rec_yds,16.5,True,False,snaps fell from 92% to 38% when Parker Washington returned; older games push the projection up,44 58 15 49 25,4
+2026,16,JAX,Josh Hines-Allen,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,1.0 1.5 0.0 1.0 1.0,4
+2026,16,DAL,KaVontae Turpin,rec_yds,5.5,True,False,"under 3 targets a game over last three (1, 3, 0)",0 10 0 31 0,2
+2026,16,DAL,Malachi Lawrence,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 0.0 0.0 0.0,0
+2026,16,JAX,Parker Washington,rec_yds,77.5,True,False,64% of snaps in his first game back; older missed time pulls the projection down,16 61 152 103 33,3
+2026,16,DAL,Quinnen Williams,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,1.0 2.0 1.0 0.0 0.0,3
+2026,16,DAL,Rashan Gary,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,1.0 0.0 1.0 0.0 0.0,2
+2026,16,JAX,Ruke Orhorhoro,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 0.0 0.0 0.0,0
+2026,16,DAL,Ryan Flournoy,rec_yds,29.5,True,True,role and availability checked; no written rule fails it,53 71 11 33 32,4
+2026,16,JAX,Travon Walker,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 0.0 2.0 0.0,1
+2026,16,JAX,Trevor Lawrence,qb_pass_tds,1.5,True,True,role and availability checked; no written rule fails it,3 1 0 0 1,1
+2026,16,JAX,Trevor Lawrence,qb_pass_yds,252.5,True,True,role and availability checked; no written rule fails it,352 301 258 149 175,2
+2026,16,JAX,Trevor Lawrence,qb_rush_yds,11.5,True,True,role and availability checked; no written rule fails it,27 7 1 46 2,3
+2026,16,JAX,Ventrell Miller,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 0.0 0.0 0.0,0

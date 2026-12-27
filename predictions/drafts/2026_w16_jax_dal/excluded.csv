@@ -1,0 +1,18 @@
+season,week,team,player_display_name,prop,line,opponent,sportsbook,observed_at_utc,over_odds,under_odds,yes_odds,away_team,home_team,reason
+2026,16,JAX,Bhayshul Tuten,receptions,1.5,DAL,FanDuel,2026-12-27T16:13:48.894Z,-152.0,114.0,,JAX,DAL,"add-on market, scored separately"
+2026,16,JAX,Brenton Strange,receptions,2.5,DAL,FanDuel,2026-12-27T16:13:48.894Z,-148.0,112.0,,JAX,DAL,"add-on market, scored separately"
+2026,16,JAX,Brenton Strange,te_rec_yds,29.5,DAL,FanDuel,2026-12-27T16:13:48.894Z,-113.0,-113.0,,JAX,DAL,"add-on market, scored separately"
+2026,16,DAL,Brevyn Spann-Ford,receptions,1.5,JAX,FanDuel,2026-12-27T16:13:48.894Z,-210.0,154.0,,JAX,DAL,"add-on market, scored separately"
+2026,16,DAL,Brevyn Spann-Ford,te_rec_yds,16.5,JAX,FanDuel,2026-12-27T16:13:48.894Z,-113.0,-113.0,,JAX,DAL,"add-on market, scored separately"
+2026,16,JAX,Brian Thomas Jr.,receptions,1.5,DAL,FanDuel,2026-12-27T16:13:48.894Z,128.0,-172.0,,JAX,DAL,"add-on market, scored separately"
+2026,16,DAL,CeeDee Lamb,receptions,6.5,JAX,FanDuel,2026-12-27T16:13:48.894Z,-166.0,124.0,,JAX,DAL,"add-on market, scored separately"
+2026,16,DAL,George Pickens,receptions,5.5,JAX,FanDuel,2026-12-27T16:13:48.894Z,-102.0,-130.0,,JAX,DAL,"add-on market, scored separately"
+2026,16,JAX,Jakobi Meyers,receptions,3.5,DAL,FanDuel,2026-12-27T16:13:48.894Z,-174.0,130.0,,JAX,DAL,"add-on market, scored separately"
+2026,16,DAL,Javonte Williams,receptions,2.5,JAX,FanDuel,2026-12-27T16:13:48.894Z,-108.0,-122.0,,JAX,DAL,"add-on market, scored separately"
+2026,16,JAX,Josh Cameron,receptions,1.5,DAL,FanDuel,2026-12-27T16:13:48.894Z,-118.0,-112.0,,JAX,DAL,"add-on market, scored separately"
+2026,16,DAL,Kavontae Turpin,receptions,0.5,JAX,FanDuel,2026-12-27T16:13:48.894Z,-166.0,124.0,,JAX,DAL,"add-on market, scored separately"
+2026,16,DAL,Kenny Clark,sack_yes,0.5,JAX,FanDuel,2026-12-27T16:13:48.894Z,,,360.0,JAX,DAL,latest team or position mismatch
+2026,16,JAX,Nate Boerkircher,te_rec_yds,8.5,DAL,FanDuel,2026-12-27T16:13:48.894Z,-113.0,-113.0,,JAX,DAL,"add-on market, scored separately"
+2026,16,JAX,Nate Boerkircher,receptions,0.5,DAL,FanDuel,2026-12-27T16:13:48.894Z,-230.0,168.0,,JAX,DAL,"add-on market, scored separately"
+2026,16,JAX,Parker Washington,receptions,5.5,DAL,FanDuel,2026-12-27T16:13:48.894Z,120.0,-160.0,,JAX,DAL,"add-on market, scored separately"
+2026,16,DAL,Ryan Flournoy,receptions,2.5,JAX,FanDuel,2026-12-27T16:13:48.894Z,-200.0,148.0,,JAX,DAL,"add-on market, scored separately"

@@ -1,0 +1,22 @@
+season,week,team,player_display_name,prop,line,validity_ok,context_ok,context_reason,last5,side_hits_last5
+2026,16,LAC,Justin Herbert,qb_pass_yds,221.5,True,True,role and availability checked; no written rule fails it,129 131 189 272 291,3
+2026,16,MIA,Malik Willis,qb_pass_yds,188.5,True,True,role and availability checked; no written rule fails it,137 208 211 128 110,3
+2026,16,MIA,Malik Willis,qb_pass_tds,0.5,True,True,role and availability checked; no written rule fails it,1 2 2 0 1,4
+2026,16,LAC,Justin Herbert,qb_pass_tds,1.5,True,True,role and availability checked; no written rule fails it,0 2 0 3 2,2
+2026,16,MIA,Ollie Gordon II,rec_yds,9.5,True,False,back from ankle after missing Weeks 14-15; share with Wright and Allen unknown,9 39 -2 48 4,2
+2026,16,LAC,Quentin Johnston,rec_yds,45.5,True,False,"8 and 9 targets in last two with Tre Harris hurt, 1 to 4 before; older games pull the projection down",9 22 19 136 62,3
+2026,16,MIA,Kevin Coleman Jr.,rec_yds,13.5,True,False,Miami's recent targets came mostly with McCord throwing 25 to 44 times; Willis is back and threw 15 last week,0 0 19 70 43,3
+2026,16,LAC,Omarion Hampton,rec_yds,8.5,True,False,under 3 targets a game over last three,4 19 0 7 22,3
+2026,16,LAC,Ladd McConkey,rec_yds,61.5,True,True,role and availability checked; no written rule fails it,37 38 112 60 33,4
+2026,16,MIA,Caleb Douglas,rec_yds,44.5,True,True,role and availability checked; no written rule fails it,30 49 70 34 26,3
+2026,16,MIA,Chris Bell,rec_yds,30.5,True,True,role and availability checked; no written rule fails it,8 24 33 36 19,3
+2026,16,LAC,Justin Herbert,qb_rush_yds,20.5,True,True,role and availability checked; no written rule fails it,51 32 14 57 8,3
+2026,16,MIA,Malik Willis,qb_rush_yds,26.5,True,True,role and availability checked; no written rule fails it,74 37 2 7 38,2
+2026,16,MIA,Ollie Gordon II,rb_rush_yds,57.5,True,False,back from ankle after missing Weeks 14-15; share with Wright and Allen unknown,55 76 69 65 32,3
+2026,16,LAC,Omarion Hampton,rb_rush_yds,74.5,True,True,role and availability checked; no written rule fails it,89 100 49 52 44,3
+2026,16,MIA,Chop Robinson,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 1.0 1.0 0.0,2
+2026,16,LAC,Tuli Tuipulotu,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 0.0 1.0 0.0,1
+2026,16,LAC,Khalil Mack,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 0.0 2.0 1.0,2
+2026,16,MIA,Joshua Uche,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 1.0 0.0 0.0 2.0,2
+2026,16,LAC,Akheem Mesidor,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 0.0 0.0 0.0,0
+2026,16,MIA,Kenneth Grant,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 0.0 0.0 0.0,0

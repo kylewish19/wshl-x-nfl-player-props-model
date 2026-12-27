@@ -1,0 +1,18 @@
+season,week,team,player_display_name,prop,line,opponent,sportsbook,observed_at_utc,over_odds,under_odds,yes_odds,away_team,home_team,reason
+2026,16,CLE,Denzel Boston,receptions,2.5,BAL,FanDuel,2026-12-27T16:10:24.602Z,-172.0,128.0,,CLE,BAL,"add-on market, scored separately"
+2026,16,BAL,Derrick Henry,receptions,1.5,CLE,FanDuel,2026-12-27T16:10:24.602Z,-102.0,-130.0,,CLE,BAL,"add-on market, scored separately"
+2026,16,CLE,Dylan Sampson,receptions,2.5,BAL,FanDuel,2026-12-27T16:10:24.602Z,-125.0,-106.0,,CLE,BAL,"add-on market, scored separately"
+2026,16,BAL,Elijah Sarratt,receptions,1.5,CLE,FanDuel,2026-12-27T16:10:24.602Z,148.0,-200.0,,CLE,BAL,"add-on market, scored separately"
+2026,16,BAL,Elijah Sarratt,rec_yds,9.5,CLE,FanDuel,2026-12-27T16:10:24.602Z,-113.0,-113.0,,CLE,BAL,insufficient history
+2026,16,CLE,Harold Fannin Jr.,te_rec_yds,52.5,BAL,FanDuel,2026-12-27T16:10:24.602Z,-113.0,-113.0,,CLE,BAL,"add-on market, scored separately"
+2026,16,CLE,Harold Fannin Jr.,receptions,4.5,BAL,FanDuel,2026-12-27T16:10:24.602Z,-166.0,124.0,,CLE,BAL,"add-on market, scored separately"
+2026,16,BAL,Ja'Kobi Lane,receptions,2.5,CLE,FanDuel,2026-12-27T16:10:24.602Z,-132.0,100.0,,CLE,BAL,"add-on market, scored separately"
+2026,16,CLE,Jerry Jeudy,receptions,1.5,BAL,FanDuel,2026-12-27T16:10:24.602Z,-172.0,128.0,,CLE,BAL,"add-on market, scored separately"
+2026,16,BAL,Josh Cuevas,te_rec_yds,8.5,CLE,FanDuel,2026-12-27T16:10:24.602Z,-113.0,-113.0,,CLE,BAL,"add-on market, scored separately"
+2026,16,BAL,Josh Cuevas,receptions,1.5,CLE,FanDuel,2026-12-27T16:10:24.602Z,174.0,-240.0,,CLE,BAL,"add-on market, scored separately"
+2026,16,BAL,Justice Hill,receptions,2.5,CLE,FanDuel,2026-12-27T16:10:24.602Z,-108.0,-122.0,,CLE,BAL,"add-on market, scored separately"
+2026,16,CLE,KC Concepcion Jr.,receptions,4.5,BAL,FanDuel,2026-12-27T16:10:24.602Z,124.0,-166.0,,CLE,BAL,"add-on market, scored separately"
+2026,16,BAL,Mark Andrews,te_rec_yds,23.5,CLE,FanDuel,2026-12-27T16:10:24.602Z,-113.0,-113.0,,CLE,BAL,"add-on market, scored separately"
+2026,16,BAL,Mark Andrews,receptions,2.5,CLE,FanDuel,2026-12-27T16:10:24.602Z,-138.0,104.0,,CLE,BAL,"add-on market, scored separately"
+2026,16,CLE,Quinshon Judkins,receptions,1.5,BAL,FanDuel,2026-12-27T16:10:24.602Z,104.0,-138.0,,CLE,BAL,"add-on market, scored separately"
+2026,16,BAL,Zay Flowers,receptions,5.5,CLE,FanDuel,2026-12-27T16:10:24.602Z,-114.0,-114.0,,CLE,BAL,"add-on market, scored separately"

@@ -1,0 +1,21 @@
+season,week,team,player_display_name,prop,line,opponent,sportsbook,observed_at_utc,over_odds,under_odds,yes_odds,away_team,home_team,reason
+2026,16,SF,Brandin Cooks,receptions,0.5,KC,FanDuel,2026-12-27T16:13:47.927Z,-188.0,140.0,,SF,KC,"add-on market, scored separately"
+2026,16,KC,Chris Jones,sack_yes,0.5,SF,FanDuel,2026-12-27T16:13:47.927Z,,,225.0,SF,KC,name shared by two players in history
+2026,16,SF,Christian McCaffrey,receptions,4.5,KC,FanDuel,2026-12-27T16:13:47.927Z,-102.0,-130.0,,SF,KC,"add-on market, scored separately"
+2026,16,KC,Cyrus Allen,receptions,1.5,SF,FanDuel,2026-12-27T16:13:47.927Z,-108.0,-122.0,,SF,KC,"add-on market, scored separately"
+2026,16,SF,Demarcus Robinson,receptions,1.5,KC,FanDuel,2026-12-27T16:13:47.927Z,-114.0,-114.0,,SF,KC,"add-on market, scored separately"
+2026,16,KC,Emmett Johnson,receptions,1.5,SF,FanDuel,2026-12-27T16:13:47.927Z,118.0,-158.0,,SF,KC,"add-on market, scored separately"
+2026,16,SF,Fred Warner,sack_yes,0.5,KC,FanDuel,2026-12-27T16:13:47.927Z,,,630.0,SF,KC,latest team or position mismatch
+2026,16,SF,George Kittle,receptions,5.5,KC,FanDuel,2026-12-27T16:13:47.927Z,-118.0,-112.0,,SF,KC,"add-on market, scored separately"
+2026,16,SF,George Kittle,te_rec_yds,68.5,KC,FanDuel,2026-12-27T16:13:47.927Z,-113.0,-113.0,,SF,KC,"add-on market, scored separately"
+2026,16,SF,Jordan Watkins,receptions,2.5,KC,FanDuel,2026-12-27T16:13:47.927Z,114.0,-152.0,,SF,KC,"add-on market, scored separately"
+2026,16,KC,Josh Downs,receptions,3.5,SF,FanDuel,2026-12-27T16:13:47.927Z,120.0,-160.0,,SF,KC,"add-on market, scored separately"
+2026,16,SF,Keenan Allen,receptions,4.5,KC,FanDuel,2026-12-27T16:13:47.927Z,-102.0,-130.0,,SF,KC,"add-on market, scored separately"
+2026,16,KC,Kenneth Walker III,receptions,2.5,SF,FanDuel,2026-12-27T16:13:47.927Z,-140.0,106.0,,SF,KC,"add-on market, scored separately"
+2026,16,SF,Kyle Juszczyk,receptions,1.5,KC,FanDuel,2026-12-27T16:13:47.927Z,152.0,-205.0,,SF,KC,"add-on market, scored separately"
+2026,16,KC,Noah Gray,receptions,1.5,SF,FanDuel,2026-12-27T16:13:47.927Z,-122.0,-108.0,,SF,KC,"add-on market, scored separately"
+2026,16,KC,Noah Gray,te_rec_yds,13.5,SF,FanDuel,2026-12-27T16:13:47.927Z,-113.0,-113.0,,SF,KC,"add-on market, scored separately"
+2026,16,KC,Rashee Rice,receptions,3.5,SF,FanDuel,2026-12-27T16:13:47.927Z,-118.0,-112.0,,SF,KC,"add-on market, scored separately"
+2026,16,KC,Travis Kelce,receptions,5.5,SF,FanDuel,2026-12-27T16:13:47.927Z,134.0,-180.0,,SF,KC,"add-on market, scored separately"
+2026,16,KC,Travis Kelce,te_rec_yds,58.5,SF,FanDuel,2026-12-27T16:13:47.927Z,-113.0,-113.0,,SF,KC,"add-on market, scored separately"
+2026,16,KC,Xavier Worthy,receptions,1.5,SF,FanDuel,2026-12-27T16:13:47.927Z,130.0,-174.0,,SF,KC,"add-on market, scored separately"

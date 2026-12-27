@@ -1,0 +1,46 @@
+{
+  "locked_at_utc": "2026-12-27T16:32:29.005169+00:00",
+  "kickoff_utc": "2026-12-27T21:05:00+00:00",
+  "prices_observed_utc": [
+    "2026-12-27T16:13:47.077Z",
+    "2026-12-27T16:13:47.077Z"
+  ],
+  "run_id": 52135979989,
+  "artifact_id": 17986298552,
+  "models": {
+    "status": "ready_for_reviewed_drafts",
+    "training_cutoff": "2026-12-25T05:00:00Z",
+    "completed_games": 225,
+    "scikit_learn": "1.9.1",
+    "run_id": 51809764106,
+    "official": {
+      "version": "0.3.0",
+      "artifact_id": 17858153140,
+      "model_root": "models/official"
+    },
+    "shadow": {
+      "version": "0.5.0-shadow",
+      "artifact_id": 17858535716,
+      "model_root": "models/challenger_v05"
+    },
+    "game_markets": {
+      "artifact_id": 17857733018,
+      "model_root": "models/game_markets_w13_tnf_shadow"
+    },
+    "raw_snapshot_2026_artifact_id": 17857975459
+  },
+  "notes": [
+    "Locked before official inactives were posted. Prop prices from the 11:13 AM ET FanDuel feed, game lines from the 10:46 AM ET screenshot. Questionable players are on hold."
+  ],
+  "sha256": {
+    "2026_w16_ten_lv_official_card.csv": "0b2bc86b0c0ef5883301327c8bd38248327c0555bd85f65e25bbdeee9ddfea3c",
+    "2026_w16_ten_lv_top10_accuracy.csv": "2fc2dab24f90f2af641872ab755aa9a6762972d7656aef2499093f0af4f031dd",
+    "2026_w16_ten_lv_raw_bets.csv": "4cc7c7250dde9f92951f49ceb6d07aefb95d572db4803d72ba3262ccc6367bc1",
+    "2026_w16_ten_lv_strict_consensus.csv": "872750587c16e9ac8f6be51f829bee53f58600eb5298199372ce34a699ab7213",
+    "2026_w16_ten_lv_v07_shadow.csv": "b8444c55a69d77e4c68d873868c69d0a3550400c866d75adfb2a573f85df478f",
+    "2026_w16_ten_lv_addon_shadow_card.csv": "d523d75dbfe4e71e505c28da0574a9105cf3aa4b3cd14f1b5d50104bf8eccb3a",
+    "2026_w16_ten_lv_game_shadow.csv": "24fc0d590f0542019b259aa1a17a0a3684fd893ab1d4cb26693e4a518588ef13",
+    "2026_w16_ten_lv_context_review.csv": "08bbfe1f3ec3faa83b3e5e01622b42c244f7e26149f2539ec3d73e933a5c1ab0",
+    "2026_w16_ten_lv_price_anchor_shadow.csv": "30860cd97176d6724e3ef11c4b7c2d159bab20633e27d4d7ed6a882f2a7d0b3a"
+  }
+}

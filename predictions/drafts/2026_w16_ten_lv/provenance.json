@@ -1,0 +1,30 @@
+{
+  "status": "draft_only",
+  "created_at_utc": "2026-12-27T16:15:47.081791+00:00",
+  "board": "inputs/live/2026_w16_ten_lv_props_board.csv",
+  "board_sha256": "bd369360783c1e178412844b8e6113db42a49167f835d477c7eea9b0a401db04",
+  "scored": 23,
+  "excluded": 16,
+  "manifest": {
+    "status": "ready_for_reviewed_drafts",
+    "training_cutoff": "2026-12-25T05:00:00Z",
+    "completed_games": 225,
+    "scikit_learn": "1.9.1",
+    "run_id": 51809764106,
+    "official": {
+      "version": "0.3.0",
+      "artifact_id": 17858153140,
+      "model_root": "models/official"
+    },
+    "shadow": {
+      "version": "0.5.0-shadow",
+      "artifact_id": 17858535716,
+      "model_root": "models/challenger_v05"
+    },
+    "game_markets": {
+      "artifact_id": 17857733018,
+      "model_root": "models/game_markets_w13_tnf_shadow"
+    },
+    "raw_snapshot_2026_artifact_id": 17857975459
+  }
+}
