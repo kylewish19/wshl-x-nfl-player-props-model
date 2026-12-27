@@ -1,0 +1,5 @@
+season,week,team,player_display_name,prop,line,opponent,sportsbook,observed_at_utc,over_odds,under_odds,yes_odds,away_team,home_team
+2026,16,TB,Baker Mayfield,qb_pass_yds,209.5,ATL,FanDuel,2026-12-27T15:47:02Z,-113,-113,,TB,ATL
+2026,16,ATL,Daniel Jones,qb_pass_yds,200.5,TB,FanDuel,2026-12-27T15:47:02Z,-113,-113,,TB,ATL
+2026,16,TB,Baker Mayfield,qb_pass_tds,1.5,ATL,FanDuel,2026-12-27T15:47:02Z,134,-176,,TB,ATL
+2026,16,ATL,Daniel Jones,qb_pass_tds,0.5,TB,FanDuel,2026-12-27T15:47:02Z,-270,198,,TB,ATL

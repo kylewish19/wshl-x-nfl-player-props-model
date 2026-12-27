@@ -1,0 +1,103 @@
+team,player_display_name,prop,n,over_odds,observed_at_utc
+TB,Baker Mayfield,qb_pass_yds,150,-670,2026-12-27T15:47:57Z
+TB,Baker Mayfield,qb_pass_yds,175,-310,2026-12-27T15:47:57Z
+TB,Baker Mayfield,qb_pass_yds,200,-152,2026-12-27T15:47:57Z
+TB,Baker Mayfield,qb_pass_yds,225,128,2026-12-27T15:47:57Z
+TB,Baker Mayfield,qb_pass_yds,250,225,2026-12-27T15:47:57Z
+TB,Baker Mayfield,qb_pass_yds,275,400,2026-12-27T15:47:57Z
+TB,Baker Mayfield,qb_pass_yds,300,700,2026-12-27T15:47:57Z
+TB,Baker Mayfield,qb_pass_yds,325,1200,2026-12-27T15:47:57Z
+ATL,Daniel Jones,qb_pass_yds,125,-1000,2026-12-27T15:47:57Z
+ATL,Daniel Jones,qb_pass_yds,150,-420,2026-12-27T15:47:57Z
+ATL,Daniel Jones,qb_pass_yds,175,-220,2026-12-27T15:47:57Z
+ATL,Daniel Jones,qb_pass_yds,200,-118,2026-12-27T15:47:57Z
+ATL,Daniel Jones,qb_pass_yds,225,152,2026-12-27T15:47:57Z
+ATL,Daniel Jones,qb_pass_yds,250,250,2026-12-27T15:47:57Z
+ATL,Daniel Jones,qb_pass_yds,275,410,2026-12-27T15:47:57Z
+ATL,Daniel Jones,qb_pass_yds,300,680,2026-12-27T15:47:57Z
+ATL,Daniel Jones,qb_pass_yds,325,1000,2026-12-27T15:47:57Z
+ATL,Daniel Jones,qb_pass_tds,1,-275,2026-12-27T15:48:07Z
+ATL,Daniel Jones,qb_pass_tds,2,200,2026-12-27T15:48:07Z
+ATL,Daniel Jones,qb_pass_tds,3,750,2026-12-27T15:48:07Z
+TB,Baker Mayfield,qb_pass_tds,1,-440,2026-12-27T15:48:07Z
+TB,Baker Mayfield,qb_pass_tds,2,134,2026-12-27T15:48:07Z
+TB,Baker Mayfield,qb_pass_tds,3,550,2026-12-27T15:48:07Z
+TB,Baker Mayfield,qb_pass_tds,4,1500,2026-12-27T15:48:07Z
+TB,Ted Hurst III,receptions,2,-700,2026-12-27T15:48:55Z
+TB,Ted Hurst III,receptions,3,-220,2026-12-27T15:48:55Z
+TB,Ted Hurst III,receptions,4,116,2026-12-27T15:48:55Z
+TB,Ted Hurst III,receptions,5,240,2026-12-27T15:48:55Z
+TB,Ted Hurst III,receptions,6,490,2026-12-27T15:48:55Z
+TB,Ted Hurst III,receptions,7,880,2026-12-27T15:48:55Z
+TB,Ted Hurst III,receptions,8,1500,2026-12-27T15:48:55Z
+TB,Emeka Egbuka,receptions,2,-1200,2026-12-27T15:48:55Z
+TB,Emeka Egbuka,receptions,3,-320,2026-12-27T15:48:55Z
+TB,Emeka Egbuka,receptions,4,-130,2026-12-27T15:48:55Z
+TB,Emeka Egbuka,receptions,5,168,2026-12-27T15:48:55Z
+TB,Emeka Egbuka,receptions,6,320,2026-12-27T15:48:55Z
+TB,Emeka Egbuka,receptions,7,630,2026-12-27T15:48:55Z
+TB,Emeka Egbuka,receptions,8,1100,2026-12-27T15:48:55Z
+TB,Emeka Egbuka,receptions,9,1700,2026-12-27T15:48:55Z
+TB,Jalen McMillan,receptions,2,-390,2026-12-27T15:49:15Z
+TB,Jalen McMillan,receptions,3,-122,2026-12-27T15:49:15Z
+TB,Jalen McMillan,receptions,4,200,2026-12-27T15:49:15Z
+TB,Jalen McMillan,receptions,5,430,2026-12-27T15:49:15Z
+TB,Jalen McMillan,receptions,6,880,2026-12-27T15:49:15Z
+TB,Jalen McMillan,receptions,7,1500,2026-12-27T15:49:15Z
+TB,Cade Otton,receptions,2,-500,2026-12-27T15:49:15Z
+TB,Cade Otton,receptions,3,-172,2026-12-27T15:49:15Z
+TB,Cade Otton,receptions,4,146,2026-12-27T15:49:15Z
+TB,Cade Otton,receptions,5,310,2026-12-27T15:49:15Z
+TB,Cade Otton,receptions,6,630,2026-12-27T15:49:15Z
+TB,Cade Otton,receptions,7,1100,2026-12-27T15:49:15Z
+TB,Chris Godwin,receptions,1,-550,2026-12-27T15:49:28Z
+TB,Chris Godwin,receptions,2,-130,2026-12-27T15:49:28Z
+TB,Chris Godwin,receptions,3,200,2026-12-27T15:49:28Z
+TB,Chris Godwin,receptions,4,430,2026-12-27T15:49:28Z
+TB,Chris Godwin,receptions,5,850,2026-12-27T15:49:28Z
+TB,Chris Godwin,receptions,6,1400,2026-12-27T15:49:28Z
+ATL,Brian Robinson Jr.,receptions,1,-580,2026-12-27T15:49:28Z
+ATL,Brian Robinson Jr.,receptions,2,-132,2026-12-27T15:49:28Z
+ATL,Brian Robinson Jr.,receptions,3,220,2026-12-27T15:49:28Z
+ATL,Brian Robinson Jr.,receptions,4,520,2026-12-27T15:49:28Z
+TB,Tez Johnson,receptions,1,-152,2026-12-27T15:49:28Z
+TB,Tez Johnson,receptions,2,290,2026-12-27T15:49:28Z
+TB,Tez Johnson,receptions,3,850,2026-12-27T15:49:28Z
+TB,Josh Williams,receptions,2,-330,2026-12-27T15:49:43Z
+TB,Josh Williams,receptions,3,-114,2026-12-27T15:49:43Z
+TB,Josh Williams,receptions,4,198,2026-12-27T15:49:43Z
+TB,Josh Williams,receptions,5,400,2026-12-27T15:49:43Z
+TB,Josh Williams,receptions,6,750,2026-12-27T15:49:43Z
+ATL,Chris Blair,receptions,1,-550,2026-12-27T15:49:43Z
+ATL,Chris Blair,receptions,2,-114,2026-12-27T15:49:43Z
+ATL,Chris Blair,receptions,3,255,2026-12-27T15:49:43Z
+ATL,Chris Blair,receptions,4,630,2026-12-27T15:49:43Z
+TB,Sean Tucker,receptions,1,-250,2026-12-27T15:49:43Z
+TB,Sean Tucker,receptions,2,182,2026-12-27T15:49:43Z
+TB,Sean Tucker,receptions,3,550,2026-12-27T15:49:43Z
+ATL,Khalil Herbert,receptions,1,-550,2026-12-27T15:50:20Z
+ATL,Khalil Herbert,receptions,2,-132,2026-12-27T15:50:20Z
+ATL,Khalil Herbert,receptions,3,220,2026-12-27T15:50:20Z
+ATL,Khalil Herbert,receptions,4,490,2026-12-27T15:50:20Z
+ATL,Khalil Herbert,receptions,5,880,2026-12-27T15:50:20Z
+ATL,Zachariah Branch,receptions,2,-700,2026-12-27T15:50:20Z
+ATL,Zachariah Branch,receptions,3,-230,2026-12-27T15:50:20Z
+ATL,Zachariah Branch,receptions,4,106,2026-12-27T15:50:20Z
+ATL,Zachariah Branch,receptions,5,220,2026-12-27T15:50:20Z
+ATL,Zachariah Branch,receptions,6,410,2026-12-27T15:50:20Z
+ATL,Zachariah Branch,receptions,7,750,2026-12-27T15:50:20Z
+ATL,Zachariah Branch,receptions,8,1260,2026-12-27T15:50:20Z
+ATL,Jahan Dotson,receptions,2,-500,2026-12-27T15:50:33Z
+ATL,Jahan Dotson,receptions,3,-168,2026-12-27T15:50:33Z
+ATL,Jahan Dotson,receptions,4,148,2026-12-27T15:50:33Z
+ATL,Jahan Dotson,receptions,5,310,2026-12-27T15:50:33Z
+ATL,Jahan Dotson,receptions,6,630,2026-12-27T15:50:33Z
+ATL,Jahan Dotson,receptions,7,1100,2026-12-27T15:50:33Z
+ATL,Kyle Pitts,receptions,3,-670,2026-12-27T15:50:33Z
+ATL,Kyle Pitts,receptions,4,-260,2026-12-27T15:50:33Z
+ATL,Kyle Pitts,receptions,5,-125,2026-12-27T15:50:33Z
+ATL,Kyle Pitts,receptions,6,154,2026-12-27T15:50:33Z
+ATL,Kyle Pitts,receptions,7,280,2026-12-27T15:50:33Z
+ATL,Kyle Pitts,receptions,8,490,2026-12-27T15:50:33Z
+ATL,Kyle Pitts,receptions,9,800,2026-12-27T15:50:33Z
+ATL,Kyle Pitts,receptions,10,1200,2026-12-27T15:50:33Z
