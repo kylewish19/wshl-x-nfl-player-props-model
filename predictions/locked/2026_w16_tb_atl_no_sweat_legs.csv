@@ -1,0 +1,5 @@
+season,week,game,team,player_id,board_name,prop,n,hits,chance,tier,main,def_rank,leg,locked_at_utc,fanduel_price,offered
+2026,16,TB @ ATL,ATL,00-0036970,Kyle Pitts Sr.,receptions,2.0,10,0.9058418042223536,No sweat,4.5,8.0,Kyle Pitts Sr. 2+ receptions,2026-12-27T17:03:12.145764+00:00,,False
+2026,16,TB @ ATL,ATL,00-0036970,Kyle Pitts Sr.,te_rec_yds,15.0,9,0.9051142130250723,"Model 90%+, not 10 of 10",44.5,7.0,Kyle Pitts Sr. 15+ receiving yards,2026-12-27T17:03:12.145764+00:00,-1408.0,True
+2026,16,TB @ ATL,TB,00-0040129,Emeka Egbuka,receptions,2.0,10,0.8831641416634999,"10 of 10, model under 90%",3.5,9.0,Emeka Egbuka 2+ receptions,2026-12-27T17:03:12.145764+00:00,-1205.0,True
+2026,16,TB @ ATL,TB,00-0040129,Emeka Egbuka,rec_yds,10.0,10,0.8722598227692517,"10 of 10, model under 90%",36.5,11.0,Emeka Egbuka 10+ receiving yards,2026-12-27T17:03:12.145764+00:00,-1449.0,True

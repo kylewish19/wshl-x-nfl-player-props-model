@@ -1,0 +1,14 @@
+season,week,game,team,player_id,board_name,prop,n,hits,chance,tier,main,def_rank,leg,locked_at_utc,fanduel_price,offered
+2026,16,SF @ KC,SF,00-0033288,George Kittle,te_rec_yds,20.0,10,0.9949048073337149,No sweat,68.5,5.0,George Kittle 20+ receiving yards,2026-12-27T17:03:12.163818+00:00,,False
+2026,16,SF @ KC,KC,00-0030506,Travis Kelce,te_rec_yds,10.0,10,0.9937363050881346,No sweat,58.5,11.0,Travis Kelce 10+ receiving yards,2026-12-27T17:03:12.163818+00:00,,False
+2026,16,SF @ KC,SF,00-0033288,George Kittle,te_rec_yds,30.0,8,0.9695405069539432,"Model 90%+, not 10 of 10",68.5,5.0,George Kittle 30+ receiving yards,2026-12-27T17:03:12.163818+00:00,-1205.0,True
+2026,16,SF @ KC,SF,00-0033288,George Kittle,receptions,2.0,10,0.9620796059739383,No sweat,5.5,3.0,George Kittle 2+ receptions,2026-12-27T17:03:12.163818+00:00,,False
+2026,16,SF @ KC,KC,00-0030506,Travis Kelce,receptions,2.0,10,0.9346366549172986,No sweat,5.5,3.0,Travis Kelce 2+ receptions,2026-12-27T17:03:12.163818+00:00,,False
+2026,16,SF @ KC,KC,00-0038134,Kenneth Walker III,rb_rush_yds,35.0,10,0.9065329082523678,No sweat,76.5,28.0,Kenneth Walker III 35+ rushing yards,2026-12-27T17:03:12.163818+00:00,,False
+2026,16,SF @ KC,SF,00-0030279,Keenan Allen,rec_yds,10.0,10,0.9062729277790498,No sweat,44.5,31.0,Keenan Allen 10+ receiving yards,2026-12-27T17:03:12.163818+00:00,,False
+2026,16,SF @ KC,SF,00-0033280,Christian McCaffrey,receptions,2.0,10,0.8927539475050797,"10 of 10, model under 90%",4.5,16.0,Christian McCaffrey 2+ receptions,2026-12-27T17:03:12.163818+00:00,,False
+2026,16,SF @ KC,SF,00-0033280,Christian McCaffrey,rec_yds,10.0,10,0.8917964092020617,"10 of 10, model under 90%",42.5,14.0,Christian McCaffrey 10+ receiving yards,2026-12-27T17:03:12.163818+00:00,,False
+2026,16,SF @ KC,SF,00-0030279,Keenan Allen,receptions,2.0,10,0.8828089579657241,"10 of 10, model under 90%",4.5,32.0,Keenan Allen 2+ receptions,2026-12-27T17:03:12.163818+00:00,,False
+2026,16,SF @ KC,SF,00-0037834,Brock Purdy,qb_pass_yds,175.0,10,0.8535542490646713,"10 of 10, model under 90%",255.5,30.0,Brock Purdy 175+ passing yards,2026-12-27T17:03:12.163818+00:00,-1205.0,True
+2026,16,SF @ KC,SF,00-0037834,Brock Purdy,qb_pass_tds,1.0,10,0.8468909575899,"10 of 10, model under 90%",1.5,31.0,Brock Purdy 1+ passing TDs,2026-12-27T17:03:12.163818+00:00,-847.0,True
+2026,16,SF @ KC,SF,00-0033280,Christian McCaffrey,rb_rush_yds,35.0,10,0.7740526194043715,"10 of 10, model under 90%",58.5,25.0,Christian McCaffrey 35+ rushing yards,2026-12-27T17:03:12.163818+00:00,,False

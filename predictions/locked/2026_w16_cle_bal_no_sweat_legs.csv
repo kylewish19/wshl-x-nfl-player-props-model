@@ -1,0 +1,6 @@
+season,week,game,team,player_id,board_name,prop,n,hits,chance,tier,main,def_rank,leg,locked_at_utc,fanduel_price,offered
+2026,16,CLE @ BAL,BAL,00-0032764,Derrick Henry,rb_rush_yds,10.0,10,0.9801087865387532,No sweat,59.5,13.0,Derrick Henry 10+ rushing yards,2026-12-27T17:03:12.110481+00:00,,False
+2026,16,CLE @ BAL,CLE,00-0040663,Harold Fannin Jr.,receptions,2.0,8,0.9261952291351437,"Model 90%+, not 10 of 10",4.5,12.0,Harold Fannin Jr. 2+ receptions,2026-12-27T17:03:12.110481+00:00,,False
+2026,16,CLE @ BAL,CLE,00-0041037,Denzel Boston,rec_yds,10.0,10,0.8624577253393437,"10 of 10, model under 90%",38.5,6.0,Denzel Boston 10+ receiving yards,2026-12-27T17:03:12.110481+00:00,-1205.0,True
+2026,16,CLE @ BAL,CLE,00-0040784,Quinshon Judkins,rb_rush_yds,20.0,10,0.7972260032816926,"10 of 10, model under 90%",36.5,22.0,Quinshon Judkins 20+ rushing yards,2026-12-27T17:03:12.110481+00:00,-420.0,True
+2026,16,CLE @ BAL,BAL,00-0034975,Justice Hill,receptions,2.0,10,0.6852593490627787,"10 of 10, model under 90%",2.5,27.0,Justice Hill 2+ receptions,2026-12-27T17:03:12.110481+00:00,-319.0,True

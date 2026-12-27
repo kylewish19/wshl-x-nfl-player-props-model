@@ -1,0 +1,11 @@
+season,week,game,team,player_id,board_name,prop,n,hits,chance,tier,main,def_rank,leg,locked_at_utc,fanduel_price,offered
+2026,16,JAX @ DAL,DAL,00-0036358,CeeDee Lamb,receptions,2.0,10,0.9885179517202517,No sweat,6.5,4.0,CeeDee Lamb 2+ receptions,2026-12-27T17:03:12.170364+00:00,,False
+2026,16,JAX @ DAL,DAL,00-0036358,CeeDee Lamb,rec_yds,20.0,9,0.9835835164045797,"Model 90%+, not 10 of 10",85.5,4.0,CeeDee Lamb 20+ receiving yards,2026-12-27T17:03:12.170364+00:00,,False
+2026,16,JAX @ DAL,JAX,00-0038606,Parker Washington,rec_yds,15.0,9,0.9793951322115003,"Model 90%+, not 10 of 10",77.5,8.0,Parker Washington 15+ receiving yards,2026-12-27T17:03:12.170364+00:00,,False
+2026,16,JAX @ DAL,DAL,00-0037247,George Pickens,receptions,2.0,10,0.9429071610455196,No sweat,5.5,4.0,George Pickens 2+ receptions,2026-12-27T17:03:12.170364+00:00,,False
+2026,16,JAX @ DAL,DAL,00-0037247,George Pickens,rec_yds,20.0,10,0.9370323640575267,No sweat,72.5,4.0,George Pickens 20+ receiving yards,2026-12-27T17:03:12.170364+00:00,,False
+2026,16,JAX @ DAL,JAX,00-0036971,Trevor Lawrence,qb_pass_yds,125.0,10,0.9369321218599679,No sweat,252.5,9.0,Trevor Lawrence 125+ passing yards,2026-12-27T17:03:12.170364+00:00,,False
+2026,16,JAX @ DAL,JAX,00-0038606,Parker Washington,receptions,2.0,8,0.9253129993087545,"Model 90%+, not 10 of 10",5.5,12.0,Parker Washington 2+ receptions,2026-12-27T17:03:12.170364+00:00,,False
+2026,16,JAX @ DAL,JAX,00-0040719,Bhayshul Tuten,rb_rush_yds,25.0,10,0.8979748656588731,"10 of 10, model under 90%",65.5,1.0,Bhayshul Tuten 25+ rushing yards,2026-12-27T17:03:12.170364+00:00,,False
+2026,16,JAX @ DAL,DAL,00-0033077,Dak Prescott,qb_pass_yds,175.0,10,0.8588989845002672,"10 of 10, model under 90%",261.5,19.0,Dak Prescott 175+ passing yards,2026-12-27T17:03:12.170364+00:00,-1408.0,True
+2026,16,JAX @ DAL,DAL,00-0036997,Javonte Williams,rb_rush_yds,30.0,10,0.7475357461269277,"10 of 10, model under 90%",52.5,32.0,Javonte Williams 30+ rushing yards,2026-12-27T17:03:12.170364+00:00,-500.0,True

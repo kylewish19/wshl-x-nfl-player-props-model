@@ -1,0 +1,4 @@
+season,week,game,team,player_id,board_name,prop,n,hits,chance,tier,main,def_rank,leg,locked_at_utc,fanduel_price,offered
+2026,16,ARI @ NO,ARI,00-0037744,Trey McBride,receptions,3.0,10,0.9479666270639833,No sweat,6.5,13.0,Trey McBride 3+ receptions,2026-12-27T17:03:12.151833+00:00,,False
+2026,16,ARI @ NO,ARI,00-0037263,Tyler Allgeier,rb_rush_yds,10.0,9,0.9432793776828725,"Model 90%+, not 10 of 10",45.5,3.0,Tyler Allgeier 10+ rushing yards,2026-12-27T17:03:12.151833+00:00,,False
+2026,16,ARI @ NO,ARI,00-0037744,Trey McBride,te_rec_yds,35.0,10,0.8894456165582912,"10 of 10, model under 90%",61.5,9.0,Trey McBride 35+ receiving yards,2026-12-27T17:03:12.151833+00:00,,False

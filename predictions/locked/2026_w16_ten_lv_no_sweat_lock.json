@@ -1,0 +1,11 @@
+{
+  "locked_at_utc": "2026-12-27T17:03:12.157742+00:00",
+  "kickoff_utc": "2026-12-27 21:05:00+00:00",
+  "status": "tracking only; separate from Official, Top 10, Raw and shadow cards",
+  "rule": "10 of last 10 this season at a ladder number and chance 90%+ = no sweat; chance starts from FanDuel's main line",
+  "result": "3 numbers met the rule; 0 offered on FanDuel",
+  "sha256": {
+    "2026_w16_ten_lv_no_sweat_legs.csv": "3de3cc09c55b3854f4425d560b311ce68840c041646c20be5900e4cb468a23de",
+    "2026_w16_ten_lv_alt_line_check.csv": "33755add2050b5538329c4dec167806c38327f93da144bbc265abe91abca7e92"
+  }
+}

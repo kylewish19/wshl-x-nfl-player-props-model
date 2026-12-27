@@ -1,0 +1,12 @@
+season,week,game,team,player_id,board_name,prop,n,hits,chance,tier,main,def_rank,leg,locked_at_utc,fanduel_price,offered
+2026,16,NE @ NYJ,NE,00-0036875,Rhamondre Stevenson,rb_rush_yds,20.0,9,0.9345046082611448,"Model 90%+, not 10 of 10",66.5,10.0,Rhamondre Stevenson 20+ rushing yards,2026-12-27T17:03:12.139625+00:00,,False
+2026,16,NE @ NYJ,NYJ,00-0037740,Garrett Wilson,receptions,2.0,10,0.9024434571591985,No sweat,4.5,13.0,Garrett Wilson 2+ receptions,2026-12-27T17:03:12.139625+00:00,,False
+2026,16,NE @ NYJ,NYJ,00-0030565,Geno Smith,qb_pass_yds,125.0,10,0.8936397648316409,"10 of 10, model under 90%",211.5,17.0,Geno Smith 125+ passing yards,2026-12-27T17:03:12.139625+00:00,,False
+2026,16,NE @ NYJ,NE,00-0033555,Mack Hollins,receptions,2.0,10,0.8672678983588447,"10 of 10, model under 90%",3.5,27.0,Mack Hollins 2+ receptions,2026-12-27T17:03:12.139625+00:00,-752.0,True
+2026,16,NE @ NYJ,NYJ,00-0039794,Braelon Allen,rb_rush_yds,30.0,10,0.8557245009733686,"10 of 10, model under 90%",58.5,18.0,Braelon Allen 30+ rushing yards,2026-12-27T17:03:12.139625+00:00,-847.0,True
+2026,16,NE @ NYJ,NE,00-0033555,Mack Hollins,rec_yds,10.0,10,0.8344580885198596,"10 of 10, model under 90%",31.5,28.0,Mack Hollins 10+ receiving yards,2026-12-27T17:03:12.139625+00:00,-901.0,True
+2026,16,NE @ NYJ,NYJ,00-0037740,Garrett Wilson,rec_yds,25.0,10,0.8048716049623136,"10 of 10, model under 90%",52.5,9.0,Garrett Wilson 25+ receiving yards,2026-12-27T17:03:12.139625+00:00,-649.0,True
+2026,16,NE @ NYJ,NE,00-0033090,Hunter Henry,receptions,2.0,10,0.7962140152634908,"10 of 10, model under 90%",3.5,9.0,Hunter Henry 2+ receptions,2026-12-27T17:03:12.139625+00:00,-649.0,True
+2026,16,NE @ NYJ,NE,00-0033090,Hunter Henry,te_rec_yds,20.0,10,0.7251715710730603,"10 of 10, model under 90%",32.5,8.0,Hunter Henry 20+ receiving yards,2026-12-27T17:03:12.139625+00:00,-310.0,True
+2026,16,NE @ NYJ,NE,00-0040556,Corey Kiner,rb_rush_yds,10.0,10,0.6952463949135597,"10 of 10, model under 90%",20.5,10.0,Corey Kiner 10+ rushing yards,2026-12-27T17:03:12.139625+00:00,-391.0,True
+2026,16,NE @ NYJ,NYJ,00-0040736,Mason Taylor,te_rec_yds,10.0,10,0.687785148739585,"10 of 10, model under 90%",20.5,22.0,Mason Taylor 10+ receiving yards,2026-12-27T17:03:12.139625+00:00,-360.0,True

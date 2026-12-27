@@ -1,0 +1,11 @@
+{
+  "locked_at_utc": "2026-12-27T17:03:12.126090+00:00",
+  "kickoff_utc": "2026-12-27 18:00:00+00:00",
+  "status": "tracking only; separate from Official, Top 10, Raw and shadow cards",
+  "rule": "10 of last 10 this season at a ladder number and chance 90%+ = no sweat; chance starts from FanDuel's main line",
+  "result": "1 numbers met the rule; 0 offered on FanDuel",
+  "sha256": {
+    "2026_w16_lac_mia_no_sweat_legs.csv": "ed7259838c7b827a8fdf513c891f179c4b8dc0fa6c4f6479f49daa7857a6ab25",
+    "2026_w16_lac_mia_alt_line_check.csv": "dd871072ba69c6906b97f1e92c616de5c0d41ded9b2088bceadf817bd6a683ee"
+  }
+}

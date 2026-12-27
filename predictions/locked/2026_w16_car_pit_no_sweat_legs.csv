@@ -1,0 +1,7 @@
+season,week,game,team,player_id,board_name,prop,n,hits,chance,tier,main,def_rank,leg,locked_at_utc,fanduel_price,offered
+2026,16,CAR @ PIT,CAR,00-0036555,Chuba Hubbard,rb_rush_yds,30.0,10,0.9555581098586527,No sweat,80.5,27.0,Chuba Hubbard 30+ rushing yards,2026-12-27T17:03:12.133011+00:00,,False
+2026,16,CAR @ PIT,PIT,00-0037228,Jaylen Warren,rb_rush_yds,15.0,10,0.9320621605249351,No sweat,54.5,11.0,Jaylen Warren 15+ rushing yards,2026-12-27T17:03:12.133011+00:00,,False
+2026,16,CAR @ PIT,PIT,00-0035640,DK Metcalf,rec_yds,10.0,8,0.912786327583451,"Model 90%+, not 10 of 10",43.5,3.0,DK Metcalf 10+ receiving yards,2026-12-27T17:03:12.133011+00:00,-1786.0,True
+2026,16,CAR @ PIT,CAR,00-0040124,Tetairoa McMillan,receptions,3.0,10,0.8906077429368292,"10 of 10, model under 90%",5.5,7.0,Tetairoa McMillan 3+ receptions,2026-12-27T17:03:12.133011+00:00,-1587.0,True
+2026,16,CAR @ PIT,CAR,00-0039150,Bryce Young,qb_pass_yds,150.0,10,0.865847140566542,"10 of 10, model under 90%",228.5,20.0,Bryce Young 150+ passing yards,2026-12-27T17:03:12.133011+00:00,-1408.0,True
+2026,16,CAR @ PIT,CAR,00-0040124,Tetairoa McMillan,rec_yds,35.0,10,0.8373702892908126,"10 of 10, model under 90%",67.5,18.0,Tetairoa McMillan 35+ receiving yards,2026-12-27T17:03:12.133011+00:00,,False

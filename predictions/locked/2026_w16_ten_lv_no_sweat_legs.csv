@@ -1,0 +1,9 @@
+season,week,game,team,player_id,board_name,prop,n,hits,chance,tier,main,def_rank,leg,locked_at_utc,fanduel_price,offered
+2026,16,TEN @ LV,LV,00-0039338,Brock Bowers,te_rec_yds,15.0,10,1.0,No sweat,81.5,27.0,Brock Bowers 15+ receiving yards,2026-12-27T17:03:12.157742+00:00,,False
+2026,16,TEN @ LV,TEN,00-0035261,Tony Pollard,rb_rush_yds,30.0,10,0.9919500886241193,No sweat,91.5,2.0,Tony Pollard 30+ rushing yards,2026-12-27T17:03:12.157742+00:00,,False
+2026,16,TEN @ LV,LV,00-0039338,Brock Bowers,receptions,2.0,10,0.9788459508848691,No sweat,6.5,19.0,Brock Bowers 2+ receptions,2026-12-27T17:03:12.157742+00:00,,False
+2026,16,TEN @ LV,LV,00-0039338,Brock Bowers,receptions,3.0,9,0.9482001072848936,"Model 90%+, not 10 of 10",6.5,19.0,Brock Bowers 3+ receptions,2026-12-27T17:03:12.157742+00:00,,False
+2026,16,TEN @ LV,TEN,00-0035261,Tony Pollard,rb_rush_yds,50.0,9,0.9071770873526892,"Model 90%+, not 10 of 10",91.5,2.0,Tony Pollard 50+ rushing yards,2026-12-27T17:03:12.157742+00:00,-901.0,True
+2026,16,TEN @ LV,TEN,00-0040170,Elic Ayomanor,receptions,2.0,8,0.9047517195747491,"Model 90%+, not 10 of 10",4.5,18.0,Elic Ayomanor 2+ receptions,2026-12-27T17:03:12.157742+00:00,,False
+2026,16,TEN @ LV,LV,00-0040122,Ashton Jeanty,rb_rush_yds,15.0,9,0.9012781381873882,"Model 90%+, not 10 of 10",47.5,19.0,Ashton Jeanty 15+ rushing yards,2026-12-27T17:03:12.157742+00:00,-1786.0,True
+2026,16,TEN @ LV,LV,00-0040122,Ashton Jeanty,receptions,3.0,10,0.7332601790549448,"10 of 10, model under 90%",3.5,21.0,Ashton Jeanty 3+ receptions,2026-12-27T17:03:12.157742+00:00,-360.0,True

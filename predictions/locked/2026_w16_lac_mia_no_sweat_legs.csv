@@ -1,0 +1,8 @@
+season,week,game,team,player_id,board_name,prop,n,hits,chance,tier,main,def_rank,leg,locked_at_utc,fanduel_price,offered
+2026,16,LAC @ MIA,LAC,00-0040666,Omarion Hampton,rb_rush_yds,15.0,10,0.9846367109190945,No sweat,74.5,7.0,Omarion Hampton 15+ rushing yards,2026-12-27T17:03:12.126090+00:00,,False
+2026,16,LAC @ MIA,LAC,00-0040666,Omarion Hampton,rb_rush_yds,20.0,9,0.9666767793628661,"Model 90%+, not 10 of 10",74.5,7.0,Omarion Hampton 20+ rushing yards,2026-12-27T17:03:12.126090+00:00,,False
+2026,16,LAC @ MIA,LAC,00-0039915,Ladd McConkey,rec_yds,15.0,9,0.9315953108590558,"Model 90%+, not 10 of 10",61.5,23.0,Ladd McConkey 15+ receiving yards,2026-12-27T17:03:12.126090+00:00,,False
+2026,16,LAC @ MIA,LAC,00-0040666,Omarion Hampton,rb_rush_yds,30.0,8,0.925888479956311,"Model 90%+, not 10 of 10",74.5,7.0,Omarion Hampton 30+ rushing yards,2026-12-27T17:03:12.126090+00:00,,False
+2026,16,LAC @ MIA,LAC,00-0039915,Ladd McConkey,receptions,2.0,8,0.921448347536517,"Model 90%+, not 10 of 10",4.5,18.0,Ladd McConkey 2+ receptions,2026-12-27T17:03:12.126090+00:00,,False
+2026,16,LAC @ MIA,MIA,00-0041523,Caleb Douglas,rec_yds,15.0,10,0.8585775298242424,"10 of 10, model under 90%",44.5,19.0,Caleb Douglas 15+ receiving yards,2026-12-27T17:03:12.126090+00:00,-900.0,True
+2026,16,LAC @ MIA,MIA,00-0040198,Ollie Gordon II,rb_rush_yds,30.0,10,0.8014342925527901,"10 of 10, model under 90%",57.5,12.0,Ollie Gordon II 30+ rushing yards,2026-12-27T17:03:12.126090+00:00,-800.0,True
