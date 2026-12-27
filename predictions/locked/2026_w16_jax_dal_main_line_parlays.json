@@ -1,0 +1,108 @@
+{
+  "locked_at_utc": "2026-12-27T20:55:14.647858+00:00",
+  "status": "tracking only; owner rule: main line or higher, good matchup or model likes it",
+  "price_source": "FanDuel feed 3:41 PM ET; legs multiplied",
+  "parlays": [
+    {
+      "name": "main_lines_3",
+      "legs": [
+        {
+          "player": "Jakobi Meyers",
+          "prop": "rec_yds",
+          "side": "OVER",
+          "line": 45.5,
+          "price": -113,
+          "hits_last10": 6
+        },
+        {
+          "player": "Ryan Flournoy",
+          "prop": "rec_yds",
+          "side": "OVER",
+          "line": 29.5,
+          "price": -113,
+          "hits_last10": 8
+        },
+        {
+          "player": "Chris Rodriguez Jr.",
+          "prop": "rb_rush_yds",
+          "side": "OVER",
+          "line": 9.5,
+          "price": -113,
+          "hits_last10": 8
+        }
+      ],
+      "multiplied_price": 570,
+      "needs": 0.1493
+    },
+    {
+      "name": "main_lines_4_with_williams",
+      "legs": [
+        {
+          "player": "Jakobi Meyers",
+          "prop": "rec_yds",
+          "side": "OVER",
+          "line": 45.5,
+          "price": -113,
+          "hits_last10": 6
+        },
+        {
+          "player": "Ryan Flournoy",
+          "prop": "rec_yds",
+          "side": "OVER",
+          "line": 29.5,
+          "price": -113,
+          "hits_last10": 8
+        },
+        {
+          "player": "Chris Rodriguez Jr.",
+          "prop": "rb_rush_yds",
+          "side": "OVER",
+          "line": 9.5,
+          "price": -113,
+          "hits_last10": 8
+        },
+        {
+          "player": "Javonte Williams",
+          "prop": "rb_rush_yds",
+          "side": "OVER",
+          "line": 53.5,
+          "price": -113,
+          "hits_last10": 7
+        }
+      ],
+      "multiplied_price": 1162,
+      "needs": 0.0792
+    },
+    {
+      "name": "higher_numbers_3",
+      "legs": [
+        {
+          "player": "Jakobi Meyers",
+          "prop": "rec_yds",
+          "side": "OVER",
+          "line": 49.5,
+          "price": 106,
+          "hits_last10": 6
+        },
+        {
+          "player": "Ryan Flournoy",
+          "prop": "rec_yds",
+          "side": "OVER",
+          "line": 29.5,
+          "price": -113,
+          "hits_last10": 8
+        },
+        {
+          "player": "Chris Rodriguez Jr.",
+          "prop": "rb_rush_yds",
+          "side": "OVER",
+          "line": 14.5,
+          "price": 152,
+          "hits_last10": 8
+        }
+      ],
+      "multiplied_price": 879,
+      "needs": 0.1022
+    }
+  ]
+}
