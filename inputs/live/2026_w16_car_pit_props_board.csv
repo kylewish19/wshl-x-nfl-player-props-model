@@ -1,0 +1,38 @@
+season,week,team,player_display_name,prop,line,opponent,sportsbook,observed_at_utc,over_odds,under_odds,yes_odds,away_team,home_team
+2026,16,PIT,Alex Highsmith,sack_yes,0.5,CAR,FanDuel,2026-12-27T16:10:25.452Z,,,132.0,CAR,PIT
+2026,16,CAR,Bryce Young,qb_pass_tds,1.5,PIT,FanDuel,2026-12-27T16:10:25.452Z,-114.0,-115.0,,CAR,PIT
+2026,16,CAR,Bryce Young,qb_pass_yds,228.5,PIT,FanDuel,2026-12-27T16:10:25.452Z,-113.0,-113.0,,CAR,PIT
+2026,16,CAR,Bryce Young,qb_rush_yds,2.5,PIT,FanDuel,2026-12-27T16:10:25.452Z,-120.0,-106.0,,CAR,PIT
+2026,16,CAR,Chuba Hubbard,rb_rush_yds,80.5,PIT,FanDuel,2026-12-27T16:10:25.452Z,-113.0,-113.0,,CAR,PIT
+2026,16,CAR,Chuba Hubbard,receptions,2.5,PIT,FanDuel,2026-12-27T16:10:25.452Z,-172.0,128.0,,CAR,PIT
+2026,16,CAR,Chuba Hubbard,rec_yds,19.5,PIT,FanDuel,2026-12-27T16:10:25.452Z,-113.0,-113.0,,CAR,PIT
+2026,16,PIT,Darnell Washington,te_rec_yds,21.5,CAR,FanDuel,2026-12-27T16:10:25.452Z,-113.0,-113.0,,CAR,PIT
+2026,16,PIT,Darnell Washington,receptions,2.5,CAR,FanDuel,2026-12-27T16:10:25.452Z,114.0,-152.0,,CAR,PIT
+2026,16,CAR,Derrick Brown,sack_yes,0.5,PIT,FanDuel,2026-12-27T16:10:25.452Z,,,520.0,CAR,PIT
+2026,16,PIT,DK Metcalf,receptions,3.5,CAR,FanDuel,2026-12-27T16:10:25.452Z,-106.0,-125.0,,CAR,PIT
+2026,16,PIT,DK Metcalf,rec_yds,43.5,CAR,FanDuel,2026-12-27T16:10:25.452Z,-113.0,-113.0,,CAR,PIT
+2026,16,PIT,Germie Bernard,receptions,2.5,CAR,FanDuel,2026-12-27T16:10:25.452Z,-188.0,140.0,,CAR,PIT
+2026,16,PIT,Germie Bernard,rec_yds,26.5,CAR,FanDuel,2026-12-27T16:10:25.452Z,-113.0,-113.0,,CAR,PIT
+2026,16,CAR,Jaelan Phillips,sack_yes,0.5,PIT,FanDuel,2026-12-27T16:10:25.452Z,,,140.0,CAR,PIT
+2026,16,CAR,Jalen Coker,receptions,3.5,PIT,FanDuel,2026-12-27T16:10:25.452Z,112.0,-148.0,,CAR,PIT
+2026,16,CAR,Jalen Coker,rec_yds,39.5,PIT,FanDuel,2026-12-27T16:10:25.452Z,-113.0,-113.0,,CAR,PIT
+2026,16,PIT,Jaylen Warren,rb_rush_yds,54.5,CAR,FanDuel,2026-12-27T16:10:25.452Z,-113.0,-113.0,,CAR,PIT
+2026,16,PIT,Jaylen Warren,receptions,2.5,CAR,FanDuel,2026-12-27T16:10:25.452Z,-122.0,-108.0,,CAR,PIT
+2026,16,PIT,Jaylen Warren,rec_yds,17.5,CAR,FanDuel,2026-12-27T16:10:25.452Z,-113.0,-113.0,,CAR,PIT
+2026,16,CAR,Jonathon Brooks,rb_rush_yds,16.5,PIT,FanDuel,2026-12-27T16:10:25.452Z,-113.0,-113.0,,CAR,PIT
+2026,16,PIT,Michael Pittman Jr.,rec_yds,8.5,CAR,FanDuel,2026-12-27T16:10:25.452Z,-113.0,-113.0,,CAR,PIT
+2026,16,PIT,Michael Pittman Jr.,receptions,1.5,CAR,FanDuel,2026-12-27T16:10:25.452Z,154.0,-210.0,,CAR,PIT
+2026,16,PIT,Nick Herbig,sack_yes,0.5,CAR,FanDuel,2026-12-27T16:10:25.452Z,,,178.0,CAR,PIT
+2026,16,PIT,Rico Dowdle,rb_rush_yds,37.5,CAR,FanDuel,2026-12-27T16:10:25.452Z,-113.0,-113.0,,CAR,PIT
+2026,16,PIT,Rico Dowdle,receptions,1.5,CAR,FanDuel,2026-12-27T16:10:25.452Z,-106.0,-125.0,,CAR,PIT
+2026,16,PIT,Rico Dowdle,rec_yds,8.5,CAR,FanDuel,2026-12-27T16:10:25.452Z,-102.0,-125.0,,CAR,PIT
+2026,16,PIT,Roman Wilson,receptions,0.5,CAR,FanDuel,2026-12-27T16:10:25.452Z,-162.0,122.0,,CAR,PIT
+2026,16,PIT,Roman Wilson,rec_yds,5.5,CAR,FanDuel,2026-12-27T16:10:25.452Z,-122.0,-104.0,,CAR,PIT
+2026,16,PIT,T.J. Watt,sack_yes,0.5,CAR,FanDuel,2026-12-27T16:10:25.452Z,,,-122.0,CAR,PIT
+2026,16,CAR,Tetairoa McMillan,receptions,5.5,PIT,FanDuel,2026-12-27T16:10:25.452Z,-102.0,-130.0,,CAR,PIT
+2026,16,CAR,Tetairoa McMillan,rec_yds,67.5,PIT,FanDuel,2026-12-27T16:10:25.452Z,-113.0,-113.0,,CAR,PIT
+2026,16,CAR,Tommy Tremble,te_rec_yds,37.5,PIT,FanDuel,2026-12-27T16:10:25.452Z,-113.0,-113.0,,CAR,PIT
+2026,16,CAR,Tommy Tremble,receptions,3.5,PIT,FanDuel,2026-12-27T16:10:25.452Z,-138.0,104.0,,CAR,PIT
+2026,16,PIT,Will Howard,qb_pass_tds,1.5,CAR,FanDuel,2026-12-27T16:10:25.452Z,185.0,-250.0,,CAR,PIT
+2026,16,PIT,Will Howard,qb_pass_yds,176.5,CAR,FanDuel,2026-12-27T16:10:25.452Z,-113.0,-113.0,,CAR,PIT
+2026,16,PIT,Will Howard,qb_rush_yds,18.5,CAR,FanDuel,2026-12-27T16:10:25.452Z,-113.0,-113.0,,CAR,PIT

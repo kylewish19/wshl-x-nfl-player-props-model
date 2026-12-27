@@ -1,0 +1,44 @@
+season,week,team,player_display_name,prop,line,opponent,sportsbook,observed_at_utc,over_odds,under_odds,yes_odds,away_team,home_team
+2026,16,BAL,Calais Campbell,sack_yes,0.5,CLE,FanDuel,2026-12-27T16:10:24.602Z,,,280.0,CLE,BAL
+2026,16,CLE,Denzel Boston,rec_yds,38.5,BAL,FanDuel,2026-12-27T16:10:24.602Z,-113.0,-113.0,,CLE,BAL
+2026,16,CLE,Denzel Boston,receptions,2.5,BAL,FanDuel,2026-12-27T16:10:24.602Z,-172.0,128.0,,CLE,BAL
+2026,16,BAL,Derrick Henry,rec_yds,8.5,CLE,FanDuel,2026-12-27T16:10:24.602Z,-113.0,-113.0,,CLE,BAL
+2026,16,BAL,Derrick Henry,receptions,1.5,CLE,FanDuel,2026-12-27T16:10:24.602Z,-102.0,-130.0,,CLE,BAL
+2026,16,BAL,Derrick Henry,rb_rush_yds,59.5,CLE,FanDuel,2026-12-27T16:10:24.602Z,-113.0,-113.0,,CLE,BAL
+2026,16,CLE,Dylan Sampson,rec_yds,19.5,BAL,FanDuel,2026-12-27T16:10:24.602Z,-113.0,-113.0,,CLE,BAL
+2026,16,CLE,Dylan Sampson,receptions,2.5,BAL,FanDuel,2026-12-27T16:10:24.602Z,-125.0,-106.0,,CLE,BAL
+2026,16,CLE,Dylan Sampson,rb_rush_yds,13.5,BAL,FanDuel,2026-12-27T16:10:24.602Z,-113.0,-113.0,,CLE,BAL
+2026,16,BAL,Elijah Sarratt,receptions,1.5,CLE,FanDuel,2026-12-27T16:10:24.602Z,148.0,-200.0,,CLE,BAL
+2026,16,BAL,Elijah Sarratt,rec_yds,9.5,CLE,FanDuel,2026-12-27T16:10:24.602Z,-113.0,-113.0,,CLE,BAL
+2026,16,CLE,Harold Fannin Jr.,te_rec_yds,52.5,BAL,FanDuel,2026-12-27T16:10:24.602Z,-113.0,-113.0,,CLE,BAL
+2026,16,CLE,Harold Fannin Jr.,receptions,4.5,BAL,FanDuel,2026-12-27T16:10:24.602Z,-166.0,124.0,,CLE,BAL
+2026,16,CLE,Isaiah McGuire,sack_yes,0.5,BAL,FanDuel,2026-12-27T16:10:24.602Z,,,210.0,CLE,BAL
+2026,16,BAL,Ja'Kobi Lane,rec_yds,39.5,CLE,FanDuel,2026-12-27T16:10:24.602Z,-113.0,-113.0,,CLE,BAL
+2026,16,BAL,Ja'Kobi Lane,receptions,2.5,CLE,FanDuel,2026-12-27T16:10:24.602Z,-132.0,100.0,,CLE,BAL
+2026,16,BAL,Jacoby Brissett,qb_rush_yds,6.5,CLE,FanDuel,2026-12-27T16:10:24.602Z,-113.0,-113.0,,CLE,BAL
+2026,16,BAL,Jacoby Brissett,qb_pass_yds,228.5,CLE,FanDuel,2026-12-27T16:10:24.602Z,-113.0,-113.0,,CLE,BAL
+2026,16,BAL,Jacoby Brissett,qb_pass_tds,1.5,CLE,FanDuel,2026-12-27T16:10:24.602Z,150.0,-198.0,,CLE,BAL
+2026,16,CLE,Jared Verse,sack_yes,0.5,BAL,FanDuel,2026-12-27T16:10:24.602Z,,,198.0,CLE,BAL
+2026,16,CLE,Jerry Jeudy,rec_yds,18.5,BAL,FanDuel,2026-12-27T16:10:24.602Z,-113.0,-113.0,,CLE,BAL
+2026,16,CLE,Jerry Jeudy,receptions,1.5,BAL,FanDuel,2026-12-27T16:10:24.602Z,-172.0,128.0,,CLE,BAL
+2026,16,BAL,Josh Cuevas,te_rec_yds,8.5,CLE,FanDuel,2026-12-27T16:10:24.602Z,-113.0,-113.0,,CLE,BAL
+2026,16,BAL,Josh Cuevas,receptions,1.5,CLE,FanDuel,2026-12-27T16:10:24.602Z,174.0,-240.0,,CLE,BAL
+2026,16,BAL,Justice Hill,rec_yds,17.5,CLE,FanDuel,2026-12-27T16:10:24.602Z,-113.0,-113.0,,CLE,BAL
+2026,16,BAL,Justice Hill,receptions,2.5,CLE,FanDuel,2026-12-27T16:10:24.602Z,-108.0,-122.0,,CLE,BAL
+2026,16,BAL,Justice Hill,rb_rush_yds,27.5,CLE,FanDuel,2026-12-27T16:10:24.602Z,-113.0,-113.0,,CLE,BAL
+2026,16,CLE,KC Concepcion Jr.,rec_yds,45.5,BAL,FanDuel,2026-12-27T16:10:24.602Z,-113.0,-113.0,,CLE,BAL
+2026,16,CLE,KC Concepcion Jr.,receptions,4.5,BAL,FanDuel,2026-12-27T16:10:24.602Z,124.0,-166.0,,CLE,BAL
+2026,16,BAL,Mark Andrews,te_rec_yds,23.5,CLE,FanDuel,2026-12-27T16:10:24.602Z,-113.0,-113.0,,CLE,BAL
+2026,16,BAL,Mark Andrews,receptions,2.5,CLE,FanDuel,2026-12-27T16:10:24.602Z,-138.0,104.0,,CLE,BAL
+2026,16,CLE,Mason Graham,sack_yes,0.5,BAL,FanDuel,2026-12-27T16:10:24.602Z,,,270.0,CLE,BAL
+2026,16,CLE,Quinshon Judkins,rb_rush_yds,36.5,BAL,FanDuel,2026-12-27T16:10:24.602Z,-113.0,-113.0,,CLE,BAL
+2026,16,CLE,Quinshon Judkins,receptions,1.5,BAL,FanDuel,2026-12-27T16:10:24.602Z,104.0,-138.0,,CLE,BAL
+2026,16,CLE,Quinshon Judkins,rec_yds,7.5,BAL,FanDuel,2026-12-27T16:10:24.602Z,-113.0,-113.0,,CLE,BAL
+2026,16,CLE,Raheim Sanders,rb_rush_yds,12.5,BAL,FanDuel,2026-12-27T16:10:24.602Z,-113.0,-113.0,,CLE,BAL
+2026,16,CLE,Shedeur Sanders,qb_rush_yds,25.5,BAL,FanDuel,2026-12-27T16:10:24.602Z,-113.0,-113.0,,CLE,BAL
+2026,16,CLE,Shedeur Sanders,qb_pass_yds,209.5,BAL,FanDuel,2026-12-27T16:10:24.602Z,-113.0,-113.0,,CLE,BAL
+2026,16,CLE,Shedeur Sanders,qb_pass_tds,1.5,BAL,FanDuel,2026-12-27T16:10:24.602Z,182.0,-245.0,,CLE,BAL
+2026,16,BAL,Travis Jones,sack_yes,0.5,CLE,FanDuel,2026-12-27T16:10:24.602Z,,,360.0,CLE,BAL
+2026,16,BAL,Zay Flowers,rec_yds,68.5,CLE,FanDuel,2026-12-27T16:10:24.602Z,-113.0,-113.0,,CLE,BAL
+2026,16,BAL,Zay Flowers,receptions,5.5,CLE,FanDuel,2026-12-27T16:10:24.602Z,-114.0,-114.0,,CLE,BAL
+2026,16,BAL,Zion Young,sack_yes,0.5,CLE,FanDuel,2026-12-27T16:10:24.602Z,,,162.0,CLE,BAL

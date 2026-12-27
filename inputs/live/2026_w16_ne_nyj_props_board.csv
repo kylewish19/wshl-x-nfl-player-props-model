@@ -1,0 +1,43 @@
+season,week,team,player_display_name,prop,line,opponent,sportsbook,observed_at_utc,over_odds,under_odds,yes_odds,away_team,home_team
+2026,16,NYJ,Adonai Mitchell,receptions,2.5,NE,FanDuel,2026-12-27T16:10:26.248Z,124.0,-166.0,,NE,NYJ
+2026,16,NYJ,Adonai Mitchell,rec_yds,29.5,NE,FanDuel,2026-12-27T16:10:26.248Z,-113.0,-113.0,,NE,NYJ
+2026,16,NYJ,Braelon Allen,rb_rush_yds,58.5,NE,FanDuel,2026-12-27T16:10:26.248Z,-113.0,-113.0,,NE,NYJ
+2026,16,NYJ,Braelon Allen,receptions,1.5,NE,FanDuel,2026-12-27T16:10:26.248Z,106.0,-140.0,,NE,NYJ
+2026,16,NYJ,Braelon Allen,rec_yds,8.5,NE,FanDuel,2026-12-27T16:10:26.248Z,-113.0,-113.0,,NE,NYJ
+2026,16,NYJ,Breece Hall,rb_rush_yds,41.5,NE,FanDuel,2026-12-27T16:10:26.248Z,-113.0,-113.0,,NE,NYJ
+2026,16,NYJ,Breece Hall,receptions,2.5,NE,FanDuel,2026-12-27T16:10:26.248Z,116.0,-154.0,,NE,NYJ
+2026,16,NYJ,Breece Hall,rec_yds,16.5,NE,FanDuel,2026-12-27T16:10:26.248Z,-113.0,-113.0,,NE,NYJ
+2026,16,NE,Corey Kiner,rb_rush_yds,20.5,NYJ,FanDuel,2026-12-27T16:10:26.248Z,-113.0,-113.0,,NE,NYJ
+2026,16,NYJ,David Bailey,sack_yes,0.5,NE,FanDuel,2026-12-27T16:10:26.248Z,,,-166.0,NE,NYJ
+2026,16,NE,Demario Douglas,receptions,2.5,NYJ,FanDuel,2026-12-27T16:10:26.248Z,-102.0,-130.0,,NE,NYJ
+2026,16,NE,Demario Douglas,rec_yds,26.5,NYJ,FanDuel,2026-12-27T16:10:26.248Z,-113.0,-113.0,,NE,NYJ
+2026,16,NE,Dre'Mont Jones,sack_yes,0.5,NYJ,FanDuel,2026-12-27T16:10:26.248Z,,,235.0,NE,NYJ
+2026,16,NE,Eli Raridon,receptions,2.5,NYJ,FanDuel,2026-12-27T16:10:26.248Z,110.0,-146.0,,NE,NYJ
+2026,16,NE,Eli Raridon,te_rec_yds,20.5,NYJ,FanDuel,2026-12-27T16:10:26.248Z,-113.0,-113.0,,NE,NYJ
+2026,16,NE,Gabe Jacas,sack_yes,0.5,NYJ,FanDuel,2026-12-27T16:10:26.248Z,,,172.0,NE,NYJ
+2026,16,NYJ,Garrett Wilson,receptions,4.5,NE,FanDuel,2026-12-27T16:10:26.248Z,-118.0,-112.0,,NE,NYJ
+2026,16,NYJ,Garrett Wilson,rec_yds,52.5,NE,FanDuel,2026-12-27T16:10:26.248Z,-113.0,-113.0,,NE,NYJ
+2026,16,NYJ,Geno Smith,qb_pass_tds,1.5,NE,FanDuel,2026-12-27T16:10:26.248Z,138.0,-182.0,,NE,NYJ
+2026,16,NYJ,Geno Smith,qb_pass_yds,211.5,NE,FanDuel,2026-12-27T16:10:26.248Z,-113.0,-113.0,,NE,NYJ
+2026,16,NYJ,Geno Smith,qb_rush_yds,4.5,NE,FanDuel,2026-12-27T16:10:26.248Z,-120.0,-106.0,,NE,NYJ
+2026,16,NE,Hunter Henry,receptions,3.5,NYJ,FanDuel,2026-12-27T16:10:26.248Z,124.0,-166.0,,NE,NYJ
+2026,16,NE,Hunter Henry,te_rec_yds,32.5,NYJ,FanDuel,2026-12-27T16:10:26.248Z,-113.0,-113.0,,NE,NYJ
+2026,16,NYJ,Kenyon Sadiq,receptions,2.5,NE,FanDuel,2026-12-27T16:10:26.248Z,106.0,-140.0,,NE,NYJ
+2026,16,NYJ,Kenyon Sadiq,te_rec_yds,20.5,NE,FanDuel,2026-12-27T16:10:26.248Z,-113.0,-113.0,,NE,NYJ
+2026,16,NYJ,Kingsley Enagbare,sack_yes,0.5,NE,FanDuel,2026-12-27T16:10:26.248Z,,,198.0,NE,NYJ
+2026,16,NE,Mack Hollins,receptions,3.5,NYJ,FanDuel,2026-12-27T16:10:26.248Z,102.0,-136.0,,NE,NYJ
+2026,16,NE,Mack Hollins,rec_yds,31.5,NYJ,FanDuel,2026-12-27T16:10:26.248Z,-113.0,-113.0,,NE,NYJ
+2026,16,NYJ,Mason Taylor,receptions,2.5,NE,FanDuel,2026-12-27T16:10:26.248Z,-102.0,-130.0,,NE,NYJ
+2026,16,NYJ,Mason Taylor,te_rec_yds,20.5,NE,FanDuel,2026-12-27T16:10:26.248Z,-113.0,-113.0,,NE,NYJ
+2026,16,NE,Milton Williams,sack_yes,0.5,NYJ,FanDuel,2026-12-27T16:10:26.248Z,,,260.0,NE,NYJ
+2026,16,NYJ,Omar Cooper Jr.,receptions,2.5,NE,FanDuel,2026-12-27T16:10:26.248Z,114.0,-152.0,,NE,NYJ
+2026,16,NYJ,Omar Cooper Jr.,rec_yds,25.5,NE,FanDuel,2026-12-27T16:10:26.248Z,-113.0,-113.0,,NE,NYJ
+2026,16,NE,Rhamondre Stevenson,receptions,2.5,NYJ,FanDuel,2026-12-27T16:10:26.248Z,-188.0,140.0,,NE,NYJ
+2026,16,NE,Rhamondre Stevenson,rec_yds,19.5,NYJ,FanDuel,2026-12-27T16:10:26.248Z,-113.0,-113.0,,NE,NYJ
+2026,16,NE,Rhamondre Stevenson,rb_rush_yds,66.5,NYJ,FanDuel,2026-12-27T16:10:26.248Z,-113.0,-113.0,,NE,NYJ
+2026,16,NE,Romeo Doubs,receptions,2.5,NYJ,FanDuel,2026-12-27T16:10:26.248Z,120.0,-160.0,,NE,NYJ
+2026,16,NE,Romeo Doubs,rec_yds,25.5,NYJ,FanDuel,2026-12-27T16:10:26.248Z,-113.0,-113.0,,NE,NYJ
+2026,16,NE,Tommy DeVito,qb_pass_tds,1.5,NYJ,FanDuel,2026-12-27T16:10:26.248Z,175.0,-235.0,,NE,NYJ
+2026,16,NE,Tommy DeVito,qb_pass_yds,188.5,NYJ,FanDuel,2026-12-27T16:10:26.248Z,-113.0,-113.0,,NE,NYJ
+2026,16,NE,Tommy DeVito,qb_rush_yds,11.5,NYJ,FanDuel,2026-12-27T16:10:26.248Z,-120.0,-106.0,,NE,NYJ
+2026,16,NYJ,Will McDonald IV,sack_yes,0.5,NE,FanDuel,2026-12-27T16:10:26.248Z,,,164.0,NE,NYJ

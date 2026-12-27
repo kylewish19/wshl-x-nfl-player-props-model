@@ -1,0 +1,276 @@
+team,player_display_name,prop,n,over_odds,observed_at_utc
+CLE,Denzel Boston,rec_yds,10,-1205,2026-12-27T16:10:24.602Z
+CLE,Denzel Boston,rec_yds,15,-649,2026-12-27T16:10:24.602Z
+CLE,Denzel Boston,rec_yds,20,-400,2026-12-27T16:10:24.602Z
+CLE,Denzel Boston,rec_yds,25,-270,2026-12-27T16:10:24.602Z
+CLE,Denzel Boston,rec_yds,30,-198,2026-12-27T16:10:24.602Z
+CLE,Denzel Boston,rec_yds,40,-108,2026-12-27T16:10:24.602Z
+CLE,Denzel Boston,rec_yds,50,152,2026-12-27T16:10:24.602Z
+CLE,Denzel Boston,rec_yds,60,225,2026-12-27T16:10:24.602Z
+CLE,Denzel Boston,rec_yds,70,320,2026-12-27T16:10:24.602Z
+CLE,Denzel Boston,rec_yds,80,490,2026-12-27T16:10:24.602Z
+CLE,Denzel Boston,rec_yds,90,680,2026-12-27T16:10:24.602Z
+CLE,Denzel Boston,rec_yds,100,880,2026-12-27T16:10:24.602Z
+CLE,Denzel Boston,rec_yds,110,1200,2026-12-27T16:10:24.602Z
+CLE,Denzel Boston,rec_yds,125,1700,2026-12-27T16:10:24.602Z
+CLE,Denzel Boston,receptions,2,-549,2026-12-27T16:10:24.602Z
+CLE,Denzel Boston,receptions,4,152,2026-12-27T16:10:24.602Z
+CLE,Denzel Boston,receptions,5,320,2026-12-27T16:10:24.602Z
+CLE,Denzel Boston,receptions,6,640,2026-12-27T16:10:24.602Z
+CLE,Denzel Boston,receptions,7,1200,2026-12-27T16:10:24.602Z
+BAL,Derrick Henry,rec_yds,5,-220,2026-12-27T16:10:24.602Z
+BAL,Derrick Henry,rec_yds,10,102,2026-12-27T16:10:24.602Z
+BAL,Derrick Henry,rec_yds,15,178,2026-12-27T16:10:24.602Z
+BAL,Derrick Henry,rec_yds,20,270,2026-12-27T16:10:24.602Z
+BAL,Derrick Henry,rec_yds,25,400,2026-12-27T16:10:24.602Z
+BAL,Derrick Henry,rec_yds,30,550,2026-12-27T16:10:24.602Z
+BAL,Derrick Henry,rec_yds,40,880,2026-12-27T16:10:24.602Z
+BAL,Derrick Henry,receptions,1,-469,2026-12-27T16:10:24.602Z
+BAL,Derrick Henry,receptions,3,290,2026-12-27T16:10:24.602Z
+BAL,Derrick Henry,receptions,4,680,2026-12-27T16:10:24.602Z
+BAL,Derrick Henry,rb_rush_yds,25,-1587,2026-12-27T16:10:24.602Z
+BAL,Derrick Henry,rb_rush_yds,30,-901,2026-12-27T16:10:24.602Z
+BAL,Derrick Henry,rb_rush_yds,40,-360,2026-12-27T16:10:24.602Z
+BAL,Derrick Henry,rb_rush_yds,50,-200,2026-12-27T16:10:24.602Z
+BAL,Derrick Henry,rb_rush_yds,70,140,2026-12-27T16:10:24.602Z
+BAL,Derrick Henry,rb_rush_yds,80,210,2026-12-27T16:10:24.602Z
+BAL,Derrick Henry,rb_rush_yds,90,310,2026-12-27T16:10:24.602Z
+BAL,Derrick Henry,rb_rush_yds,100,430,2026-12-27T16:10:24.602Z
+BAL,Derrick Henry,rb_rush_yds,110,630,2026-12-27T16:10:24.602Z
+BAL,Derrick Henry,rb_rush_yds,125,920,2026-12-27T16:10:24.602Z
+CLE,Dylan Sampson,rec_yds,5,-752,2026-12-27T16:10:24.602Z
+CLE,Dylan Sampson,rec_yds,10,-319,2026-12-27T16:10:24.602Z
+CLE,Dylan Sampson,rec_yds,15,-186,2026-12-27T16:10:24.602Z
+CLE,Dylan Sampson,rec_yds,25,132,2026-12-27T16:10:24.602Z
+CLE,Dylan Sampson,rec_yds,30,188,2026-12-27T16:10:24.602Z
+CLE,Dylan Sampson,rec_yds,40,350,2026-12-27T16:10:24.602Z
+CLE,Dylan Sampson,rec_yds,50,580,2026-12-27T16:10:24.602Z
+CLE,Dylan Sampson,rec_yds,60,880,2026-12-27T16:10:24.602Z
+CLE,Dylan Sampson,receptions,2,-360,2026-12-27T16:10:24.602Z
+CLE,Dylan Sampson,receptions,4,188,2026-12-27T16:10:24.602Z
+CLE,Dylan Sampson,receptions,5,370,2026-12-27T16:10:24.602Z
+CLE,Dylan Sampson,receptions,6,680,2026-12-27T16:10:24.602Z
+CLE,Dylan Sampson,rb_rush_yds,5,-400,2026-12-27T16:10:24.602Z
+CLE,Dylan Sampson,rb_rush_yds,10,-182,2026-12-27T16:10:24.602Z
+CLE,Dylan Sampson,rb_rush_yds,15,-102,2026-12-27T16:10:24.602Z
+CLE,Dylan Sampson,rb_rush_yds,20,152,2026-12-27T16:10:24.602Z
+CLE,Dylan Sampson,rb_rush_yds,25,225,2026-12-27T16:10:24.602Z
+CLE,Dylan Sampson,rb_rush_yds,30,310,2026-12-27T16:10:24.602Z
+CLE,Dylan Sampson,rb_rush_yds,40,520,2026-12-27T16:10:24.602Z
+CLE,Dylan Sampson,rb_rush_yds,50,800,2026-12-27T16:10:24.602Z
+BAL,Elijah Sarratt,receptions,1,-300,2026-12-27T16:10:24.602Z
+BAL,Elijah Sarratt,receptions,3,410,2026-12-27T16:10:24.602Z
+BAL,Elijah Sarratt,receptions,4,920,2026-12-27T16:10:24.602Z
+BAL,Elijah Sarratt,rec_yds,5,-215,2026-12-27T16:10:24.602Z
+BAL,Elijah Sarratt,rec_yds,15,144,2026-12-27T16:10:24.602Z
+BAL,Elijah Sarratt,rec_yds,20,220,2026-12-27T16:10:24.602Z
+BAL,Elijah Sarratt,rec_yds,25,310,2026-12-27T16:10:24.602Z
+BAL,Elijah Sarratt,rec_yds,30,410,2026-12-27T16:10:24.602Z
+BAL,Elijah Sarratt,rec_yds,40,750,2026-12-27T16:10:24.602Z
+CLE,Harold Fannin Jr.,te_rec_yds,20,-1408,2026-12-27T16:10:24.602Z
+CLE,Harold Fannin Jr.,te_rec_yds,25,-699,2026-12-27T16:10:24.602Z
+CLE,Harold Fannin Jr.,te_rec_yds,30,-469,2026-12-27T16:10:24.602Z
+CLE,Harold Fannin Jr.,te_rec_yds,40,-240,2026-12-27T16:10:24.602Z
+CLE,Harold Fannin Jr.,te_rec_yds,50,-136,2026-12-27T16:10:24.602Z
+CLE,Harold Fannin Jr.,te_rec_yds,60,126,2026-12-27T16:10:24.602Z
+CLE,Harold Fannin Jr.,te_rec_yds,70,194,2026-12-27T16:10:24.602Z
+CLE,Harold Fannin Jr.,te_rec_yds,80,300,2026-12-27T16:10:24.602Z
+CLE,Harold Fannin Jr.,te_rec_yds,90,430,2026-12-27T16:10:24.602Z
+CLE,Harold Fannin Jr.,te_rec_yds,100,640,2026-12-27T16:10:24.602Z
+CLE,Harold Fannin Jr.,te_rec_yds,110,880,2026-12-27T16:10:24.602Z
+CLE,Harold Fannin Jr.,te_rec_yds,125,1400,2026-12-27T16:10:24.602Z
+CLE,Harold Fannin Jr.,receptions,3,-1205,2026-12-27T16:10:24.602Z
+CLE,Harold Fannin Jr.,receptions,4,-360,2026-12-27T16:10:24.602Z
+CLE,Harold Fannin Jr.,receptions,6,118,2026-12-27T16:10:24.602Z
+CLE,Harold Fannin Jr.,receptions,7,220,2026-12-27T16:10:24.602Z
+CLE,Harold Fannin Jr.,receptions,8,370,2026-12-27T16:10:24.602Z
+CLE,Harold Fannin Jr.,receptions,9,640,2026-12-27T16:10:24.602Z
+CLE,Harold Fannin Jr.,receptions,10,1000,2026-12-27T16:10:24.602Z
+CLE,Harold Fannin Jr.,receptions,11,1500,2026-12-27T16:10:24.602Z
+BAL,Ja'Kobi Lane,rec_yds,10,-901,2026-12-27T16:10:24.602Z
+BAL,Ja'Kobi Lane,rec_yds,15,-549,2026-12-27T16:10:24.602Z
+BAL,Ja'Kobi Lane,rec_yds,20,-360,2026-12-27T16:10:24.602Z
+BAL,Ja'Kobi Lane,rec_yds,25,-260,2026-12-27T16:10:24.602Z
+BAL,Ja'Kobi Lane,rec_yds,30,-194,2026-12-27T16:10:24.602Z
+BAL,Ja'Kobi Lane,rec_yds,50,140,2026-12-27T16:10:24.602Z
+BAL,Ja'Kobi Lane,rec_yds,60,205,2026-12-27T16:10:24.602Z
+BAL,Ja'Kobi Lane,rec_yds,70,300,2026-12-27T16:10:24.602Z
+BAL,Ja'Kobi Lane,rec_yds,80,410,2026-12-27T16:10:24.602Z
+BAL,Ja'Kobi Lane,rec_yds,90,580,2026-12-27T16:10:24.602Z
+BAL,Ja'Kobi Lane,rec_yds,100,750,2026-12-27T16:10:24.602Z
+BAL,Ja'Kobi Lane,rec_yds,110,1000,2026-12-27T16:10:24.602Z
+BAL,Ja'Kobi Lane,rec_yds,125,1400,2026-12-27T16:10:24.602Z
+BAL,Ja'Kobi Lane,receptions,2,-400,2026-12-27T16:10:24.602Z
+BAL,Ja'Kobi Lane,receptions,4,182,2026-12-27T16:10:24.602Z
+BAL,Ja'Kobi Lane,receptions,5,390,2026-12-27T16:10:24.602Z
+BAL,Ja'Kobi Lane,receptions,6,750,2026-12-27T16:10:24.602Z
+BAL,Ja'Kobi Lane,receptions,7,1200,2026-12-27T16:10:24.602Z
+BAL,Jacoby Brissett,qb_rush_yds,5,-162,2026-12-27T16:10:24.602Z
+BAL,Jacoby Brissett,qb_rush_yds,10,136,2026-12-27T16:10:24.602Z
+BAL,Jacoby Brissett,qb_rush_yds,15,250,2026-12-27T16:10:24.602Z
+BAL,Jacoby Brissett,qb_rush_yds,20,410,2026-12-27T16:10:24.602Z
+BAL,Jacoby Brissett,qb_rush_yds,25,680,2026-12-27T16:10:24.602Z
+BAL,Jacoby Brissett,qb_rush_yds,30,920,2026-12-27T16:10:24.602Z
+BAL,Jacoby Brissett,qb_pass_yds,150,-1205,2026-12-27T16:10:24.602Z
+BAL,Jacoby Brissett,qb_pass_yds,175,-490,2026-12-27T16:10:24.602Z
+BAL,Jacoby Brissett,qb_pass_yds,200,-245,2026-12-27T16:10:24.602Z
+BAL,Jacoby Brissett,qb_pass_yds,225,-130,2026-12-27T16:10:24.602Z
+BAL,Jacoby Brissett,qb_pass_yds,250,148,2026-12-27T16:10:24.602Z
+BAL,Jacoby Brissett,qb_pass_yds,275,260,2026-12-27T16:10:24.602Z
+BAL,Jacoby Brissett,qb_pass_yds,300,430,2026-12-27T16:10:24.602Z
+BAL,Jacoby Brissett,qb_pass_yds,325,750,2026-12-27T16:10:24.602Z
+BAL,Jacoby Brissett,qb_pass_yds,350,1200,2026-12-27T16:10:24.602Z
+BAL,Jacoby Brissett,qb_pass_tds,1,-400,2026-12-27T16:10:24.602Z
+BAL,Jacoby Brissett,qb_pass_tds,3,580,2026-12-27T16:10:24.602Z
+CLE,Jerry Jeudy,rec_yds,5,-549,2026-12-27T16:10:24.602Z
+CLE,Jerry Jeudy,rec_yds,10,-270,2026-12-27T16:10:24.602Z
+CLE,Jerry Jeudy,rec_yds,15,-162,2026-12-27T16:10:24.602Z
+CLE,Jerry Jeudy,rec_yds,20,-106,2026-12-27T16:10:24.602Z
+CLE,Jerry Jeudy,rec_yds,25,140,2026-12-27T16:10:24.602Z
+CLE,Jerry Jeudy,rec_yds,30,194,2026-12-27T16:10:24.602Z
+CLE,Jerry Jeudy,rec_yds,40,320,2026-12-27T16:10:24.602Z
+CLE,Jerry Jeudy,rec_yds,50,550,2026-12-27T16:10:24.602Z
+CLE,Jerry Jeudy,rec_yds,60,850,2026-12-27T16:10:24.602Z
+CLE,Jerry Jeudy,receptions,1,-901,2026-12-27T16:10:24.602Z
+CLE,Jerry Jeudy,receptions,3,178,2026-12-27T16:10:24.602Z
+CLE,Jerry Jeudy,receptions,4,430,2026-12-27T16:10:24.602Z
+CLE,Jerry Jeudy,receptions,5,880,2026-12-27T16:10:24.602Z
+BAL,Josh Cuevas,te_rec_yds,5,-194,2026-12-27T16:10:24.602Z
+BAL,Josh Cuevas,te_rec_yds,10,102,2026-12-27T16:10:24.602Z
+BAL,Josh Cuevas,te_rec_yds,15,174,2026-12-27T16:10:24.602Z
+BAL,Josh Cuevas,te_rec_yds,20,270,2026-12-27T16:10:24.602Z
+BAL,Josh Cuevas,te_rec_yds,25,390,2026-12-27T16:10:24.602Z
+BAL,Josh Cuevas,te_rec_yds,30,550,2026-12-27T16:10:24.602Z
+BAL,Josh Cuevas,receptions,1,-270,2026-12-27T16:10:24.602Z
+BAL,Josh Cuevas,receptions,3,520,2026-12-27T16:10:24.602Z
+BAL,Justice Hill,rec_yds,5,-671,2026-12-27T16:10:24.602Z
+BAL,Justice Hill,rec_yds,10,-275,2026-12-27T16:10:24.602Z
+BAL,Justice Hill,rec_yds,15,-154,2026-12-27T16:10:24.602Z
+BAL,Justice Hill,rec_yds,20,106,2026-12-27T16:10:24.602Z
+BAL,Justice Hill,rec_yds,25,158,2026-12-27T16:10:24.602Z
+BAL,Justice Hill,rec_yds,30,225,2026-12-27T16:10:24.602Z
+BAL,Justice Hill,rec_yds,40,390,2026-12-27T16:10:24.602Z
+BAL,Justice Hill,rec_yds,50,640,2026-12-27T16:10:24.602Z
+BAL,Justice Hill,rec_yds,60,920,2026-12-27T16:10:24.602Z
+BAL,Justice Hill,rec_yds,70,1400,2026-12-27T16:10:24.602Z
+BAL,Justice Hill,receptions,2,-319,2026-12-27T16:10:24.602Z
+BAL,Justice Hill,receptions,4,220,2026-12-27T16:10:24.602Z
+BAL,Justice Hill,receptions,5,430,2026-12-27T16:10:24.602Z
+BAL,Justice Hill,receptions,6,880,2026-12-27T16:10:24.602Z
+BAL,Justice Hill,receptions,7,1400,2026-12-27T16:10:24.602Z
+BAL,Justice Hill,rb_rush_yds,10,-901,2026-12-27T16:10:24.602Z
+BAL,Justice Hill,rb_rush_yds,15,-420,2026-12-27T16:10:24.602Z
+BAL,Justice Hill,rb_rush_yds,20,-245,2026-12-27T16:10:24.602Z
+BAL,Justice Hill,rb_rush_yds,25,-152,2026-12-27T16:10:24.602Z
+BAL,Justice Hill,rb_rush_yds,30,104,2026-12-27T16:10:24.602Z
+BAL,Justice Hill,rb_rush_yds,40,205,2026-12-27T16:10:24.602Z
+BAL,Justice Hill,rb_rush_yds,50,370,2026-12-27T16:10:24.602Z
+BAL,Justice Hill,rb_rush_yds,60,630,2026-12-27T16:10:24.602Z
+BAL,Justice Hill,rb_rush_yds,70,920,2026-12-27T16:10:24.602Z
+BAL,Justice Hill,rb_rush_yds,80,1400,2026-12-27T16:10:24.602Z
+CLE,KC Concepcion Jr.,rec_yds,15,-1205,2026-12-27T16:10:24.602Z
+CLE,KC Concepcion Jr.,rec_yds,20,-671,2026-12-27T16:10:24.602Z
+CLE,KC Concepcion Jr.,rec_yds,25,-441,2026-12-27T16:10:24.602Z
+CLE,KC Concepcion Jr.,rec_yds,30,-300,2026-12-27T16:10:24.602Z
+CLE,KC Concepcion Jr.,rec_yds,40,-158,2026-12-27T16:10:24.602Z
+CLE,KC Concepcion Jr.,rec_yds,50,108,2026-12-27T16:10:24.602Z
+CLE,KC Concepcion Jr.,rec_yds,60,174,2026-12-27T16:10:24.602Z
+CLE,KC Concepcion Jr.,rec_yds,70,270,2026-12-27T16:10:24.602Z
+CLE,KC Concepcion Jr.,rec_yds,80,390,2026-12-27T16:10:24.602Z
+CLE,KC Concepcion Jr.,rec_yds,90,580,2026-12-27T16:10:24.602Z
+CLE,KC Concepcion Jr.,rec_yds,100,800,2026-12-27T16:10:24.602Z
+CLE,KC Concepcion Jr.,rec_yds,110,1000,2026-12-27T16:10:24.602Z
+CLE,KC Concepcion Jr.,rec_yds,125,1500,2026-12-27T16:10:24.602Z
+CLE,KC Concepcion Jr.,receptions,3,-450,2026-12-27T16:10:24.602Z
+CLE,KC Concepcion Jr.,receptions,4,-180,2026-12-27T16:10:24.602Z
+CLE,KC Concepcion Jr.,receptions,6,240,2026-12-27T16:10:24.602Z
+CLE,KC Concepcion Jr.,receptions,7,450,2026-12-27T16:10:24.602Z
+CLE,KC Concepcion Jr.,receptions,8,800,2026-12-27T16:10:24.602Z
+CLE,KC Concepcion Jr.,receptions,9,1280,2026-12-27T16:10:24.602Z
+BAL,Mark Andrews,te_rec_yds,5,-1205,2026-12-27T16:10:24.602Z
+BAL,Mark Andrews,te_rec_yds,10,-490,2026-12-27T16:10:24.602Z
+BAL,Mark Andrews,te_rec_yds,15,-275,2026-12-27T16:10:24.602Z
+BAL,Mark Andrews,te_rec_yds,20,-162,2026-12-27T16:10:24.602Z
+BAL,Mark Andrews,te_rec_yds,25,-104,2026-12-27T16:10:24.602Z
+BAL,Mark Andrews,te_rec_yds,30,142,2026-12-27T16:10:24.602Z
+BAL,Mark Andrews,te_rec_yds,40,280,2026-12-27T16:10:24.602Z
+BAL,Mark Andrews,te_rec_yds,50,520,2026-12-27T16:10:24.602Z
+BAL,Mark Andrews,te_rec_yds,60,880,2026-12-27T16:10:24.602Z
+BAL,Mark Andrews,te_rec_yds,70,1280,2026-12-27T16:10:24.602Z
+BAL,Mark Andrews,receptions,2,-420,2026-12-27T16:10:24.602Z
+BAL,Mark Andrews,receptions,4,182,2026-12-27T16:10:24.602Z
+BAL,Mark Andrews,receptions,5,390,2026-12-27T16:10:24.602Z
+BAL,Mark Andrews,receptions,6,750,2026-12-27T16:10:24.602Z
+BAL,Mark Andrews,receptions,7,1280,2026-12-27T16:10:24.602Z
+CLE,Quinshon Judkins,rb_rush_yds,15,-752,2026-12-27T16:10:24.602Z
+CLE,Quinshon Judkins,rb_rush_yds,20,-420,2026-12-27T16:10:24.602Z
+CLE,Quinshon Judkins,rb_rush_yds,25,-270,2026-12-27T16:10:24.602Z
+CLE,Quinshon Judkins,rb_rush_yds,30,-186,2026-12-27T16:10:24.602Z
+CLE,Quinshon Judkins,rb_rush_yds,40,104,2026-12-27T16:10:24.602Z
+CLE,Quinshon Judkins,rb_rush_yds,50,178,2026-12-27T16:10:24.602Z
+CLE,Quinshon Judkins,rb_rush_yds,60,270,2026-12-27T16:10:24.602Z
+CLE,Quinshon Judkins,rb_rush_yds,70,400,2026-12-27T16:10:24.602Z
+CLE,Quinshon Judkins,rb_rush_yds,80,580,2026-12-27T16:10:24.602Z
+CLE,Quinshon Judkins,rb_rush_yds,90,750,2026-12-27T16:10:24.602Z
+CLE,Quinshon Judkins,rb_rush_yds,100,1000,2026-12-27T16:10:24.602Z
+CLE,Quinshon Judkins,rb_rush_yds,110,1280,2026-12-27T16:10:24.602Z
+CLE,Quinshon Judkins,receptions,1,-441,2026-12-27T16:10:24.602Z
+CLE,Quinshon Judkins,receptions,3,290,2026-12-27T16:10:24.602Z
+CLE,Quinshon Judkins,receptions,4,700,2026-12-27T16:10:24.602Z
+CLE,Quinshon Judkins,receptions,5,1400,2026-12-27T16:10:24.602Z
+CLE,Quinshon Judkins,rec_yds,5,-188,2026-12-27T16:10:24.602Z
+CLE,Quinshon Judkins,rec_yds,10,116,2026-12-27T16:10:24.602Z
+CLE,Quinshon Judkins,rec_yds,15,198,2026-12-27T16:10:24.602Z
+CLE,Quinshon Judkins,rec_yds,20,310,2026-12-27T16:10:24.602Z
+CLE,Quinshon Judkins,rec_yds,25,470,2026-12-27T16:10:24.602Z
+CLE,Quinshon Judkins,rec_yds,30,640,2026-12-27T16:10:24.602Z
+CLE,Quinshon Judkins,rec_yds,40,1100,2026-12-27T16:10:24.602Z
+CLE,Quinshon Judkins,rec_yds,50,1500,2026-12-27T16:10:24.602Z
+CLE,Raheim Sanders,rb_rush_yds,5,-340,2026-12-27T16:10:24.602Z
+CLE,Raheim Sanders,rb_rush_yds,10,-160,2026-12-27T16:10:24.602Z
+CLE,Raheim Sanders,rb_rush_yds,15,106,2026-12-27T16:10:24.602Z
+CLE,Raheim Sanders,rb_rush_yds,20,164,2026-12-27T16:10:24.602Z
+CLE,Raheim Sanders,rb_rush_yds,25,225,2026-12-27T16:10:24.602Z
+CLE,Raheim Sanders,rb_rush_yds,30,300,2026-12-27T16:10:24.602Z
+CLE,Raheim Sanders,rb_rush_yds,40,490,2026-12-27T16:10:24.602Z
+CLE,Raheim Sanders,rb_rush_yds,50,700,2026-12-27T16:10:24.602Z
+CLE,Raheim Sanders,rb_rush_yds,60,920,2026-12-27T16:10:24.602Z
+CLE,Raheim Sanders,rb_rush_yds,70,1260,2026-12-27T16:10:24.602Z
+CLE,Raheim Sanders,rb_rush_yds,80,1700,2026-12-27T16:10:24.602Z
+CLE,Shedeur Sanders,qb_rush_yds,10,-901,2026-12-27T16:10:24.602Z
+CLE,Shedeur Sanders,qb_rush_yds,15,-400,2026-12-27T16:10:24.602Z
+CLE,Shedeur Sanders,qb_rush_yds,20,-215,2026-12-27T16:10:24.602Z
+CLE,Shedeur Sanders,qb_rush_yds,25,-128,2026-12-27T16:10:24.602Z
+CLE,Shedeur Sanders,qb_rush_yds,30,124,2026-12-27T16:10:24.602Z
+CLE,Shedeur Sanders,qb_rush_yds,40,270,2026-12-27T16:10:24.602Z
+CLE,Shedeur Sanders,qb_rush_yds,50,520,2026-12-27T16:10:24.602Z
+CLE,Shedeur Sanders,qb_rush_yds,60,880,2026-12-27T16:10:24.602Z
+CLE,Shedeur Sanders,qb_pass_yds,125,-1587,2026-12-27T16:10:24.602Z
+CLE,Shedeur Sanders,qb_pass_yds,150,-599,2026-12-27T16:10:24.602Z
+CLE,Shedeur Sanders,qb_pass_yds,175,-290,2026-12-27T16:10:24.602Z
+CLE,Shedeur Sanders,qb_pass_yds,200,-152,2026-12-27T16:10:24.602Z
+CLE,Shedeur Sanders,qb_pass_yds,225,126,2026-12-27T16:10:24.602Z
+CLE,Shedeur Sanders,qb_pass_yds,250,225,2026-12-27T16:10:24.602Z
+CLE,Shedeur Sanders,qb_pass_yds,275,400,2026-12-27T16:10:24.602Z
+CLE,Shedeur Sanders,qb_pass_yds,300,680,2026-12-27T16:10:24.602Z
+CLE,Shedeur Sanders,qb_pass_yds,325,1100,2026-12-27T16:10:24.602Z
+CLE,Shedeur Sanders,qb_pass_tds,1,-310,2026-12-27T16:10:24.602Z
+CLE,Shedeur Sanders,qb_pass_tds,3,700,2026-12-27T16:10:24.602Z
+BAL,Zay Flowers,rec_yds,30,-1205,2026-12-27T16:10:24.602Z
+BAL,Zay Flowers,rec_yds,40,-490,2026-12-27T16:10:24.602Z
+BAL,Zay Flowers,rec_yds,50,-275,2026-12-27T16:10:24.602Z
+BAL,Zay Flowers,rec_yds,60,-172,2026-12-27T16:10:24.602Z
+BAL,Zay Flowers,rec_yds,70,-108,2026-12-27T16:10:24.602Z
+BAL,Zay Flowers,rec_yds,80,140,2026-12-27T16:10:24.602Z
+BAL,Zay Flowers,rec_yds,90,200,2026-12-27T16:10:24.602Z
+BAL,Zay Flowers,rec_yds,100,290,2026-12-27T16:10:24.602Z
+BAL,Zay Flowers,rec_yds,110,400,2026-12-27T16:10:24.602Z
+BAL,Zay Flowers,rec_yds,125,640,2026-12-27T16:10:24.602Z
+BAL,Zay Flowers,rec_yds,150,1260,2026-12-27T16:10:24.602Z
+BAL,Zay Flowers,receptions,4,-549,2026-12-27T16:10:24.602Z
+BAL,Zay Flowers,receptions,5,-240,2026-12-27T16:10:24.602Z
+BAL,Zay Flowers,receptions,7,164,2026-12-27T16:10:24.602Z
+BAL,Zay Flowers,receptions,8,290,2026-12-27T16:10:24.602Z
+BAL,Zay Flowers,receptions,9,490,2026-12-27T16:10:24.602Z
+BAL,Zay Flowers,receptions,10,850,2026-12-27T16:10:24.602Z
+BAL,Zay Flowers,receptions,11,1260,2026-12-27T16:10:24.602Z

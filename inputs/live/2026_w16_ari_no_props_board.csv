@@ -1,0 +1,41 @@
+season,week,team,player_display_name,prop,line,opponent,sportsbook,observed_at_utc,over_odds,under_odds,yes_odds,away_team,home_team
+2026,16,NO,Audric Estime,rb_rush_yds,29.5,ARI,FanDuel,2026-12-27T16:10:27.874Z,-113.0,-113.0,,ARI,NO
+2026,16,NO,Cameron Jordan,sack_yes,0.5,ARI,FanDuel,2026-12-27T16:10:27.874Z,,,370.0,ARI,NO
+2026,16,NO,Carl Granderson,sack_yes,0.5,ARI,FanDuel,2026-12-27T16:10:27.874Z,,,-108.0,ARI,NO
+2026,16,ARI,Carson Beck,qb_pass_tds,1.5,NO,FanDuel,2026-12-27T16:10:27.874Z,182.0,-245.0,,ARI,NO
+2026,16,ARI,Carson Beck,qb_pass_yds,210.5,NO,FanDuel,2026-12-27T16:10:27.874Z,-113.0,-113.0,,ARI,NO
+2026,16,ARI,Carson Beck,qb_rush_yds,4.5,NO,FanDuel,2026-12-27T16:10:27.874Z,-120.0,-106.0,,ARI,NO
+2026,16,NO,Chase Young,sack_yes,0.5,ARI,FanDuel,2026-12-27T16:10:27.874Z,,,-158.0,ARI,NO
+2026,16,NO,Chris Olave,receptions,5.5,ARI,FanDuel,2026-12-27T16:10:27.874Z,106.0,-140.0,,ARI,NO
+2026,16,NO,Chris Olave,rec_yds,69.5,ARI,FanDuel,2026-12-27T16:10:27.874Z,-113.0,-113.0,,ARI,NO
+2026,16,ARI,Dante Stills,sack_yes,0.5,NO,FanDuel,2026-12-27T16:10:27.874Z,,,470.0,ARI,NO
+2026,16,NO,Devaughn Vele,receptions,2.5,ARI,FanDuel,2026-12-27T16:10:27.874Z,-125.0,-106.0,,ARI,NO
+2026,16,NO,Devaughn Vele,rec_yds,27.5,ARI,FanDuel,2026-12-27T16:10:27.874Z,-113.0,-113.0,,ARI,NO
+2026,16,ARI,Harrison Wallace III,receptions,4.5,NO,FanDuel,2026-12-27T16:10:27.874Z,-132.0,100.0,,ARI,NO
+2026,16,ARI,Harrison Wallace III,rec_yds,50.5,NO,FanDuel,2026-12-27T16:10:27.874Z,-113.0,-113.0,,ARI,NO
+2026,16,ARI,Jeremiyah Love,rb_rush_yds,29.5,NO,FanDuel,2026-12-27T16:10:27.874Z,-113.0,-113.0,,ARI,NO
+2026,16,ARI,Jeremiyah Love,rec_yds,5.5,NO,FanDuel,2026-12-27T16:10:27.874Z,-102.0,-125.0,,ARI,NO
+2026,16,ARI,Jeremiyah Love,receptions,1.5,NO,FanDuel,2026-12-27T16:10:27.874Z,134.0,-180.0,,ARI,NO
+2026,16,NO,Jordyn Tyson,receptions,3.5,ARI,FanDuel,2026-12-27T16:10:27.874Z,-122.0,-108.0,,ARI,NO
+2026,16,NO,Jordyn Tyson,rec_yds,38.5,ARI,FanDuel,2026-12-27T16:10:27.874Z,-113.0,-113.0,,ARI,NO
+2026,16,ARI,Josh Sweat,sack_yes,0.5,NO,FanDuel,2026-12-27T16:10:27.874Z,,,106.0,ARI,NO
+2026,16,NO,Juwan Johnson,receptions,3.5,ARI,FanDuel,2026-12-27T16:10:27.874Z,-102.0,-130.0,,ARI,NO
+2026,16,NO,Juwan Johnson,te_rec_yds,35.5,ARI,FanDuel,2026-12-27T16:10:27.874Z,-113.0,-113.0,,ARI,NO
+2026,16,NO,Noah Fant,te_rec_yds,9.5,ARI,FanDuel,2026-12-27T16:10:27.874Z,-113.0,-113.0,,ARI,NO
+2026,16,NO,Noah Fant,receptions,1.5,ARI,FanDuel,2026-12-27T16:10:27.874Z,106.0,-140.0,,ARI,NO
+2026,16,ARI,Reggie Virgil,receptions,2.5,NO,FanDuel,2026-12-27T16:10:27.874Z,-114.0,-114.0,,ARI,NO
+2026,16,ARI,Reggie Virgil,rec_yds,35.5,NO,FanDuel,2026-12-27T16:10:27.874Z,-113.0,-113.0,,ARI,NO
+2026,16,ARI,Simi Fehoko,receptions,1.5,NO,FanDuel,2026-12-27T16:10:27.874Z,-172.0,128.0,,ARI,NO
+2026,16,ARI,Simi Fehoko,rec_yds,18.5,NO,FanDuel,2026-12-27T16:10:27.874Z,-113.0,-113.0,,ARI,NO
+2026,16,NO,Spencer Rattler,qb_pass_tds,1.5,ARI,FanDuel,2026-12-27T16:10:27.874Z,-128.0,-102.0,,ARI,NO
+2026,16,NO,Spencer Rattler,qb_pass_yds,239.5,ARI,FanDuel,2026-12-27T16:10:27.874Z,-113.0,-113.0,,ARI,NO
+2026,16,NO,Spencer Rattler,qb_rush_yds,18.5,ARI,FanDuel,2026-12-27T16:10:27.874Z,-113.0,-113.0,,ARI,NO
+2026,16,NO,Travis Etienne Jr.,rec_yds,12.5,ARI,FanDuel,2026-12-27T16:10:27.874Z,-113.0,-113.0,,ARI,NO
+2026,16,NO,Travis Etienne Jr.,receptions,2.5,ARI,FanDuel,2026-12-27T16:10:27.874Z,106.0,-140.0,,ARI,NO
+2026,16,NO,Travis Etienne Jr.,rb_rush_yds,49.5,ARI,FanDuel,2026-12-27T16:10:27.874Z,-113.0,-113.0,,ARI,NO
+2026,16,ARI,Trey McBride,receptions,6.5,NO,FanDuel,2026-12-27T16:10:27.874Z,-114.0,-114.0,,ARI,NO
+2026,16,ARI,Trey McBride,te_rec_yds,61.5,NO,FanDuel,2026-12-27T16:10:27.874Z,-113.0,-113.0,,ARI,NO
+2026,16,ARI,Tyler Allgeier,rb_rush_yds,45.5,NO,FanDuel,2026-12-27T16:10:27.874Z,-113.0,-113.0,,ARI,NO
+2026,16,ARI,Tyler Allgeier,rec_yds,5.5,NO,FanDuel,2026-12-27T16:10:27.874Z,-113.0,-113.0,,ARI,NO
+2026,16,ARI,Tyler Allgeier,receptions,1.5,NO,FanDuel,2026-12-27T16:10:27.874Z,116.0,-154.0,,ARI,NO
+2026,16,ARI,Walter Nolen III,sack_yes,0.5,NO,FanDuel,2026-12-27T16:10:27.874Z,,,172.0,ARI,NO

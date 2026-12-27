@@ -1,0 +1,71 @@
+{
+  "written_before_model_output": true,
+  "recent_form_check": "fail when the picked side cleared the line in 1 or fewer of the player's last 5 games",
+  "sources": [
+    "nflverse snaps, stats, rosters and injury report through Dec 27 morning",
+    "ESPN, CBS, Yahoo and NBC Sports quarterback reports"
+  ],
+  "lines": "FD Odds API feed of FanDuel, checked line by line against the LAC at MIA screenshots",
+  "not_valid_until_confirmed_active": {
+    "Jalen Coker": "questionable, quadricep"
+  },
+  "fail_both_sides": [
+    {
+      "player": "DK Metcalf",
+      "props": [
+        "rec_yds"
+      ],
+      "reason": "Will Howard makes his first start; no games with these receivers"
+    },
+    {
+      "player": "Germie Bernard",
+      "props": [
+        "rec_yds"
+      ],
+      "reason": "Will Howard makes his first start; no games with these receivers"
+    },
+    {
+      "player": "Michael Pittman Jr.",
+      "props": [
+        "rec_yds"
+      ],
+      "reason": "Will Howard makes his first start; no games with these receivers"
+    },
+    {
+      "player": "Roman Wilson",
+      "props": [
+        "rec_yds"
+      ],
+      "reason": "Will Howard makes his first start; no games with these receivers"
+    },
+    {
+      "player": "Jaylen Warren",
+      "props": [
+        "rec_yds"
+      ],
+      "reason": "Will Howard makes his first start; no games with these receivers"
+    },
+    {
+      "player": "Rico Dowdle",
+      "props": [
+        "rec_yds"
+      ],
+      "reason": "Will Howard makes his first start; no games with these receivers"
+    },
+    {
+      "player": "Bryce Young",
+      "props": [
+        "qb_rush_yds"
+      ],
+      "reason": "under 3 carries a game over last three (0, 3, 1)"
+    },
+    {
+      "player": "Will Howard",
+      "props": [
+        "qb_rush_yds"
+      ],
+      "reason": "under 3 carries a game over last three ()"
+    }
+  ],
+  "fail_one_side": []
+}

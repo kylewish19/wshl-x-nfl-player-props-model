@@ -1,103 +1,276 @@
 team,player_display_name,prop,n,over_odds,observed_at_utc
-TB,Baker Mayfield,qb_pass_yds,150,-670,2026-12-27T15:47:57Z
-TB,Baker Mayfield,qb_pass_yds,175,-310,2026-12-27T15:47:57Z
-TB,Baker Mayfield,qb_pass_yds,200,-152,2026-12-27T15:47:57Z
-TB,Baker Mayfield,qb_pass_yds,225,128,2026-12-27T15:47:57Z
-TB,Baker Mayfield,qb_pass_yds,250,225,2026-12-27T15:47:57Z
-TB,Baker Mayfield,qb_pass_yds,275,400,2026-12-27T15:47:57Z
-TB,Baker Mayfield,qb_pass_yds,300,700,2026-12-27T15:47:57Z
-TB,Baker Mayfield,qb_pass_yds,325,1200,2026-12-27T15:47:57Z
-ATL,Daniel Jones,qb_pass_yds,125,-1000,2026-12-27T15:47:57Z
-ATL,Daniel Jones,qb_pass_yds,150,-420,2026-12-27T15:47:57Z
-ATL,Daniel Jones,qb_pass_yds,175,-220,2026-12-27T15:47:57Z
-ATL,Daniel Jones,qb_pass_yds,200,-118,2026-12-27T15:47:57Z
-ATL,Daniel Jones,qb_pass_yds,225,152,2026-12-27T15:47:57Z
-ATL,Daniel Jones,qb_pass_yds,250,250,2026-12-27T15:47:57Z
-ATL,Daniel Jones,qb_pass_yds,275,410,2026-12-27T15:47:57Z
-ATL,Daniel Jones,qb_pass_yds,300,680,2026-12-27T15:47:57Z
-ATL,Daniel Jones,qb_pass_yds,325,1000,2026-12-27T15:47:57Z
-ATL,Daniel Jones,qb_pass_tds,1,-275,2026-12-27T15:48:07Z
-ATL,Daniel Jones,qb_pass_tds,2,200,2026-12-27T15:48:07Z
-ATL,Daniel Jones,qb_pass_tds,3,750,2026-12-27T15:48:07Z
-TB,Baker Mayfield,qb_pass_tds,1,-440,2026-12-27T15:48:07Z
-TB,Baker Mayfield,qb_pass_tds,2,134,2026-12-27T15:48:07Z
-TB,Baker Mayfield,qb_pass_tds,3,550,2026-12-27T15:48:07Z
-TB,Baker Mayfield,qb_pass_tds,4,1500,2026-12-27T15:48:07Z
-TB,Ted Hurst III,receptions,2,-700,2026-12-27T15:48:55Z
-TB,Ted Hurst III,receptions,3,-220,2026-12-27T15:48:55Z
-TB,Ted Hurst III,receptions,4,116,2026-12-27T15:48:55Z
-TB,Ted Hurst III,receptions,5,240,2026-12-27T15:48:55Z
-TB,Ted Hurst III,receptions,6,490,2026-12-27T15:48:55Z
-TB,Ted Hurst III,receptions,7,880,2026-12-27T15:48:55Z
-TB,Ted Hurst III,receptions,8,1500,2026-12-27T15:48:55Z
-TB,Emeka Egbuka,receptions,2,-1200,2026-12-27T15:48:55Z
-TB,Emeka Egbuka,receptions,3,-320,2026-12-27T15:48:55Z
-TB,Emeka Egbuka,receptions,4,-130,2026-12-27T15:48:55Z
-TB,Emeka Egbuka,receptions,5,168,2026-12-27T15:48:55Z
-TB,Emeka Egbuka,receptions,6,320,2026-12-27T15:48:55Z
-TB,Emeka Egbuka,receptions,7,630,2026-12-27T15:48:55Z
-TB,Emeka Egbuka,receptions,8,1100,2026-12-27T15:48:55Z
-TB,Emeka Egbuka,receptions,9,1700,2026-12-27T15:48:55Z
-TB,Jalen McMillan,receptions,2,-390,2026-12-27T15:49:15Z
-TB,Jalen McMillan,receptions,3,-122,2026-12-27T15:49:15Z
-TB,Jalen McMillan,receptions,4,200,2026-12-27T15:49:15Z
-TB,Jalen McMillan,receptions,5,430,2026-12-27T15:49:15Z
-TB,Jalen McMillan,receptions,6,880,2026-12-27T15:49:15Z
-TB,Jalen McMillan,receptions,7,1500,2026-12-27T15:49:15Z
-TB,Cade Otton,receptions,2,-500,2026-12-27T15:49:15Z
-TB,Cade Otton,receptions,3,-172,2026-12-27T15:49:15Z
-TB,Cade Otton,receptions,4,146,2026-12-27T15:49:15Z
-TB,Cade Otton,receptions,5,310,2026-12-27T15:49:15Z
-TB,Cade Otton,receptions,6,630,2026-12-27T15:49:15Z
-TB,Cade Otton,receptions,7,1100,2026-12-27T15:49:15Z
-TB,Chris Godwin,receptions,1,-550,2026-12-27T15:49:28Z
-TB,Chris Godwin,receptions,2,-130,2026-12-27T15:49:28Z
-TB,Chris Godwin,receptions,3,200,2026-12-27T15:49:28Z
-TB,Chris Godwin,receptions,4,430,2026-12-27T15:49:28Z
-TB,Chris Godwin,receptions,5,850,2026-12-27T15:49:28Z
-TB,Chris Godwin,receptions,6,1400,2026-12-27T15:49:28Z
-ATL,Brian Robinson Jr.,receptions,1,-580,2026-12-27T15:49:28Z
-ATL,Brian Robinson Jr.,receptions,2,-132,2026-12-27T15:49:28Z
-ATL,Brian Robinson Jr.,receptions,3,220,2026-12-27T15:49:28Z
-ATL,Brian Robinson Jr.,receptions,4,520,2026-12-27T15:49:28Z
-TB,Tez Johnson,receptions,1,-152,2026-12-27T15:49:28Z
-TB,Tez Johnson,receptions,2,290,2026-12-27T15:49:28Z
-TB,Tez Johnson,receptions,3,850,2026-12-27T15:49:28Z
-TB,Josh Williams,receptions,2,-330,2026-12-27T15:49:43Z
-TB,Josh Williams,receptions,3,-114,2026-12-27T15:49:43Z
-TB,Josh Williams,receptions,4,198,2026-12-27T15:49:43Z
-TB,Josh Williams,receptions,5,400,2026-12-27T15:49:43Z
-TB,Josh Williams,receptions,6,750,2026-12-27T15:49:43Z
-ATL,Chris Blair,receptions,1,-550,2026-12-27T15:49:43Z
-ATL,Chris Blair,receptions,2,-114,2026-12-27T15:49:43Z
-ATL,Chris Blair,receptions,3,255,2026-12-27T15:49:43Z
-ATL,Chris Blair,receptions,4,630,2026-12-27T15:49:43Z
-TB,Sean Tucker,receptions,1,-250,2026-12-27T15:49:43Z
-TB,Sean Tucker,receptions,2,182,2026-12-27T15:49:43Z
-TB,Sean Tucker,receptions,3,550,2026-12-27T15:49:43Z
-ATL,Khalil Herbert,receptions,1,-550,2026-12-27T15:50:20Z
-ATL,Khalil Herbert,receptions,2,-132,2026-12-27T15:50:20Z
-ATL,Khalil Herbert,receptions,3,220,2026-12-27T15:50:20Z
-ATL,Khalil Herbert,receptions,4,490,2026-12-27T15:50:20Z
-ATL,Khalil Herbert,receptions,5,880,2026-12-27T15:50:20Z
-ATL,Zachariah Branch,receptions,2,-700,2026-12-27T15:50:20Z
-ATL,Zachariah Branch,receptions,3,-230,2026-12-27T15:50:20Z
-ATL,Zachariah Branch,receptions,4,106,2026-12-27T15:50:20Z
-ATL,Zachariah Branch,receptions,5,220,2026-12-27T15:50:20Z
-ATL,Zachariah Branch,receptions,6,410,2026-12-27T15:50:20Z
-ATL,Zachariah Branch,receptions,7,750,2026-12-27T15:50:20Z
-ATL,Zachariah Branch,receptions,8,1260,2026-12-27T15:50:20Z
-ATL,Jahan Dotson,receptions,2,-500,2026-12-27T15:50:33Z
-ATL,Jahan Dotson,receptions,3,-168,2026-12-27T15:50:33Z
-ATL,Jahan Dotson,receptions,4,148,2026-12-27T15:50:33Z
-ATL,Jahan Dotson,receptions,5,310,2026-12-27T15:50:33Z
-ATL,Jahan Dotson,receptions,6,630,2026-12-27T15:50:33Z
-ATL,Jahan Dotson,receptions,7,1100,2026-12-27T15:50:33Z
-ATL,Kyle Pitts,receptions,3,-670,2026-12-27T15:50:33Z
-ATL,Kyle Pitts,receptions,4,-260,2026-12-27T15:50:33Z
-ATL,Kyle Pitts,receptions,5,-125,2026-12-27T15:50:33Z
-ATL,Kyle Pitts,receptions,6,154,2026-12-27T15:50:33Z
-ATL,Kyle Pitts,receptions,7,280,2026-12-27T15:50:33Z
-ATL,Kyle Pitts,receptions,8,490,2026-12-27T15:50:33Z
-ATL,Kyle Pitts,receptions,9,800,2026-12-27T15:50:33Z
-ATL,Kyle Pitts,receptions,10,1200,2026-12-27T15:50:33Z
+TB,Baker Mayfield,qb_pass_tds,1,-450,2026-12-27T16:10:27.051Z
+TB,Baker Mayfield,qb_pass_tds,3,520,2026-12-27T16:10:27.051Z
+TB,Baker Mayfield,qb_pass_tds,4,1500,2026-12-27T16:10:27.051Z
+TB,Baker Mayfield,qb_pass_yds,125,-1786,2026-12-27T16:10:27.051Z
+TB,Baker Mayfield,qb_pass_yds,150,-649,2026-12-27T16:10:27.051Z
+TB,Baker Mayfield,qb_pass_yds,175,-310,2026-12-27T16:10:27.051Z
+TB,Baker Mayfield,qb_pass_yds,200,-154,2026-12-27T16:10:27.051Z
+TB,Baker Mayfield,qb_pass_yds,225,128,2026-12-27T16:10:27.051Z
+TB,Baker Mayfield,qb_pass_yds,250,225,2026-12-27T16:10:27.051Z
+TB,Baker Mayfield,qb_pass_yds,275,400,2026-12-27T16:10:27.051Z
+TB,Baker Mayfield,qb_pass_yds,300,700,2026-12-27T16:10:27.051Z
+TB,Baker Mayfield,qb_pass_yds,325,1200,2026-12-27T16:10:27.051Z
+TB,Baker Mayfield,qb_rush_yds,5,-549,2026-12-27T16:10:27.051Z
+TB,Baker Mayfield,qb_rush_yds,10,-230,2026-12-27T16:10:27.051Z
+TB,Baker Mayfield,qb_rush_yds,20,154,2026-12-27T16:10:27.051Z
+TB,Baker Mayfield,qb_rush_yds,25,240,2026-12-27T16:10:27.051Z
+TB,Baker Mayfield,qb_rush_yds,30,390,2026-12-27T16:10:27.051Z
+TB,Baker Mayfield,qb_rush_yds,40,800,2026-12-27T16:10:27.051Z
+ATL,Brian Robinson Jr.,rb_rush_yds,25,-1408,2026-12-27T16:10:27.051Z
+ATL,Brian Robinson Jr.,rb_rush_yds,30,-847,2026-12-27T16:10:27.051Z
+ATL,Brian Robinson Jr.,rb_rush_yds,40,-400,2026-12-27T16:10:27.051Z
+ATL,Brian Robinson Jr.,rb_rush_yds,50,-240,2026-12-27T16:10:27.051Z
+ATL,Brian Robinson Jr.,rb_rush_yds,60,-148,2026-12-27T16:10:27.051Z
+ATL,Brian Robinson Jr.,rb_rush_yds,70,102,2026-12-27T16:10:27.051Z
+ATL,Brian Robinson Jr.,rb_rush_yds,80,152,2026-12-27T16:10:27.051Z
+ATL,Brian Robinson Jr.,rb_rush_yds,90,210,2026-12-27T16:10:27.051Z
+ATL,Brian Robinson Jr.,rb_rush_yds,100,290,2026-12-27T16:10:27.051Z
+ATL,Brian Robinson Jr.,rb_rush_yds,110,400,2026-12-27T16:10:27.051Z
+ATL,Brian Robinson Jr.,rb_rush_yds,125,630,2026-12-27T16:10:27.051Z
+ATL,Brian Robinson Jr.,rb_rush_yds,150,1200,2026-12-27T16:10:27.051Z
+ATL,Brian Robinson Jr.,rec_yds,5,-250,2026-12-27T16:10:27.051Z
+ATL,Brian Robinson Jr.,rec_yds,15,158,2026-12-27T16:10:27.051Z
+ATL,Brian Robinson Jr.,rec_yds,20,240,2026-12-27T16:10:27.051Z
+ATL,Brian Robinson Jr.,rec_yds,25,370,2026-12-27T16:10:27.051Z
+ATL,Brian Robinson Jr.,rec_yds,30,520,2026-12-27T16:10:27.051Z
+ATL,Brian Robinson Jr.,rec_yds,40,880,2026-12-27T16:10:27.051Z
+ATL,Brian Robinson Jr.,receptions,1,-581,2026-12-27T16:10:27.051Z
+ATL,Brian Robinson Jr.,receptions,3,220,2026-12-27T16:10:27.051Z
+ATL,Brian Robinson Jr.,receptions,4,520,2026-12-27T16:10:27.051Z
+TB,Cade Otton,receptions,2,-599,2026-12-27T16:10:27.051Z
+TB,Cade Otton,receptions,3,-188,2026-12-27T16:10:27.051Z
+TB,Cade Otton,receptions,5,280,2026-12-27T16:10:27.051Z
+TB,Cade Otton,receptions,6,550,2026-12-27T16:10:27.051Z
+TB,Cade Otton,receptions,7,920,2026-12-27T16:10:27.051Z
+TB,Cade Otton,receptions,8,1500,2026-12-27T16:10:27.051Z
+TB,Cade Otton,te_rec_yds,10,-699,2026-12-27T16:10:27.051Z
+TB,Cade Otton,te_rec_yds,15,-360,2026-12-27T16:10:27.051Z
+TB,Cade Otton,te_rec_yds,20,-230,2026-12-27T16:10:27.051Z
+TB,Cade Otton,te_rec_yds,25,-146,2026-12-27T16:10:27.051Z
+TB,Cade Otton,te_rec_yds,30,102,2026-12-27T16:10:27.051Z
+TB,Cade Otton,te_rec_yds,40,194,2026-12-27T16:10:27.051Z
+TB,Cade Otton,te_rec_yds,50,320,2026-12-27T16:10:27.051Z
+TB,Cade Otton,te_rec_yds,60,580,2026-12-27T16:10:27.051Z
+TB,Cade Otton,te_rec_yds,70,880,2026-12-27T16:10:27.051Z
+TB,Cade Otton,te_rec_yds,80,1280,2026-12-27T16:10:27.051Z
+ATL,Chris Blair,rec_yds,5,-350,2026-12-27T16:10:27.051Z
+ATL,Chris Blair,rec_yds,10,-210,2026-12-27T16:10:27.051Z
+ATL,Chris Blair,rec_yds,15,-136,2026-12-27T16:10:27.051Z
+ATL,Chris Blair,rec_yds,20,110,2026-12-27T16:10:27.051Z
+ATL,Chris Blair,rec_yds,25,154,2026-12-27T16:10:27.051Z
+ATL,Chris Blair,rec_yds,30,200,2026-12-27T16:10:27.051Z
+ATL,Chris Blair,rec_yds,40,320,2026-12-27T16:10:27.051Z
+ATL,Chris Blair,rec_yds,50,520,2026-12-27T16:10:27.051Z
+ATL,Chris Blair,rec_yds,60,800,2026-12-27T16:10:27.051Z
+ATL,Chris Blair,receptions,1,-469,2026-12-27T16:10:27.051Z
+ATL,Chris Blair,receptions,3,280,2026-12-27T16:10:27.051Z
+ATL,Chris Blair,receptions,4,700,2026-12-27T16:10:27.051Z
+TB,Chris Godwin Jr.,rec_yds,5,-275,2026-12-27T16:10:27.051Z
+TB,Chris Godwin Jr.,rec_yds,10,-140,2026-12-27T16:10:27.051Z
+TB,Chris Godwin Jr.,rec_yds,15,118,2026-12-27T16:10:27.051Z
+TB,Chris Godwin Jr.,rec_yds,20,178,2026-12-27T16:10:27.051Z
+TB,Chris Godwin Jr.,rec_yds,25,255,2026-12-27T16:10:27.051Z
+TB,Chris Godwin Jr.,rec_yds,30,350,2026-12-27T16:10:27.051Z
+TB,Chris Godwin Jr.,rec_yds,40,630,2026-12-27T16:10:27.051Z
+TB,Chris Godwin Jr.,rec_yds,50,920,2026-12-27T16:10:27.051Z
+TB,Chris Godwin Jr.,rec_yds,60,1400,2026-12-27T16:10:27.051Z
+TB,Chris Godwin Jr.,receptions,1,-500,2026-12-27T16:10:27.051Z
+TB,Chris Godwin Jr.,receptions,3,200,2026-12-27T16:10:27.051Z
+TB,Chris Godwin Jr.,receptions,4,430,2026-12-27T16:10:27.051Z
+TB,Chris Godwin Jr.,receptions,5,850,2026-12-27T16:10:27.051Z
+TB,Chris Godwin Jr.,receptions,6,1400,2026-12-27T16:10:27.051Z
+ATL,Daniel Jones,qb_pass_tds,2,200,2026-12-27T16:10:27.051Z
+ATL,Daniel Jones,qb_pass_tds,3,750,2026-12-27T16:10:27.051Z
+ATL,Daniel Jones,qb_pass_yds,125,-1000,2026-12-27T16:10:27.051Z
+ATL,Daniel Jones,qb_pass_yds,150,-420,2026-12-27T16:10:27.051Z
+ATL,Daniel Jones,qb_pass_yds,175,-220,2026-12-27T16:10:27.051Z
+ATL,Daniel Jones,qb_pass_yds,200,-118,2026-12-27T16:10:27.051Z
+ATL,Daniel Jones,qb_pass_yds,225,148,2026-12-27T16:10:27.051Z
+ATL,Daniel Jones,qb_pass_yds,250,240,2026-12-27T16:10:27.051Z
+ATL,Daniel Jones,qb_pass_yds,275,410,2026-12-27T16:10:27.051Z
+ATL,Daniel Jones,qb_pass_yds,300,680,2026-12-27T16:10:27.051Z
+ATL,Daniel Jones,qb_pass_yds,325,1000,2026-12-27T16:10:27.051Z
+ATL,Daniel Jones,qb_pass_yds,350,1500,2026-12-27T16:10:27.051Z
+ATL,Daniel Jones,qb_rush_yds,5,-230,2026-12-27T16:10:27.051Z
+ATL,Daniel Jones,qb_rush_yds,10,100,2026-12-27T16:10:27.051Z
+ATL,Daniel Jones,qb_rush_yds,15,182,2026-12-27T16:10:27.051Z
+ATL,Daniel Jones,qb_rush_yds,20,300,2026-12-27T16:10:27.051Z
+ATL,Daniel Jones,qb_rush_yds,25,490,2026-12-27T16:10:27.051Z
+ATL,Daniel Jones,qb_rush_yds,30,700,2026-12-27T16:10:27.051Z
+TB,Emeka Egbuka,receptions,2,-1205,2026-12-27T16:10:27.051Z
+TB,Emeka Egbuka,receptions,3,-319,2026-12-27T16:10:27.051Z
+TB,Emeka Egbuka,receptions,5,174,2026-12-27T16:10:27.051Z
+TB,Emeka Egbuka,receptions,6,320,2026-12-27T16:10:27.051Z
+TB,Emeka Egbuka,receptions,7,630,2026-12-27T16:10:27.051Z
+TB,Emeka Egbuka,receptions,8,1100,2026-12-27T16:10:27.051Z
+TB,Emeka Egbuka,receptions,9,1700,2026-12-27T16:10:27.051Z
+TB,Emeka Egbuka,rec_yds,10,-1449,2026-12-27T16:10:27.051Z
+TB,Emeka Egbuka,rec_yds,15,-671,2026-12-27T16:10:27.051Z
+TB,Emeka Egbuka,rec_yds,20,-400,2026-12-27T16:10:27.051Z
+TB,Emeka Egbuka,rec_yds,25,-270,2026-12-27T16:10:27.051Z
+TB,Emeka Egbuka,rec_yds,30,-182,2026-12-27T16:10:27.051Z
+TB,Emeka Egbuka,rec_yds,40,104,2026-12-27T16:10:27.051Z
+TB,Emeka Egbuka,rec_yds,50,178,2026-12-27T16:10:27.051Z
+TB,Emeka Egbuka,rec_yds,60,280,2026-12-27T16:10:27.051Z
+TB,Emeka Egbuka,rec_yds,70,410,2026-12-27T16:10:27.051Z
+TB,Emeka Egbuka,rec_yds,80,640,2026-12-27T16:10:27.051Z
+TB,Emeka Egbuka,rec_yds,90,880,2026-12-27T16:10:27.051Z
+TB,Emeka Egbuka,rec_yds,100,1280,2026-12-27T16:10:27.051Z
+TB,Emeka Egbuka,rec_yds,110,1700,2026-12-27T16:10:27.051Z
+ATL,Jahan Dotson,rec_yds,10,-1099,2026-12-27T16:10:27.051Z
+ATL,Jahan Dotson,rec_yds,15,-581,2026-12-27T16:10:27.051Z
+ATL,Jahan Dotson,rec_yds,20,-360,2026-12-27T16:10:27.051Z
+ATL,Jahan Dotson,rec_yds,25,-260,2026-12-27T16:10:27.051Z
+ATL,Jahan Dotson,rec_yds,30,-192,2026-12-27T16:10:27.051Z
+ATL,Jahan Dotson,rec_yds,40,-110,2026-12-27T16:10:27.051Z
+ATL,Jahan Dotson,rec_yds,50,148,2026-12-27T16:10:27.051Z
+ATL,Jahan Dotson,rec_yds,60,225,2026-12-27T16:10:27.051Z
+ATL,Jahan Dotson,rec_yds,70,320,2026-12-27T16:10:27.051Z
+ATL,Jahan Dotson,rec_yds,80,470,2026-12-27T16:10:27.051Z
+ATL,Jahan Dotson,rec_yds,90,640,2026-12-27T16:10:27.051Z
+ATL,Jahan Dotson,rec_yds,100,880,2026-12-27T16:10:27.051Z
+ATL,Jahan Dotson,rec_yds,110,1200,2026-12-27T16:10:27.051Z
+ATL,Jahan Dotson,receptions,2,-500,2026-12-27T16:10:27.051Z
+ATL,Jahan Dotson,receptions,3,-166,2026-12-27T16:10:27.051Z
+ATL,Jahan Dotson,receptions,5,310,2026-12-27T16:10:27.051Z
+ATL,Jahan Dotson,receptions,6,630,2026-12-27T16:10:27.051Z
+ATL,Jahan Dotson,receptions,7,1100,2026-12-27T16:10:27.051Z
+TB,Jalen McMillan,receptions,2,-391,2026-12-27T16:10:27.051Z
+TB,Jalen McMillan,receptions,4,198,2026-12-27T16:10:27.051Z
+TB,Jalen McMillan,receptions,5,430,2026-12-27T16:10:27.051Z
+TB,Jalen McMillan,receptions,6,880,2026-12-27T16:10:27.051Z
+TB,Jalen McMillan,receptions,7,1500,2026-12-27T16:10:27.051Z
+TB,Jalen McMillan,rec_yds,5,-1449,2026-12-27T16:10:27.051Z
+TB,Jalen McMillan,rec_yds,10,-599,2026-12-27T16:10:27.051Z
+TB,Jalen McMillan,rec_yds,15,-330,2026-12-27T16:10:27.051Z
+TB,Jalen McMillan,rec_yds,20,-220,2026-12-27T16:10:27.051Z
+TB,Jalen McMillan,rec_yds,25,-152,2026-12-27T16:10:27.051Z
+TB,Jalen McMillan,rec_yds,30,-108,2026-12-27T16:10:27.051Z
+TB,Jalen McMillan,rec_yds,40,168,2026-12-27T16:10:27.051Z
+TB,Jalen McMillan,rec_yds,50,280,2026-12-27T16:10:27.051Z
+TB,Jalen McMillan,rec_yds,60,410,2026-12-27T16:10:27.051Z
+TB,Jalen McMillan,rec_yds,70,640,2026-12-27T16:10:27.051Z
+TB,Jalen McMillan,rec_yds,80,920,2026-12-27T16:10:27.051Z
+TB,Jalen McMillan,rec_yds,90,1280,2026-12-27T16:10:27.051Z
+TB,Jalen McMillan,rec_yds,100,1700,2026-12-27T16:10:27.051Z
+TB,Josh Williams,rb_rush_yds,5,-230,2026-12-27T16:10:27.051Z
+TB,Josh Williams,rb_rush_yds,10,102,2026-12-27T16:10:27.051Z
+TB,Josh Williams,rb_rush_yds,15,182,2026-12-27T16:10:27.051Z
+TB,Josh Williams,rb_rush_yds,20,280,2026-12-27T16:10:27.051Z
+TB,Josh Williams,rb_rush_yds,25,400,2026-12-27T16:10:27.051Z
+TB,Josh Williams,rb_rush_yds,30,580,2026-12-27T16:10:27.051Z
+TB,Josh Williams,rb_rush_yds,40,920,2026-12-27T16:10:27.051Z
+TB,Josh Williams,receptions,2,-319,2026-12-27T16:10:27.051Z
+TB,Josh Williams,receptions,4,200,2026-12-27T16:10:27.051Z
+TB,Josh Williams,receptions,5,400,2026-12-27T16:10:27.051Z
+TB,Josh Williams,receptions,6,750,2026-12-27T16:10:27.051Z
+TB,Josh Williams,rec_yds,5,-671,2026-12-27T16:10:27.051Z
+TB,Josh Williams,rec_yds,10,-300,2026-12-27T16:10:27.051Z
+TB,Josh Williams,rec_yds,15,-168,2026-12-27T16:10:27.051Z
+TB,Josh Williams,rec_yds,20,-104,2026-12-27T16:10:27.051Z
+TB,Josh Williams,rec_yds,25,142,2026-12-27T16:10:27.051Z
+TB,Josh Williams,rec_yds,30,198,2026-12-27T16:10:27.051Z
+TB,Josh Williams,rec_yds,40,370,2026-12-27T16:10:27.051Z
+TB,Josh Williams,rec_yds,50,630,2026-12-27T16:10:27.051Z
+TB,Josh Williams,rec_yds,60,920,2026-12-27T16:10:27.051Z
+ATL,Khalil Herbert,rb_rush_yds,5,-240,2026-12-27T16:10:27.051Z
+ATL,Khalil Herbert,rb_rush_yds,10,102,2026-12-27T16:10:27.051Z
+ATL,Khalil Herbert,rb_rush_yds,15,194,2026-12-27T16:10:27.051Z
+ATL,Khalil Herbert,rb_rush_yds,20,310,2026-12-27T16:10:27.051Z
+ATL,Khalil Herbert,rb_rush_yds,25,490,2026-12-27T16:10:27.051Z
+ATL,Khalil Herbert,rb_rush_yds,30,680,2026-12-27T16:10:27.051Z
+ATL,Khalil Herbert,rec_yds,5,-220,2026-12-27T16:10:27.051Z
+ATL,Khalil Herbert,rec_yds,10,102,2026-12-27T16:10:27.051Z
+ATL,Khalil Herbert,rec_yds,15,178,2026-12-27T16:10:27.051Z
+ATL,Khalil Herbert,rec_yds,20,280,2026-12-27T16:10:27.051Z
+ATL,Khalil Herbert,rec_yds,25,400,2026-12-27T16:10:27.051Z
+ATL,Khalil Herbert,rec_yds,30,580,2026-12-27T16:10:27.051Z
+ATL,Khalil Herbert,rec_yds,40,920,2026-12-27T16:10:27.051Z
+ATL,Khalil Herbert,receptions,1,-490,2026-12-27T16:10:27.051Z
+ATL,Khalil Herbert,receptions,3,230,2026-12-27T16:10:27.051Z
+ATL,Khalil Herbert,receptions,4,520,2026-12-27T16:10:27.051Z
+ATL,Khalil Herbert,receptions,5,920,2026-12-27T16:10:27.051Z
+ATL,Kyle Pitts Sr.,te_rec_yds,15,-1408,2026-12-27T16:10:27.051Z
+ATL,Kyle Pitts Sr.,te_rec_yds,20,-699,2026-12-27T16:10:27.051Z
+ATL,Kyle Pitts Sr.,te_rec_yds,25,-441,2026-12-27T16:10:27.051Z
+ATL,Kyle Pitts Sr.,te_rec_yds,30,-300,2026-12-27T16:10:27.051Z
+ATL,Kyle Pitts Sr.,te_rec_yds,40,-158,2026-12-27T16:10:27.051Z
+ATL,Kyle Pitts Sr.,te_rec_yds,50,116,2026-12-27T16:10:27.051Z
+ATL,Kyle Pitts Sr.,te_rec_yds,60,188,2026-12-27T16:10:27.051Z
+ATL,Kyle Pitts Sr.,te_rec_yds,70,290,2026-12-27T16:10:27.051Z
+ATL,Kyle Pitts Sr.,te_rec_yds,80,430,2026-12-27T16:10:27.051Z
+ATL,Kyle Pitts Sr.,te_rec_yds,90,640,2026-12-27T16:10:27.051Z
+ATL,Kyle Pitts Sr.,te_rec_yds,100,920,2026-12-27T16:10:27.051Z
+ATL,Kyle Pitts Sr.,te_rec_yds,110,1260,2026-12-27T16:10:27.051Z
+ATL,Kyle Pitts Sr.,receptions,3,-671,2026-12-27T16:10:27.051Z
+ATL,Kyle Pitts Sr.,receptions,4,-260,2026-12-27T16:10:27.051Z
+ATL,Kyle Pitts Sr.,receptions,6,154,2026-12-27T16:10:27.051Z
+ATL,Kyle Pitts Sr.,receptions,7,270,2026-12-27T16:10:27.051Z
+ATL,Kyle Pitts Sr.,receptions,8,450,2026-12-27T16:10:27.051Z
+ATL,Kyle Pitts Sr.,receptions,9,750,2026-12-27T16:10:27.051Z
+ATL,Kyle Pitts Sr.,receptions,10,1200,2026-12-27T16:10:27.051Z
+TB,Sean Tucker,rb_rush_yds,40,-1099,2026-12-27T16:10:27.051Z
+TB,Sean Tucker,rb_rush_yds,50,-469,2026-12-27T16:10:27.051Z
+TB,Sean Tucker,rb_rush_yds,60,-275,2026-12-27T16:10:27.051Z
+TB,Sean Tucker,rb_rush_yds,70,-166,2026-12-27T16:10:27.051Z
+TB,Sean Tucker,rb_rush_yds,80,-104,2026-12-27T16:10:27.051Z
+TB,Sean Tucker,rb_rush_yds,90,146,2026-12-27T16:10:27.051Z
+TB,Sean Tucker,rb_rush_yds,100,210,2026-12-27T16:10:27.051Z
+TB,Sean Tucker,rb_rush_yds,110,290,2026-12-27T16:10:27.051Z
+TB,Sean Tucker,rb_rush_yds,125,490,2026-12-27T16:10:27.051Z
+TB,Sean Tucker,rb_rush_yds,150,1000,2026-12-27T16:10:27.051Z
+TB,Sean Tucker,rec_yds,10,168,2026-12-27T16:10:27.051Z
+TB,Sean Tucker,rec_yds,15,290,2026-12-27T16:10:27.051Z
+TB,Sean Tucker,rec_yds,20,450,2026-12-27T16:10:27.051Z
+TB,Sean Tucker,rec_yds,25,680,2026-12-27T16:10:27.051Z
+TB,Sean Tucker,rec_yds,30,880,2026-12-27T16:10:27.051Z
+TB,Sean Tucker,receptions,2,182,2026-12-27T16:10:27.051Z
+TB,Sean Tucker,receptions,3,550,2026-12-27T16:10:27.051Z
+TB,Ted Hurst III,rec_yds,10,-1205,2026-12-27T16:10:27.051Z
+TB,Ted Hurst III,rec_yds,15,-599,2026-12-27T16:10:27.051Z
+TB,Ted Hurst III,rec_yds,20,-360,2026-12-27T16:10:27.051Z
+TB,Ted Hurst III,rec_yds,25,-250,2026-12-27T16:10:27.051Z
+TB,Ted Hurst III,rec_yds,30,-180,2026-12-27T16:10:27.051Z
+TB,Ted Hurst III,rec_yds,40,102,2026-12-27T16:10:27.051Z
+TB,Ted Hurst III,rec_yds,50,168,2026-12-27T16:10:27.051Z
+TB,Ted Hurst III,rec_yds,60,265,2026-12-27T16:10:27.051Z
+TB,Ted Hurst III,rec_yds,70,400,2026-12-27T16:10:27.051Z
+TB,Ted Hurst III,rec_yds,80,580,2026-12-27T16:10:27.051Z
+TB,Ted Hurst III,rec_yds,90,850,2026-12-27T16:10:27.051Z
+TB,Ted Hurst III,rec_yds,100,1100,2026-12-27T16:10:27.051Z
+TB,Ted Hurst III,rec_yds,110,1500,2026-12-27T16:10:27.051Z
+TB,Ted Hurst III,receptions,2,-699,2026-12-27T16:10:27.051Z
+TB,Ted Hurst III,receptions,3,-220,2026-12-27T16:10:27.051Z
+TB,Ted Hurst III,receptions,5,250,2026-12-27T16:10:27.051Z
+TB,Ted Hurst III,receptions,6,490,2026-12-27T16:10:27.051Z
+TB,Ted Hurst III,receptions,7,880,2026-12-27T16:10:27.051Z
+TB,Ted Hurst III,receptions,8,1500,2026-12-27T16:10:27.051Z
+TB,Tez Johnson,receptions,2,300,2026-12-27T16:10:27.051Z
+TB,Tez Johnson,receptions,3,850,2026-12-27T16:10:27.051Z
+TB,Tez Johnson,rec_yds,5,-130,2026-12-27T16:10:27.051Z
+TB,Tez Johnson,rec_yds,10,114,2026-12-27T16:10:27.051Z
+TB,Tez Johnson,rec_yds,15,162,2026-12-27T16:10:27.051Z
+TB,Tez Johnson,rec_yds,20,225,2026-12-27T16:10:27.051Z
+TB,Tez Johnson,rec_yds,25,290,2026-12-27T16:10:27.051Z
+TB,Tez Johnson,rec_yds,30,370,2026-12-27T16:10:27.051Z
+TB,Tez Johnson,rec_yds,40,580,2026-12-27T16:10:27.051Z
+TB,Tez Johnson,rec_yds,50,850,2026-12-27T16:10:27.051Z
+ATL,Zachariah Branch,rec_yds,10,-847,2026-12-27T16:10:27.051Z
+ATL,Zachariah Branch,rec_yds,15,-441,2026-12-27T16:10:27.051Z
+ATL,Zachariah Branch,rec_yds,20,-275,2026-12-27T16:10:27.051Z
+ATL,Zachariah Branch,rec_yds,25,-188,2026-12-27T16:10:27.051Z
+ATL,Zachariah Branch,rec_yds,30,-132,2026-12-27T16:10:27.051Z
+ATL,Zachariah Branch,rec_yds,40,142,2026-12-27T16:10:27.051Z
+ATL,Zachariah Branch,rec_yds,50,230,2026-12-27T16:10:27.051Z
+ATL,Zachariah Branch,rec_yds,60,360,2026-12-27T16:10:27.051Z
+ATL,Zachariah Branch,rec_yds,70,580,2026-12-27T16:10:27.051Z
+ATL,Zachariah Branch,rec_yds,80,850,2026-12-27T16:10:27.051Z
+ATL,Zachariah Branch,rec_yds,90,1200,2026-12-27T16:10:27.051Z
+ATL,Zachariah Branch,rec_yds,100,1500,2026-12-27T16:10:27.051Z
+ATL,Zachariah Branch,receptions,2,-699,2026-12-27T16:10:27.051Z
+ATL,Zachariah Branch,receptions,3,-230,2026-12-27T16:10:27.051Z
+ATL,Zachariah Branch,receptions,5,220,2026-12-27T16:10:27.051Z
+ATL,Zachariah Branch,receptions,6,410,2026-12-27T16:10:27.051Z
+ATL,Zachariah Branch,receptions,7,750,2026-12-27T16:10:27.051Z
+ATL,Zachariah Branch,receptions,8,1200,2026-12-27T16:10:27.051Z

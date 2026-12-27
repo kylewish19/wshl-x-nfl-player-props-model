@@ -1,5 +1,45 @@
 season,week,team,player_display_name,prop,line,opponent,sportsbook,observed_at_utc,over_odds,under_odds,yes_odds,away_team,home_team
-2026,16,TB,Baker Mayfield,qb_pass_yds,209.5,ATL,FanDuel,2026-12-27T15:47:02Z,-113,-113,,TB,ATL
-2026,16,ATL,Daniel Jones,qb_pass_yds,200.5,TB,FanDuel,2026-12-27T15:47:02Z,-113,-113,,TB,ATL
-2026,16,TB,Baker Mayfield,qb_pass_tds,1.5,ATL,FanDuel,2026-12-27T15:47:02Z,134,-176,,TB,ATL
-2026,16,ATL,Daniel Jones,qb_pass_tds,0.5,TB,FanDuel,2026-12-27T15:47:02Z,-270,198,,TB,ATL
+2026,16,TB,Baker Mayfield,qb_pass_tds,1.5,ATL,FanDuel,2026-12-27T16:10:27.051Z,132.0,-174.0,,TB,ATL
+2026,16,TB,Baker Mayfield,qb_pass_yds,209.5,ATL,FanDuel,2026-12-27T16:10:27.051Z,-113.0,-113.0,,TB,ATL
+2026,16,TB,Baker Mayfield,qb_rush_yds,14.5,ATL,FanDuel,2026-12-27T16:10:27.051Z,-113.0,-113.0,,TB,ATL
+2026,16,ATL,Brandon Dorlus,sack_yes,0.5,TB,FanDuel,2026-12-27T16:10:27.051Z,,,200.0,TB,ATL
+2026,16,ATL,Brian Robinson Jr.,rb_rush_yds,65.5,TB,FanDuel,2026-12-27T16:10:27.051Z,-113.0,-113.0,,TB,ATL
+2026,16,ATL,Brian Robinson Jr.,rec_yds,9.5,TB,FanDuel,2026-12-27T16:10:27.051Z,-113.0,-113.0,,TB,ATL
+2026,16,ATL,Brian Robinson Jr.,receptions,1.5,TB,FanDuel,2026-12-27T16:10:27.051Z,-130.0,-102.0,,TB,ATL
+2026,16,TB,Cade Otton,receptions,3.5,ATL,FanDuel,2026-12-27T16:10:27.051Z,136.0,-182.0,,TB,ATL
+2026,16,TB,Cade Otton,te_rec_yds,27.5,ATL,FanDuel,2026-12-27T16:10:27.051Z,-113.0,-113.0,,TB,ATL
+2026,16,TB,Calijah Kancey,sack_yes,0.5,ATL,FanDuel,2026-12-27T16:10:27.051Z,,,240.0,TB,ATL
+2026,16,ATL,Chris Blair,rec_yds,16.5,TB,FanDuel,2026-12-27T16:10:27.051Z,-113.0,-113.0,,TB,ATL
+2026,16,ATL,Chris Blair,receptions,1.5,TB,FanDuel,2026-12-27T16:10:27.051Z,-102.0,-130.0,,TB,ATL
+2026,16,TB,Chris Godwin Jr.,rec_yds,11.5,ATL,FanDuel,2026-12-27T16:10:27.051Z,-113.0,-113.0,,TB,ATL
+2026,16,TB,Chris Godwin Jr.,receptions,1.5,ATL,FanDuel,2026-12-27T16:10:27.051Z,-128.0,-104.0,,TB,ATL
+2026,16,ATL,Daniel Jones,qb_pass_tds,0.5,TB,FanDuel,2026-12-27T16:10:27.051Z,-270.0,198.0,,TB,ATL
+2026,16,ATL,Daniel Jones,qb_pass_yds,200.5,TB,FanDuel,2026-12-27T16:10:27.051Z,-113.0,-113.0,,TB,ATL
+2026,16,ATL,Daniel Jones,qb_rush_yds,8.5,TB,FanDuel,2026-12-27T16:10:27.051Z,-113.0,-113.0,,TB,ATL
+2026,16,TB,Emeka Egbuka,receptions,3.5,ATL,FanDuel,2026-12-27T16:10:27.051Z,-128.0,-104.0,,TB,ATL
+2026,16,TB,Emeka Egbuka,rec_yds,36.5,ATL,FanDuel,2026-12-27T16:10:27.051Z,-113.0,-113.0,,TB,ATL
+2026,16,ATL,Jahan Dotson,rec_yds,38.5,TB,FanDuel,2026-12-27T16:10:27.051Z,-113.0,-113.0,,TB,ATL
+2026,16,ATL,Jahan Dotson,receptions,3.5,TB,FanDuel,2026-12-27T16:10:27.051Z,148.0,-200.0,,TB,ATL
+2026,16,TB,Jalen McMillan,receptions,2.5,ATL,FanDuel,2026-12-27T16:10:27.051Z,-122.0,-108.0,,TB,ATL
+2026,16,TB,Jalen McMillan,rec_yds,28.5,ATL,FanDuel,2026-12-27T16:10:27.051Z,-113.0,-113.0,,TB,ATL
+2026,16,ATL,James Pearce Jr.,sack_yes,0.5,TB,FanDuel,2026-12-27T16:10:27.051Z,,,265.0,TB,ATL
+2026,16,TB,Josh Williams,rb_rush_yds,8.5,ATL,FanDuel,2026-12-27T16:10:27.051Z,-113.0,-113.0,,TB,ATL
+2026,16,TB,Josh Williams,receptions,2.5,ATL,FanDuel,2026-12-27T16:10:27.051Z,-112.0,-118.0,,TB,ATL
+2026,16,TB,Josh Williams,rec_yds,18.5,ATL,FanDuel,2026-12-27T16:10:27.051Z,-113.0,-113.0,,TB,ATL
+2026,16,ATL,Khalil Herbert,rb_rush_yds,8.5,TB,FanDuel,2026-12-27T16:10:27.051Z,-113.0,-113.0,,TB,ATL
+2026,16,ATL,Khalil Herbert,rec_yds,8.5,TB,FanDuel,2026-12-27T16:10:27.051Z,-113.0,-113.0,,TB,ATL
+2026,16,ATL,Khalil Herbert,receptions,1.5,TB,FanDuel,2026-12-27T16:10:27.051Z,-114.0,-114.0,,TB,ATL
+2026,16,ATL,Kyle Pitts Sr.,te_rec_yds,44.5,TB,FanDuel,2026-12-27T16:10:27.051Z,-113.0,-113.0,,TB,ATL
+2026,16,ATL,Kyle Pitts Sr.,receptions,4.5,TB,FanDuel,2026-12-27T16:10:27.051Z,-122.0,-108.0,,TB,ATL
+2026,16,TB,Rueben Bain Jr.,sack_yes,0.5,ATL,FanDuel,2026-12-27T16:10:27.051Z,,,310.0,TB,ATL
+2026,16,TB,Sean Tucker,rb_rush_yds,77.5,ATL,FanDuel,2026-12-27T16:10:27.051Z,-113.0,-113.0,,TB,ATL
+2026,16,TB,Sean Tucker,rec_yds,4.5,ATL,FanDuel,2026-12-27T16:10:27.051Z,-125.0,-102.0,,TB,ATL
+2026,16,TB,Sean Tucker,receptions,0.5,ATL,FanDuel,2026-12-27T16:10:27.051Z,-245.0,178.0,,TB,ATL
+2026,16,TB,Ted Hurst III,rec_yds,36.5,ATL,FanDuel,2026-12-27T16:10:27.051Z,-113.0,-113.0,,TB,ATL
+2026,16,TB,Ted Hurst III,receptions,3.5,ATL,FanDuel,2026-12-27T16:10:27.051Z,118.0,-158.0,,TB,ATL
+2026,16,TB,Tez Johnson,receptions,0.5,ATL,FanDuel,2026-12-27T16:10:27.051Z,-148.0,112.0,,TB,ATL
+2026,16,TB,Tez Johnson,rec_yds,7.5,ATL,FanDuel,2026-12-27T16:10:27.051Z,-102.0,-125.0,,TB,ATL
+2026,16,TB,Yaya Diaby,sack_yes,0.5,ATL,FanDuel,2026-12-27T16:10:27.051Z,,,168.0,TB,ATL
+2026,16,ATL,Za'Darius Smith,sack_yes,0.5,TB,FanDuel,2026-12-27T16:10:27.051Z,,,270.0,TB,ATL
+2026,16,ATL,Zachariah Branch,rec_yds,31.5,TB,FanDuel,2026-12-27T16:10:27.051Z,-113.0,-113.0,,TB,ATL
+2026,16,ATL,Zachariah Branch,receptions,3.5,TB,FanDuel,2026-12-27T16:10:27.051Z,106.0,-140.0,,TB,ATL

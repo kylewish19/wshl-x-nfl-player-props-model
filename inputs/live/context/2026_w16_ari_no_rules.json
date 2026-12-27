@@ -1,0 +1,50 @@
+{
+  "written_before_model_output": true,
+  "recent_form_check": "fail when the picked side cleared the line in 1 or fewer of the player's last 5 games",
+  "sources": [
+    "nflverse snaps, stats, rosters and injury report through Dec 27 morning",
+    "ESPN, CBS, Yahoo and NBC Sports quarterback reports"
+  ],
+  "lines": "FD Odds API feed of FanDuel, checked line by line against the LAC at MIA screenshots",
+  "not_valid_until_confirmed_active": {},
+  "fail_both_sides": [
+    {
+      "player": "Jeremiyah Love",
+      "props": [
+        "rb_rush_yds",
+        "rec_yds"
+      ],
+      "reason": "Love is back for the first time since Week 8; split with Allgeier unknown"
+    },
+    {
+      "player": "Tyler Allgeier",
+      "props": [
+        "rb_rush_yds",
+        "rec_yds"
+      ],
+      "reason": "Love is back for the first time since Week 8; split with Allgeier unknown"
+    },
+    {
+      "player": "Carson Beck",
+      "props": [
+        "qb_rush_yds"
+      ],
+      "reason": "under 3 carries a game over last three (1, 1)"
+    },
+    {
+      "player": "Travis Etienne Jr.",
+      "props": [
+        "rec_yds"
+      ],
+      "reason": "under 3 targets a game over last three (1, 3, 4)"
+    }
+  ],
+  "fail_one_side": [
+    {
+      "player": "Reggie Virgil",
+      "prop": "rec_yds",
+      "side": "UNDER",
+      "reason": "snaps rose from 2% to 74%; older games pull the projection down"
+    }
+  ]
+}
