@@ -1,0 +1,40 @@
+season,week,team,player_display_name,prop,line,opponent,sportsbook,observed_at_utc,over_odds,under_odds,yes_odds,away_team,home_team
+2026,16,LV,Ashton Jeanty,rb_rush_yds,47.5,TEN,FanDuel,2026-12-27T16:13:47.077Z,-113.0,-113.0,,TEN,LV
+2026,16,LV,Ashton Jeanty,receptions,3.5,TEN,FanDuel,2026-12-27T16:13:47.077Z,-158.0,118.0,,TEN,LV
+2026,16,LV,Ashton Jeanty,rec_yds,33.5,TEN,FanDuel,2026-12-27T16:13:47.077Z,-113.0,-113.0,,TEN,LV
+2026,16,LV,Brock Bowers,receptions,6.5,TEN,FanDuel,2026-12-27T16:13:47.077Z,-114.0,-114.0,,TEN,LV
+2026,16,LV,Brock Bowers,te_rec_yds,81.5,TEN,FanDuel,2026-12-27T16:13:47.077Z,-113.0,-113.0,,TEN,LV
+2026,16,TEN,Calvin Ridley,rec_yds,27.5,LV,FanDuel,2026-12-27T16:13:47.077Z,-113.0,-113.0,,TEN,LV
+2026,16,TEN,Calvin Ridley,receptions,2.5,LV,FanDuel,2026-12-27T16:13:47.077Z,134.0,-180.0,,TEN,LV
+2026,16,TEN,Cam Ward,qb_pass_tds,1.5,LV,FanDuel,2026-12-27T16:13:47.077Z,-125.0,-104.0,,TEN,LV
+2026,16,TEN,Cam Ward,qb_pass_yds,229.5,LV,FanDuel,2026-12-27T16:13:47.077Z,-113.0,-113.0,,TEN,LV
+2026,16,TEN,Cam Ward,qb_rush_yds,15.5,LV,FanDuel,2026-12-27T16:13:47.077Z,-113.0,-113.0,,TEN,LV
+2026,16,TEN,Daniel Bellinger,te_rec_yds,9.5,LV,FanDuel,2026-12-27T16:13:47.077Z,-102.0,-125.0,,TEN,LV
+2026,16,TEN,Daniel Bellinger,receptions,1.5,LV,FanDuel,2026-12-27T16:13:47.077Z,-130.0,-102.0,,TEN,LV
+2026,16,TEN,Elic Ayomanor,rec_yds,53.5,LV,FanDuel,2026-12-27T16:13:47.077Z,-113.0,-113.0,,TEN,LV
+2026,16,TEN,Elic Ayomanor,receptions,4.5,LV,FanDuel,2026-12-27T16:13:47.077Z,102.0,-136.0,,TEN,LV
+2026,16,LV,Fernando Mendoza,qb_pass_tds,1.5,TEN,FanDuel,2026-12-27T16:13:47.077Z,-160.0,122.0,,TEN,LV
+2026,16,LV,Fernando Mendoza,qb_pass_yds,228.5,TEN,FanDuel,2026-12-27T16:13:47.077Z,-113.0,-113.0,,TEN,LV
+2026,16,LV,Fernando Mendoza,qb_rush_yds,19.5,TEN,FanDuel,2026-12-27T16:13:47.077Z,-113.0,-113.0,,TEN,LV
+2026,16,TEN,Gunnar Helm,te_rec_yds,36.5,LV,FanDuel,2026-12-27T16:13:47.077Z,-113.0,-113.0,,TEN,LV
+2026,16,TEN,Gunnar Helm,receptions,4.5,LV,FanDuel,2026-12-27T16:13:47.077Z,112.0,-148.0,,TEN,LV
+2026,16,LV,Ian Thomas,te_rec_yds,6.5,TEN,FanDuel,2026-12-27T16:13:47.077Z,-113.0,-113.0,,TEN,LV
+2026,16,LV,Ian Thomas,receptions,0.5,TEN,FanDuel,2026-12-27T16:13:47.077Z,-225.0,164.0,,TEN,LV
+2026,16,LV,Jack Bech,rec_yds,22.5,TEN,FanDuel,2026-12-27T16:13:47.077Z,-113.0,-113.0,,TEN,LV
+2026,16,LV,Jack Bech,receptions,2.5,TEN,FanDuel,2026-12-27T16:13:47.077Z,116.0,-154.0,,TEN,LV
+2026,16,TEN,Jacob Martin,sack_yes,0.5,LV,FanDuel,2026-12-27T16:13:47.077Z,,,100.0,TEN,LV
+2026,16,LV,Jalen Nailor,rec_yds,15.5,TEN,FanDuel,2026-12-27T16:13:47.077Z,-113.0,-113.0,,TEN,LV
+2026,16,LV,Jalen Nailor,receptions,1.5,TEN,FanDuel,2026-12-27T16:13:47.077Z,-108.0,-122.0,,TEN,LV
+2026,16,TEN,Jermaine Johnson II,sack_yes,0.5,LV,FanDuel,2026-12-27T16:13:47.077Z,,,174.0,TEN,LV
+2026,16,TEN,Keldric Faulk,sack_yes,0.5,LV,FanDuel,2026-12-27T16:13:47.077Z,,,265.0,TEN,LV
+2026,16,LV,Kwity Paye,sack_yes,0.5,TEN,FanDuel,2026-12-27T16:13:47.077Z,,,194.0,TEN,LV
+2026,16,LV,Malcolm Koonce,sack_yes,0.5,TEN,FanDuel,2026-12-27T16:13:47.077Z,,,154.0,TEN,LV
+2026,16,LV,Maxx Crosby,sack_yes,0.5,TEN,FanDuel,2026-12-27T16:13:47.077Z,,,-114.0,TEN,LV
+2026,16,LV,Mike Washington Jr.,rb_rush_yds,37.5,TEN,FanDuel,2026-12-27T16:13:47.077Z,-113.0,-113.0,,TEN,LV
+2026,16,TEN,Tony Pollard,rb_rush_yds,91.5,LV,FanDuel,2026-12-27T16:13:47.077Z,-113.0,-113.0,,TEN,LV
+2026,16,TEN,Tony Pollard,receptions,3.5,LV,FanDuel,2026-12-27T16:13:47.077Z,134.0,-180.0,,TEN,LV
+2026,16,TEN,Tony Pollard,rec_yds,15.5,LV,FanDuel,2026-12-27T16:13:47.077Z,-113.0,-113.0,,TEN,LV
+2026,16,LV,Tre Tucker,receptions,2.5,TEN,FanDuel,2026-12-27T16:13:47.077Z,-120.0,-110.0,,TEN,LV
+2026,16,LV,Tre Tucker,rec_yds,36.5,TEN,FanDuel,2026-12-27T16:13:47.077Z,-113.0,-113.0,,TEN,LV
+2026,16,TEN,Xavier Restrepo,rec_yds,50.5,LV,FanDuel,2026-12-27T16:13:47.077Z,-113.0,-113.0,,TEN,LV
+2026,16,TEN,Xavier Restrepo,receptions,5.5,LV,FanDuel,2026-12-27T16:13:47.077Z,106.0,-140.0,,TEN,LV

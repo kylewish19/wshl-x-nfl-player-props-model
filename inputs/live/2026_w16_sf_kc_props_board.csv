@@ -1,0 +1,54 @@
+season,week,team,player_display_name,prop,line,opponent,sportsbook,observed_at_utc,over_odds,under_odds,yes_odds,away_team,home_team
+2026,16,KC,Ashton Gillotte,sack_yes,0.5,SF,FanDuel,2026-12-27T16:13:47.927Z,,,370.0,SF,KC
+2026,16,SF,Brandin Cooks,rec_yds,6.5,KC,FanDuel,2026-12-27T16:13:47.927Z,-113.0,-113.0,,SF,KC
+2026,16,SF,Brandin Cooks,receptions,0.5,KC,FanDuel,2026-12-27T16:13:47.927Z,-188.0,140.0,,SF,KC
+2026,16,SF,Brock Purdy,qb_pass_tds,1.5,KC,FanDuel,2026-12-27T16:13:47.927Z,-130.0,100.0,,SF,KC
+2026,16,SF,Brock Purdy,qb_pass_yds,255.5,KC,FanDuel,2026-12-27T16:13:47.927Z,-113.0,-113.0,,SF,KC
+2026,16,SF,Brock Purdy,qb_rush_yds,17.5,KC,FanDuel,2026-12-27T16:13:47.927Z,-113.0,-113.0,,SF,KC
+2026,16,KC,Chris Jones,sack_yes,0.5,SF,FanDuel,2026-12-27T16:13:47.927Z,,,225.0,SF,KC
+2026,16,SF,Christian McCaffrey,rb_rush_yds,58.5,KC,FanDuel,2026-12-27T16:13:47.927Z,-113.0,-113.0,,SF,KC
+2026,16,SF,Christian McCaffrey,receptions,4.5,KC,FanDuel,2026-12-27T16:13:47.927Z,-102.0,-130.0,,SF,KC
+2026,16,SF,Christian McCaffrey,rec_yds,42.5,KC,FanDuel,2026-12-27T16:13:47.927Z,-113.0,-113.0,,SF,KC
+2026,16,KC,Cyrus Allen,receptions,1.5,SF,FanDuel,2026-12-27T16:13:47.927Z,-108.0,-122.0,,SF,KC
+2026,16,KC,Cyrus Allen,rec_yds,17.5,SF,FanDuel,2026-12-27T16:13:47.927Z,-113.0,-113.0,,SF,KC
+2026,16,SF,DeForest Buckner,sack_yes,0.5,KC,FanDuel,2026-12-27T16:13:47.927Z,,,178.0,SF,KC
+2026,16,SF,Demarcus Robinson,rec_yds,16.5,KC,FanDuel,2026-12-27T16:13:47.927Z,-113.0,-113.0,,SF,KC
+2026,16,SF,Demarcus Robinson,receptions,1.5,KC,FanDuel,2026-12-27T16:13:47.927Z,-114.0,-114.0,,SF,KC
+2026,16,KC,Drue Tranquill,sack_yes,0.5,SF,FanDuel,2026-12-27T16:13:47.927Z,,,370.0,SF,KC
+2026,16,KC,Emmett Johnson,rb_rush_yds,8.5,SF,FanDuel,2026-12-27T16:13:47.927Z,-113.0,-113.0,,SF,KC
+2026,16,KC,Emmett Johnson,receptions,1.5,SF,FanDuel,2026-12-27T16:13:47.927Z,118.0,-158.0,,SF,KC
+2026,16,KC,Emmett Johnson,rec_yds,8.5,SF,FanDuel,2026-12-27T16:13:47.927Z,-120.0,-106.0,,SF,KC
+2026,16,SF,Fred Warner,sack_yes,0.5,KC,FanDuel,2026-12-27T16:13:47.927Z,,,630.0,SF,KC
+2026,16,KC,George Karlaftis,sack_yes,0.5,SF,FanDuel,2026-12-27T16:13:47.927Z,,,188.0,SF,KC
+2026,16,SF,George Kittle,receptions,5.5,KC,FanDuel,2026-12-27T16:13:47.927Z,-118.0,-112.0,,SF,KC
+2026,16,SF,George Kittle,te_rec_yds,68.5,KC,FanDuel,2026-12-27T16:13:47.927Z,-113.0,-113.0,,SF,KC
+2026,16,SF,Jordan Watkins,rec_yds,32.5,KC,FanDuel,2026-12-27T16:13:47.927Z,-113.0,-113.0,,SF,KC
+2026,16,SF,Jordan Watkins,receptions,2.5,KC,FanDuel,2026-12-27T16:13:47.927Z,114.0,-152.0,,SF,KC
+2026,16,KC,Josh Downs,receptions,3.5,SF,FanDuel,2026-12-27T16:13:47.927Z,120.0,-160.0,,SF,KC
+2026,16,KC,Josh Downs,rec_yds,36.5,SF,FanDuel,2026-12-27T16:13:47.927Z,-113.0,-113.0,,SF,KC
+2026,16,SF,Kaelon Black,rb_rush_yds,29.5,KC,FanDuel,2026-12-27T16:13:47.927Z,-113.0,-113.0,,SF,KC
+2026,16,SF,Keenan Allen,rec_yds,44.5,KC,FanDuel,2026-12-27T16:13:47.927Z,-113.0,-113.0,,SF,KC
+2026,16,SF,Keenan Allen,receptions,4.5,KC,FanDuel,2026-12-27T16:13:47.927Z,-102.0,-130.0,,SF,KC
+2026,16,SF,Keion White,sack_yes,0.5,KC,FanDuel,2026-12-27T16:13:47.927Z,,,265.0,SF,KC
+2026,16,KC,Kenneth Walker III,rec_yds,16.5,SF,FanDuel,2026-12-27T16:13:47.927Z,-113.0,-113.0,,SF,KC
+2026,16,KC,Kenneth Walker III,receptions,2.5,SF,FanDuel,2026-12-27T16:13:47.927Z,-140.0,106.0,,SF,KC
+2026,16,KC,Kenneth Walker III,rb_rush_yds,76.5,SF,FanDuel,2026-12-27T16:13:47.927Z,-113.0,-113.0,,SF,KC
+2026,16,SF,Kyle Juszczyk,rec_yds,7.5,KC,FanDuel,2026-12-27T16:13:47.927Z,-113.0,-113.0,,SF,KC
+2026,16,SF,Kyle Juszczyk,receptions,1.5,KC,FanDuel,2026-12-27T16:13:47.927Z,152.0,-205.0,,SF,KC
+2026,16,SF,Mykel Williams,sack_yes,0.5,KC,FanDuel,2026-12-27T16:13:47.927Z,,,360.0,SF,KC
+2026,16,KC,Nick Bolton,sack_yes,0.5,SF,FanDuel,2026-12-27T16:13:47.927Z,,,450.0,SF,KC
+2026,16,SF,Nick Bosa,sack_yes,0.5,KC,FanDuel,2026-12-27T16:13:47.927Z,,,134.0,SF,KC
+2026,16,KC,Noah Gray,receptions,1.5,SF,FanDuel,2026-12-27T16:13:47.927Z,-122.0,-108.0,,SF,KC
+2026,16,KC,Noah Gray,te_rec_yds,13.5,SF,FanDuel,2026-12-27T16:13:47.927Z,-113.0,-113.0,,SF,KC
+2026,16,SF,Osa Odighizuwa,sack_yes,0.5,KC,FanDuel,2026-12-27T16:13:47.927Z,,,220.0,SF,KC
+2026,16,KC,Patrick Mahomes,qb_pass_tds,1.5,SF,FanDuel,2026-12-27T16:13:47.927Z,110.0,-144.0,,SF,KC
+2026,16,KC,Patrick Mahomes,qb_pass_yds,242.5,SF,FanDuel,2026-12-27T16:13:47.927Z,-113.0,-113.0,,SF,KC
+2026,16,KC,Patrick Mahomes,qb_rush_yds,11.5,SF,FanDuel,2026-12-27T16:13:47.927Z,-113.0,-113.0,,SF,KC
+2026,16,KC,R Mason Thomas,sack_yes,0.5,SF,FanDuel,2026-12-27T16:13:47.927Z,,,188.0,SF,KC
+2026,16,KC,Rashee Rice,receptions,3.5,SF,FanDuel,2026-12-27T16:13:47.927Z,-118.0,-112.0,,SF,KC
+2026,16,KC,Rashee Rice,rec_yds,37.5,SF,FanDuel,2026-12-27T16:13:47.927Z,-113.0,-113.0,,SF,KC
+2026,16,SF,Romello Height,sack_yes,0.5,KC,FanDuel,2026-12-27T16:13:47.927Z,,,390.0,SF,KC
+2026,16,KC,Travis Kelce,receptions,5.5,SF,FanDuel,2026-12-27T16:13:47.927Z,134.0,-180.0,,SF,KC
+2026,16,KC,Travis Kelce,te_rec_yds,58.5,SF,FanDuel,2026-12-27T16:13:47.927Z,-113.0,-113.0,,SF,KC
+2026,16,KC,Xavier Worthy,receptions,1.5,SF,FanDuel,2026-12-27T16:13:47.927Z,130.0,-174.0,,SF,KC
+2026,16,KC,Xavier Worthy,rec_yds,12.5,SF,FanDuel,2026-12-27T16:13:47.927Z,-106.0,-120.0,,SF,KC
