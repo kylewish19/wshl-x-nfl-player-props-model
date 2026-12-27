@@ -33,24 +33,28 @@ def family(k):
 def price(s): p = s.get("prices") or [{}]; return p[0].get("american"), p[0].get("changedAt") or p[0].get("updatedAt")
 def props_rows(P, asof):
     """Two-way lines and X+ milestones share a market: a line with only an over side is a milestone."""
-    R, skip = {}, {}
+    M, Z, skip, seen = [], [], {}, set()
     for p in P:
         k = p.get("market", ""); f = family(k)
         if p.get("period", "game") not in ("game", None) or not f: skip[k] = skip.get(k, 0) + 1; continue
-        n = (p.get("player") or {}).get("name")
+        n = (p.get("player") or {}).get("name"); L = {}
         for s in p.get("selections", []):
-            o, c = price(s); side = str(s.get("side", "")).lower(); ln = s.get("line")
+            o, c = price(s); side = str(s.get("side", "")).lower(); side = {"yes": "over"}.get(side, side); ln = s.get("line")
             if o is None or s.get("status", "open") not in ("open", "active", None): continue
-            side = {"yes": "over"}.get(side, side); ln = .5 if ln is None and f == "sack_yes" else ln
+            ln = .5 if ln is None and f == "sack_yes" else ln
             if ln is None: skip[k + ":no line"] = skip.get(k + ":no line", 0) + 1; continue
-            R.setdefault((n, f, float(ln)), {})[side] = (int(o), c)
-    M, Z = [], []
-    for (n, f, ln), d in R.items():
-        if f == "sack_yes":
-            if ln in (.5, 1.0) and "over" in d: M.append(dict(player=n, family=f, line=.5, yes_odds=d["over"][0], changed_at=d["over"][1]))
-        elif "over" in d and "under" in d: M.append(dict(player=n, family=f, line=ln, over_odds=d["over"][0], under_odds=d["under"][0], changed_at=d["over"][1]))
-        elif "over" in d: Z.append(dict(player=n, family=f, n=int(ln + .5) if ln % 1 else int(ln), over_odds=d["over"][0], changed_at=d["over"][1]))
-    a = dict(as_of=asof); return pd.DataFrame(M).assign(**a), pd.DataFrame(Z).assign(**a), skip
+            L.setdefault(float(ln), {}).setdefault(side, []).append((int(o), c, bool(s.get("main"))))
+        for ln, d in L.items():
+            ov = sorted(d.get("over", []), key=lambda z: not z[2])  # the selection flagged main first
+            if f == "sack_yes":
+                if ln in (.5, 1.0) and ov: M.append(dict(player=n, family=f, line=.5, yes_odds=ov[0][0], changed_at=ov[0][1]))
+                continue
+            if ov and "under" in d: M.append(dict(player=n, family=f, line=ln, over_odds=ov[0][0], under_odds=d["under"][0][0], changed_at=ov[0][1], is_main=ov[0][2])); ov = ov[1:]
+            for z in ov: Z.append(dict(player=n, family=f, n=int(ln + .5) if ln % 1 else int(ln), over_odds=z[0], changed_at=z[1]))
+    M, Z = pd.DataFrame(M).assign(as_of=asof), pd.DataFrame(Z).assign(as_of=asof)
+    if len(M): M = M.drop_duplicates(["player", "family", "line"])
+    if len(Z): Z = Z.drop_duplicates(["player", "family", "n"])
+    return M, Z, skip
 
 
 def main():
