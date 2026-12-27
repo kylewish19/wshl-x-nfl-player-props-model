@@ -1,0 +1,24 @@
+name: Pull FanDuel lines
+on:
+  push:
+    branches: ['live/**']
+    paths: ['inputs/live/pulls/*.json']
+permissions: {contents: read}
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -q pandas
+      - name: Pull on request
+        env: {FD_ODDS_API_KEY: '${{ secrets.FD_ODDS_API_KEY }}'}
+        run: |
+          f=$(git diff --name-only --diff-filter=A HEAD~1 HEAD -- inputs/live/pulls/ | head -1); test -n "$f"; echo "$f"; cat "$f"; echo
+          python -W ignore scripts/pull_fd_odds.py "$f" out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: 'fd-odds-${{ github.run_id }}', path: out/, retention-days: 90}
