@@ -17,7 +17,7 @@ Grades: `grading/2026_w16_saturday/`. Stats: nflverse, with 28 players checked a
 Official record: 18-16 before, 24-20 now. Chase Brown rows are void (inactive). Stefon Diggs over 40.5 was on a confirmed-active hold that nobody cleared before kickoff, so it is not an official pick. It is graded only as a raw bet, a loss.
 
 ## Findings
-1. Over the four Week 16 slates with picks, raw bets that passed review went 10-5 (+3.85). Raw bets the prewritten rules blocked went 9-26 (-18.39), and three more that failed the model agreement rule went 3-0. Fifteen picks is still a small sample.
+1. Over the four Week 16 slates with picks, official picks went 10-6 (+2.85, Burrow's supplement included). Raw bets the prewritten rules kept off the card went 9-25 (-17.39), and three more that failed the model agreement rule went 3-0. Sixteen picks is still a small sample.
 2. Higher claims did worse. Champion picks at 70% or more hit 5 of 20 across these slates; picks at 55% to 60% hit 13 of 20.
 3. The price stays ahead of the models. Ledger is now 418 rows; the refit weights are still 0 for every group.
 4. Lower alternate lines: 150 numbers at or below the main line, said 69%, hit 64%. At 80% or more: 37 numbers, said 85%, hit 76%. All nine misses at that level came from four players: Chase, Higgins, Taylor and Diggs.
