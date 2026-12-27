@@ -1,0 +1,84 @@
+{
+  "locked_at_utc": "2026-12-27T20:41:55.102628+00:00",
+  "status": "tracking only; separate from Official and all other cards",
+  "price_source": "FanDuel feed 3:41 PM ET",
+  "note": "Price is the leg prices multiplied, not a quoted FanDuel parlay price",
+  "parlays": [
+    {
+      "name": "safer",
+      "legs": [
+        {
+          "game": "TEN@LV",
+          "player": "Brock Bowers",
+          "prop": "te_rec_yds",
+          "n": 50,
+          "fanduel_price": -500.0,
+          "chance": 0.9125,
+          "hits_last10": 9,
+          "def_rank": 27.0
+        },
+        {
+          "game": "SF@KC",
+          "player": "Travis Kelce",
+          "prop": "te_rec_yds",
+          "n": 30,
+          "fanduel_price": -649.0,
+          "chance": 0.8985,
+          "hits_last10": 9,
+          "def_rank": 11.0
+        },
+        {
+          "game": "JAX@DAL",
+          "player": "George Pickens",
+          "prop": "rec_yds",
+          "n": 30,
+          "fanduel_price": -1408.0,
+          "chance": 0.89,
+          "hits_last10": 9,
+          "def_rank": 4.0
+        }
+      ],
+      "multiplied_price": -207,
+      "chance_if_independent": 0.7297,
+      "needs": 0.6742
+    },
+    {
+      "name": "plus_money",
+      "legs": [
+        {
+          "game": "TEN@LV",
+          "player": "Brock Bowers",
+          "prop": "te_rec_yds",
+          "n": 60,
+          "fanduel_price": -310.0,
+          "chance": 0.8436,
+          "hits_last10": 8,
+          "def_rank": 27.0
+        },
+        {
+          "game": "SF@KC",
+          "player": "Travis Kelce",
+          "prop": "te_rec_yds",
+          "n": 40,
+          "fanduel_price": -319.0,
+          "chance": 0.7725,
+          "hits_last10": 8,
+          "def_rank": 11.0
+        },
+        {
+          "game": "JAX@DAL",
+          "player": "George Pickens",
+          "prop": "rec_yds",
+          "n": 60,
+          "fanduel_price": -200.0,
+          "chance": 0.6489,
+          "hits_last10": 7,
+          "def_rank": 4.0
+        }
+      ],
+      "multiplied_price": 161,
+      "chance_if_independent": 0.4229,
+      "needs": 0.3838
+    }
+  ]
+}
