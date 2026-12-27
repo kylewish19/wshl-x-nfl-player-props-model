@@ -1,0 +1,29 @@
+{
+  "locked_at_utc": "2026-12-27T16:55:17.500297+00:00",
+  "kickoff_utc": "2026-12-27 18:00:00+00:00",
+  "supplement_to": "2026_w16_ne_nyj",
+  "reason": "Players on hold as questionable were officially active; same frozen model output and pre-written rules",
+  "price_recheck_1154_am_et": {
+    "Tommy DeVito qb_pass_tds": "1.5, under -235 (unchanged)",
+    "Tommy DeVito qb_pass_yds": "189.5, under -113 (one yard better for the under; graded at the original 188.5)",
+    "Rhamondre Stevenson rec_yds": "19.5, over -113 (unchanged)"
+  },
+  "not_added": {
+    "Jalen Coker over 39.5 receiving yards (CAR at PIT)": "active, but FanDuel moved to 41.5 before he was confirmed, so the modeled number was no longer offered; he also missed practice Thursday and Friday"
+  },
+  "other_active": [
+    "David Njoku",
+    "Kimani Vidal",
+    "David Bailey"
+  ],
+  "sources": [
+    "https://www.patriots.com/news/inactives-analysis-christian-gonzalez-rhamondre-stevenson-tommy-devito-active-for-patriots-vs-jets",
+    "https://www.panthers.com/news/week-16-inactives-at-pittsburgh-jalen-coker-active-but-darren-waller-s-out-again",
+    "https://www.boltsfromtheblue.com/los-angeles-chargers-news/68227/chargers-reveal-week-16-inactives-vs-dolphins",
+    "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-16-schedule-inactives-highlights-stats-where-to-watch-140634046.html"
+  ],
+  "note": "Main locked files are unchanged.",
+  "sha256": {
+    "2026_w16_ne_nyj_active_supplement_official_card.csv": "eedeaced9a5fab177f51fb7062d010e6f30c8c459bd3e4bb7f9ee88213021165"
+  }
+}
