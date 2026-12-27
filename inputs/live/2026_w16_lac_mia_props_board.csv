@@ -1,0 +1,23 @@
+season,week,team,player_display_name,prop,line,opponent,sportsbook,observed_at_utc,over_odds,under_odds,yes_odds,away_team,home_team
+2026,16,LAC,Justin Herbert,qb_pass_yds,221.5,MIA,FanDuel,2026-12-27T15:34:35Z,-113,-113,,LAC,MIA
+2026,16,MIA,Malik Willis,qb_pass_yds,188.5,LAC,FanDuel,2026-12-27T15:34:35Z,-113,-113,,LAC,MIA
+2026,16,MIA,Malik Willis,qb_pass_tds,0.5,LAC,FanDuel,2026-12-27T15:34:35Z,-255,188,,LAC,MIA
+2026,16,LAC,Justin Herbert,qb_pass_tds,1.5,MIA,FanDuel,2026-12-27T15:34:35Z,100,-130,,LAC,MIA
+2026,16,LAC,Charlie Kolar,receptions,1.5,MIA,FanDuel,2026-12-27T15:39:35Z,-122,-106,,LAC,MIA
+2026,16,MIA,Kevin Coleman Jr.,receptions,1.5,LAC,FanDuel,2026-12-27T15:39:35Z,108,-144,,LAC,MIA
+2026,16,LAC,Omarion Hampton,receptions,1.5,MIA,FanDuel,2026-12-27T15:39:35Z,-188,140,,LAC,MIA
+2026,16,MIA,Greg Dulcich,receptions,2.5,LAC,FanDuel,2026-12-27T15:39:35Z,-148,112,,LAC,MIA
+2026,16,LAC,David Njoku,receptions,2.5,MIA,FanDuel,2026-12-27T15:39:35Z,-178,132,,LAC,MIA
+2026,16,LAC,Quentin Johnston,receptions,2.5,MIA,FanDuel,2026-12-27T15:39:35Z,-180,134,,LAC,MIA
+2026,16,MIA,Ollie Gordon II,receptions,2.5,LAC,FanDuel,2026-12-27T15:40:12Z,140,-188,,LAC,MIA
+2026,16,MIA,Caleb Douglas,receptions,3.5,LAC,FanDuel,2026-12-27T15:40:12Z,106,-140,,LAC,MIA
+2026,16,MIA,Chris Bell,receptions,2.5,LAC,FanDuel,2026-12-27T15:40:12Z,-122,-106,,LAC,MIA
+2026,16,LAC,Ladd McConkey,receptions,4.5,MIA,FanDuel,2026-12-27T15:40:12Z,-144,108,,LAC,MIA
+2026,16,LAC,David Njoku,te_rec_yds,22.5,MIA,FanDuel,2026-12-27T15:40:12Z,-113,-113,,LAC,MIA
+2026,16,MIA,Ollie Gordon II,rec_yds,9.5,LAC,FanDuel,2026-12-27T15:40:12Z,-113,-113,,LAC,MIA
+2026,16,LAC,Quentin Johnston,rec_yds,45.5,MIA,FanDuel,2026-12-27T15:40:28Z,-113,-113,,LAC,MIA
+2026,16,MIA,Kevin Coleman Jr.,rec_yds,13.5,LAC,FanDuel,2026-12-27T15:40:28Z,-113,-113,,LAC,MIA
+2026,16,LAC,Omarion Hampton,rec_yds,8.5,MIA,FanDuel,2026-12-27T15:40:28Z,-113,-113,,LAC,MIA
+2026,16,MIA,Greg Dulcich,te_rec_yds,29.5,LAC,FanDuel,2026-12-27T15:40:28Z,-113,-113,,LAC,MIA
+2026,16,LAC,Charlie Kolar,te_rec_yds,15.5,MIA,FanDuel,2026-12-27T15:40:28Z,-113,-113,,LAC,MIA
+2026,16,LAC,Ladd McConkey,rec_yds,61.5,MIA,FanDuel,2026-12-27T15:40:28Z,-113,-113,,LAC,MIA

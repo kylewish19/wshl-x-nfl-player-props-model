@@ -1,0 +1,183 @@
+team,player_display_name,prop,n,over_odds,observed_at_utc
+LAC,Justin Herbert,qb_pass_yds,150,-1000,2026-12-27T15:34:50Z
+LAC,Justin Herbert,qb_pass_yds,175,-420,2026-12-27T15:34:50Z
+LAC,Justin Herbert,qb_pass_yds,200,-210,2026-12-27T15:34:50Z
+LAC,Justin Herbert,qb_pass_yds,225,-106,2026-12-27T15:34:50Z
+LAC,Justin Herbert,qb_pass_yds,250,174,2026-12-27T15:34:50Z
+LAC,Justin Herbert,qb_pass_yds,275,300,2026-12-27T15:34:50Z
+LAC,Justin Herbert,qb_pass_yds,300,550,2026-12-27T15:34:50Z
+LAC,Justin Herbert,qb_pass_yds,325,880,2026-12-27T15:34:50Z
+LAC,Justin Herbert,qb_pass_yds,350,1400,2026-12-27T15:34:50Z
+MIA,Malik Willis,qb_pass_yds,125,-700,2026-12-27T15:35:14Z
+MIA,Malik Willis,qb_pass_yds,150,-320,2026-12-27T15:35:14Z
+MIA,Malik Willis,qb_pass_yds,175,-162,2026-12-27T15:35:14Z
+MIA,Malik Willis,qb_pass_yds,200,118,2026-12-27T15:35:14Z
+MIA,Malik Willis,qb_pass_yds,225,220,2026-12-27T15:35:14Z
+MIA,Malik Willis,qb_pass_yds,250,390,2026-12-27T15:35:14Z
+MIA,Malik Willis,qb_pass_yds,275,700,2026-12-27T15:35:14Z
+MIA,Malik Willis,qb_pass_yds,300,1100,2026-12-27T15:35:14Z
+LAC,Justin Herbert,qb_pass_tds,1,-650,2026-12-27T15:35:14Z
+LAC,Justin Herbert,qb_pass_tds,2,100,2026-12-27T15:35:14Z
+LAC,Justin Herbert,qb_pass_tds,3,390,2026-12-27T15:35:14Z
+LAC,Justin Herbert,qb_pass_tds,4,1260,2026-12-27T15:35:14Z
+MIA,Malik Willis,qb_pass_tds,1,-260,2026-12-27T15:35:14Z
+MIA,Malik Willis,qb_pass_tds,2,220,2026-12-27T15:35:14Z
+MIA,Malik Willis,qb_pass_tds,3,880,2026-12-27T15:35:14Z
+LAC,Quentin Johnston,receptions,2,-580,2026-12-27T15:35:51Z
+LAC,Quentin Johnston,receptions,3,-180,2026-12-27T15:35:51Z
+LAC,Quentin Johnston,receptions,4,146,2026-12-27T15:35:51Z
+LAC,Quentin Johnston,receptions,5,310,2026-12-27T15:35:51Z
+LAC,Quentin Johnston,receptions,6,640,2026-12-27T15:35:51Z
+LAC,Quentin Johnston,receptions,7,1260,2026-12-27T15:35:51Z
+LAC,David Njoku,receptions,2,-550,2026-12-27T15:35:51Z
+LAC,David Njoku,receptions,3,-174,2026-12-27T15:35:51Z
+LAC,David Njoku,receptions,4,142,2026-12-27T15:35:51Z
+LAC,David Njoku,receptions,5,300,2026-12-27T15:35:51Z
+LAC,David Njoku,receptions,6,580,2026-12-27T15:35:51Z
+LAC,David Njoku,receptions,7,1000,2026-12-27T15:35:51Z
+LAC,David Njoku,receptions,8,1700,2026-12-27T15:35:51Z
+MIA,Ollie Gordon II,receptions,1,-1100,2026-12-27T15:36:09Z
+MIA,Ollie Gordon II,receptions,2,-215,2026-12-27T15:36:09Z
+MIA,Ollie Gordon II,receptions,3,140,2026-12-27T15:36:09Z
+MIA,Ollie Gordon II,receptions,4,320,2026-12-27T15:36:09Z
+MIA,Ollie Gordon II,receptions,5,680,2026-12-27T15:36:09Z
+MIA,Ollie Gordon II,receptions,6,1280,2026-12-27T15:36:09Z
+MIA,Kevin Coleman Jr.,receptions,1,-440,2026-12-27T15:36:09Z
+MIA,Kevin Coleman Jr.,receptions,2,108,2026-12-27T15:36:09Z
+MIA,Kevin Coleman Jr.,receptions,3,320,2026-12-27T15:36:09Z
+MIA,Kevin Coleman Jr.,receptions,4,800,2026-12-27T15:36:09Z
+LAC,Omarion Hampton,receptions,1,-900,2026-12-27T15:36:09Z
+LAC,Omarion Hampton,receptions,2,-186,2026-12-27T15:36:09Z
+LAC,Omarion Hampton,receptions,3,162,2026-12-27T15:36:09Z
+LAC,Omarion Hampton,receptions,4,370,2026-12-27T15:36:09Z
+LAC,Omarion Hampton,receptions,5,750,2026-12-27T15:36:09Z
+MIA,Greg Dulcich,receptions,2,-450,2026-12-27T15:36:24Z
+MIA,Greg Dulcich,receptions,3,-148,2026-12-27T15:36:24Z
+MIA,Greg Dulcich,receptions,4,168,2026-12-27T15:36:24Z
+MIA,Greg Dulcich,receptions,5,350,2026-12-27T15:36:24Z
+MIA,Greg Dulcich,receptions,6,700,2026-12-27T15:36:24Z
+LAC,Ladd McConkey,receptions,3,-900,2026-12-27T15:36:24Z
+LAC,Ladd McConkey,receptions,4,-320,2026-12-27T15:36:24Z
+LAC,Ladd McConkey,receptions,5,-144,2026-12-27T15:36:24Z
+LAC,Ladd McConkey,receptions,6,142,2026-12-27T15:36:24Z
+LAC,Ladd McConkey,receptions,7,270,2026-12-27T15:36:24Z
+LAC,Ladd McConkey,receptions,8,470,2026-12-27T15:36:24Z
+LAC,Ladd McConkey,receptions,9,800,2026-12-27T15:36:24Z
+LAC,Ladd McConkey,receptions,10,1280,2026-12-27T15:36:24Z
+MIA,Chris Bell,receptions,2,-360,2026-12-27T15:36:35Z
+MIA,Chris Bell,receptions,3,-125,2026-12-27T15:36:35Z
+MIA,Chris Bell,receptions,4,198,2026-12-27T15:36:35Z
+MIA,Chris Bell,receptions,5,430,2026-12-27T15:36:35Z
+MIA,Chris Bell,receptions,6,880,2026-12-27T15:36:35Z
+MIA,Chris Bell,receptions,7,1500,2026-12-27T15:36:35Z
+MIA,Caleb Douglas,receptions,2,-800,2026-12-27T15:36:35Z
+MIA,Caleb Douglas,receptions,3,-245,2026-12-27T15:36:35Z
+MIA,Caleb Douglas,receptions,4,106,2026-12-27T15:36:35Z
+MIA,Caleb Douglas,receptions,5,225,2026-12-27T15:36:35Z
+MIA,Caleb Douglas,receptions,6,450,2026-12-27T15:36:35Z
+MIA,Caleb Douglas,receptions,7,880,2026-12-27T15:36:35Z
+MIA,Caleb Douglas,receptions,8,1400,2026-12-27T15:36:35Z
+LAC,Omarion Hampton,rec_yds,5,-225,2026-12-27T15:37:21Z
+LAC,Omarion Hampton,rec_yds,10,102,2026-12-27T15:37:21Z
+LAC,Omarion Hampton,rec_yds,15,188,2026-12-27T15:37:21Z
+LAC,Omarion Hampton,rec_yds,20,290,2026-12-27T15:37:21Z
+LAC,Omarion Hampton,rec_yds,25,430,2026-12-27T15:37:21Z
+LAC,Omarion Hampton,rec_yds,30,630,2026-12-27T15:37:21Z
+MIA,Kevin Coleman Jr.,rec_yds,5,-310,2026-12-27T15:37:21Z
+MIA,Kevin Coleman Jr.,rec_yds,10,-172,2026-12-27T15:37:21Z
+MIA,Kevin Coleman Jr.,rec_yds,15,-104,2026-12-27T15:37:21Z
+MIA,Kevin Coleman Jr.,rec_yds,20,142,2026-12-27T15:37:21Z
+MIA,Kevin Coleman Jr.,rec_yds,25,198,2026-12-27T15:37:21Z
+MIA,Kevin Coleman Jr.,rec_yds,30,270,2026-12-27T15:37:21Z
+MIA,Kevin Coleman Jr.,rec_yds,40,450,2026-12-27T15:37:21Z
+MIA,Kevin Coleman Jr.,rec_yds,50,750,2026-12-27T15:37:21Z
+MIA,Greg Dulcich,te_rec_yds,5,-1800,2026-12-27T15:37:33Z
+MIA,Greg Dulcich,te_rec_yds,10,-670,2026-12-27T15:37:33Z
+MIA,Greg Dulcich,te_rec_yds,15,-380,2026-12-27T15:37:33Z
+MIA,Greg Dulcich,te_rec_yds,20,-245,2026-12-27T15:37:33Z
+MIA,Greg Dulcich,te_rec_yds,25,-166,2026-12-27T15:37:33Z
+MIA,Greg Dulcich,te_rec_yds,30,-114,2026-12-27T15:37:33Z
+MIA,Greg Dulcich,te_rec_yds,40,162,2026-12-27T15:37:33Z
+MIA,Greg Dulcich,te_rec_yds,50,270,2026-12-27T15:37:33Z
+MIA,Greg Dulcich,te_rec_yds,60,430,2026-12-27T15:37:33Z
+MIA,Greg Dulcich,te_rec_yds,70,680,2026-12-27T15:37:33Z
+MIA,Greg Dulcich,te_rec_yds,80,920,2026-12-27T15:37:33Z
+LAC,Charlie Kolar,te_rec_yds,5,-420,2026-12-27T15:37:46Z
+LAC,Charlie Kolar,te_rec_yds,10,-215,2026-12-27T15:37:46Z
+LAC,Charlie Kolar,te_rec_yds,15,-128,2026-12-27T15:37:46Z
+LAC,Charlie Kolar,te_rec_yds,20,124,2026-12-27T15:37:46Z
+LAC,Charlie Kolar,te_rec_yds,25,182,2026-12-27T15:37:46Z
+LAC,Charlie Kolar,te_rec_yds,30,250,2026-12-27T15:37:46Z
+LAC,Charlie Kolar,te_rec_yds,40,450,2026-12-27T15:37:46Z
+LAC,Charlie Kolar,te_rec_yds,50,750,2026-12-27T15:37:46Z
+LAC,David Njoku,te_rec_yds,5,-1400,2026-12-27T15:37:59Z
+LAC,David Njoku,te_rec_yds,10,-470,2026-12-27T15:37:59Z
+LAC,David Njoku,te_rec_yds,15,-260,2026-12-27T15:37:59Z
+LAC,David Njoku,te_rec_yds,20,-154,2026-12-27T15:37:59Z
+LAC,David Njoku,te_rec_yds,25,104,2026-12-27T15:37:59Z
+LAC,David Njoku,te_rec_yds,30,158,2026-12-27T15:37:59Z
+LAC,David Njoku,te_rec_yds,40,310,2026-12-27T15:37:59Z
+LAC,David Njoku,te_rec_yds,50,550,2026-12-27T15:37:59Z
+LAC,David Njoku,te_rec_yds,60,920,2026-12-27T15:37:59Z
+LAC,David Njoku,te_rec_yds,70,1400,2026-12-27T15:37:59Z
+MIA,Ollie Gordon II,rec_yds,5,-250,2026-12-27T15:38:18Z
+MIA,Ollie Gordon II,rec_yds,10,-114,2026-12-27T15:38:18Z
+MIA,Ollie Gordon II,rec_yds,15,154,2026-12-27T15:38:18Z
+MIA,Ollie Gordon II,rec_yds,20,240,2026-12-27T15:38:18Z
+MIA,Ollie Gordon II,rec_yds,25,370,2026-12-27T15:38:18Z
+MIA,Ollie Gordon II,rec_yds,30,520,2026-12-27T15:38:18Z
+MIA,Ollie Gordon II,rec_yds,40,880,2026-12-27T15:38:18Z
+MIA,Ollie Gordon II,rec_yds,50,1280,2026-12-27T15:38:18Z
+LAC,Quentin Johnston,rec_yds,10,-1600,2026-12-27T15:38:27Z
+LAC,Quentin Johnston,rec_yds,15,-850,2026-12-27T15:38:27Z
+LAC,Quentin Johnston,rec_yds,20,-550,2026-12-27T15:38:27Z
+LAC,Quentin Johnston,rec_yds,25,-360,2026-12-27T15:38:27Z
+LAC,Quentin Johnston,rec_yds,30,-270,2026-12-27T15:38:27Z
+LAC,Quentin Johnston,rec_yds,40,-154,2026-12-27T15:38:27Z
+LAC,Quentin Johnston,rec_yds,50,104,2026-12-27T15:38:27Z
+LAC,Quentin Johnston,rec_yds,60,158,2026-12-27T15:38:27Z
+LAC,Quentin Johnston,rec_yds,70,225,2026-12-27T15:38:27Z
+LAC,Quentin Johnston,rec_yds,80,320,2026-12-27T15:38:27Z
+LAC,Quentin Johnston,rec_yds,90,430,2026-12-27T15:38:27Z
+LAC,Quentin Johnston,rec_yds,100,630,2026-12-27T15:38:27Z
+LAC,Quentin Johnston,rec_yds,110,850,2026-12-27T15:38:27Z
+LAC,Quentin Johnston,rec_yds,125,1200,2026-12-27T15:38:27Z
+LAC,Ladd McConkey,rec_yds,25,-1100,2026-12-27T15:38:38Z
+LAC,Ladd McConkey,rec_yds,30,-670,2026-12-27T15:38:38Z
+LAC,Ladd McConkey,rec_yds,40,-340,2026-12-27T15:38:38Z
+LAC,Ladd McConkey,rec_yds,50,-205,2026-12-27T15:38:38Z
+LAC,Ladd McConkey,rec_yds,60,-125,2026-12-27T15:38:38Z
+LAC,Ladd McConkey,rec_yds,70,122,2026-12-27T15:38:38Z
+LAC,Ladd McConkey,rec_yds,80,178,2026-12-27T15:38:38Z
+LAC,Ladd McConkey,rec_yds,90,250,2026-12-27T15:38:38Z
+LAC,Ladd McConkey,rec_yds,100,360,2026-12-27T15:38:38Z
+LAC,Ladd McConkey,rec_yds,110,490,2026-12-27T15:38:38Z
+LAC,Ladd McConkey,rec_yds,125,750,2026-12-27T15:38:38Z
+LAC,Ladd McConkey,rec_yds,150,1500,2026-12-27T15:38:38Z
+MIA,Caleb Douglas,rec_yds,10,-1800,2026-12-27T15:38:52Z
+MIA,Caleb Douglas,rec_yds,15,-900,2026-12-27T15:38:52Z
+MIA,Caleb Douglas,rec_yds,20,-550,2026-12-27T15:38:52Z
+MIA,Caleb Douglas,rec_yds,25,-360,2026-12-27T15:38:52Z
+MIA,Caleb Douglas,rec_yds,30,-260,2026-12-27T15:38:52Z
+MIA,Caleb Douglas,rec_yds,40,-152,2026-12-27T15:38:52Z
+MIA,Caleb Douglas,rec_yds,50,110,2026-12-27T15:38:52Z
+MIA,Caleb Douglas,rec_yds,60,172,2026-12-27T15:38:52Z
+MIA,Caleb Douglas,rec_yds,70,240,2026-12-27T15:38:52Z
+MIA,Caleb Douglas,rec_yds,80,360,2026-12-27T15:38:52Z
+MIA,Caleb Douglas,rec_yds,90,490,2026-12-27T15:38:52Z
+MIA,Caleb Douglas,rec_yds,100,680,2026-12-27T15:38:52Z
+MIA,Caleb Douglas,rec_yds,110,880,2026-12-27T15:38:52Z
+MIA,Caleb Douglas,rec_yds,125,1280,2026-12-27T15:38:52Z
+MIA,Chris Bell,rec_yds,5,-1450,2026-12-27T15:39:15Z
+MIA,Chris Bell,rec_yds,10,-600,2026-12-27T15:39:15Z
+MIA,Chris Bell,rec_yds,15,-350,2026-12-27T15:39:15Z
+MIA,Chris Bell,rec_yds,20,-240,2026-12-27T15:39:15Z
+MIA,Chris Bell,rec_yds,25,-172,2026-12-27T15:39:15Z
+MIA,Chris Bell,rec_yds,30,-122,2026-12-27T15:39:15Z
+MIA,Chris Bell,rec_yds,40,146,2026-12-27T15:39:15Z
+MIA,Chris Bell,rec_yds,50,230,2026-12-27T15:39:15Z
+MIA,Chris Bell,rec_yds,60,360,2026-12-27T15:39:15Z
+MIA,Chris Bell,rec_yds,70,550,2026-12-27T15:39:15Z
+MIA,Chris Bell,rec_yds,80,800,2026-12-27T15:39:15Z
+MIA,Chris Bell,rec_yds,90,1100,2026-12-27T15:39:15Z
+MIA,Chris Bell,rec_yds,100,1400,2026-12-27T15:39:15Z
