@@ -53,6 +53,8 @@ def props_rows(P, asof):
 def main():
     key = os.environ.get("FD_ODDS_API_KEY", "").strip()
     if not key: raise SystemExit("FD_ODDS_API_KEY is not set in the repository secrets")
+    # shape only, never the key: helps spot a key from another service or a bad paste
+    print("key check:", dict(from_fanduelapi_com=key.startswith("fd_"), has_quotes=key[0] in "'\"", has_spaces=bool(re.search(r"\s", key)), looks_like_email="@" in key, has_label=bool(re.search(r"[:=]", key)), shorter_than_16=len(key) < 16))
     q, out = json.loads(Path(sys.argv[1]).read_text()), Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True); ev, cur = [], None
     while True:
         d, left = get(f"/v1/odds?league=nfl&markets=moneyline,spread,total&limit=50" + (f"&cursor={cur}" if cur else ""), key); ev += d.get("data", []); cur = d.get("next")
