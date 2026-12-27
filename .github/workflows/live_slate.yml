@@ -28,6 +28,7 @@ jobs:
           for r in official challenger_v05 game_markets_w13_tnf_shadow; do p=$(find /tmp/m -type d -name "$r" | head -1); test -n "$p"; mkdir -p "models/$r"; cp -r "$p/." "models/$r/"; done
           get 17857975459 data/snapshot_2026
           for i in 1 2 3; do python scripts/update_data.py && break; done
+          cp -r data/raw data/live
           python - <<'PY'
           import json, pandas as pd
           from pathlib import Path
@@ -39,6 +40,8 @@ jobs:
               assert n == "schedules" or len(new) == m["rows"], (n, len(new), m["rows"]); new.to_parquet(f, index=False)
           print("audited snapshot restored")
           PY
+      - name: Refresh pregame-only inputs (injuries, rosters, game lines)
+        run: python -W ignore scripts/overlay_pregame_inputs.py data/raw data/live "$PROPS" "$GAMES"
       - name: Player props
         run: python -W ignore scripts/run_live_slate.py "$PROPS" --outdir "out/$SLATE"
       - name: Game shadow

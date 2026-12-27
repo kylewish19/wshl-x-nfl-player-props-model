@@ -1,0 +1,44 @@
+{
+ "version": "0.1.0",
+ "prior_sd": 0.25,
+ "weights": {
+  "addon_v02": 0.0,
+  "qb_v03": 0.0,
+  "yards_v07": 0.0
+ },
+ "groups": {
+  "addon_v02": {
+   "rows": 182,
+   "live_rows": 60,
+   "slates": 10,
+   "brier_price": 0.24,
+   "brier_model": 0.2552,
+   "brier_anchored_forward": 0.24,
+   "weight_without_prior": -0.1,
+   "over_rate": 0.451,
+   "price_over": 0.492
+  },
+  "qb_v03": {
+   "rows": 79,
+   "live_rows": 79,
+   "slates": 8,
+   "brier_price": 0.2463,
+   "brier_model": 0.2894,
+   "brier_anchored_forward": 0.2463,
+   "weight_without_prior": -0.54,
+   "over_rate": 0.468,
+   "price_over": 0.484
+  },
+  "yards_v07": {
+   "rows": 157,
+   "live_rows": 46,
+   "slates": 8,
+   "brier_price": 0.2503,
+   "brier_model": 0.2661,
+   "brier_anchored_forward": 0.2504,
+   "weight_without_prior": -0.45,
+   "over_rate": 0.516,
+   "price_over": 0.5
+  }
+ }
+}

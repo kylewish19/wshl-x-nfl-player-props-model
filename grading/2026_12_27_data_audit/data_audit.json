@@ -1,0 +1,13 @@
+{
+ "final_games": 230,
+ "pbp_games": 230,
+ "pbp_match": true,
+ "stats_team_weeks": 460,
+ "stats_match": true,
+ "snap_match": true,
+ "expected_team_weeks": 460,
+ "rows_lost": 0,
+ "stat_revisions": 0,
+ "independent_box_score_players_checked": 28,
+ "independent_box_score_mismatches": []
+}
