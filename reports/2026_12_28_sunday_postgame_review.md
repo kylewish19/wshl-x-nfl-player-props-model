@@ -21,7 +21,7 @@ Official record: 24-20 before, 52-46 now.
 1. Official unders went 21-11, official overs 7-15. Sunday was an under day: 41.4% of 285 graded lines went over. Before Sunday it was 47.8% of 418. Betting every under in the ledger returns +1.7% a line, 95% range -6.9% to +10.7%, so this is not an edge.
 2. Receiver yards were the problem: official 7-14 (7-15 with the supplement). Running back rushing yards went 11-4.
 3. NE at NYJ and JAX at DAL went 3-11 on the locked cards. New England was shut out on 14 passes, so three Patriots receiver overs lost together. Picks from one passing game are close to one bet.
-4. When v0.7 took the other side of an official pick, the pick went 1-5 Sunday and 3-8 in Week 16. When it agreed: 17-13 and 24-18. Small, noticed after the fact.
+4. When v0.7 took the other side of an official pick, the pick went 1-5 Sunday and 3-5 in Week 16. When it agreed: 17-13 and 24-18. Small, noticed after the fact.
 5. Confidence still does not mean much. Official picks at 70% or more went 7-8. Raw picks from 70% to 75% are 4-23 in Week 16, but raw picks above 75% are 23-13. That is noise or a miscalibrated middle, not a rule.
 6. The prewritten rules did not help Sunday: blocked raw bets went 32-26. Week 16 total for blocked bets is 41-51.
 7. Lower alternate lines at or below the main line: 676 numbers, said 71.6%, hit 68.0%. At 80% or more: 176 numbers, said 85.6%, hit 79.0%. With Saturday, 213 numbers at 80% or more said 85.5% and hit 78.4%. Buying all of them lost 11.8% a leg.
