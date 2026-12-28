@@ -1,0 +1,14 @@
+season,week,game,team,player_id,board_name,prop,n,hits,chance,tier,main,def_rank,leg,locked_at_utc,fanduel_price,offered
+2026,16,NYG @ DET,DET,00-0039139,Jahmyr Gibbs,rb_rush_yds,30.0,10,1.0,No sweat,103.5,16.0,Jahmyr Gibbs 30+ rushing yards,2026-12-28T23:08:36.649565+00:00,,False
+2026,16,NYG @ DET,NYG,00-0037838,Isaiah Likely,te_rec_yds,10.0,10,0.9871879522202681,No sweat,52.5,3.0,Isaiah Likely 10+ receiving yards,2026-12-28T23:08:36.649565+00:00,,False
+2026,16,NYG @ DET,DET,00-0039139,Jahmyr Gibbs,rb_rush_yds,45.0,9,0.9867423908424037,"Model 90%+, not 10 of 10",103.5,16.0,Jahmyr Gibbs 45+ rushing yards,2026-12-28T23:08:36.649565+00:00,,False
+2026,16,NYG @ DET,NYG,00-0039337,Malik Nabers,receptions,2.0,10,0.9711762262795065,No sweat,6.5,3.0,Malik Nabers 2+ receptions,2026-12-28T23:08:36.649565+00:00,,False
+2026,16,NYG @ DET,DET,00-0039065,Sam LaPorta,te_rec_yds,10.0,10,0.9322740209772531,No sweat,43.5,15.0,Sam LaPorta 10+ receiving yards,2026-12-28T23:08:36.649565+00:00,,False
+2026,16,NYG @ DET,NYG,00-0037838,Isaiah Likely,receptions,2.0,8,0.9242611459138296,"Model 90%+, not 10 of 10",4.5,1.0,Isaiah Likely 2+ receptions,2026-12-28T23:08:36.649565+00:00,,False
+2026,16,NYG @ DET,NYG,00-0037838,Isaiah Likely,te_rec_yds,20.0,9,0.9216551065891666,"Model 90%+, not 10 of 10",52.5,3.0,Isaiah Likely 20+ receiving yards,2026-12-28T23:08:36.649565+00:00,-1408.0,True
+2026,16,NYG @ DET,DET,00-0036963,Amon-Ra St. Brown,receptions,3.0,10,0.919255649850109,No sweat,6.5,23.0,Amon-Ra St. Brown 3+ receptions,2026-12-28T23:08:36.649565+00:00,,False
+2026,16,NYG @ DET,DET,00-0033106,Jared Goff,qb_pass_yds,150.0,10,0.9176910742918225,No sweat,257.5,27.0,Jared Goff 150+ passing yards,2026-12-28T23:08:36.649565+00:00,,False
+2026,16,NYG @ DET,NYG,00-0039337,Malik Nabers,rec_yds,25.0,10,0.9164835833483055,No sweat,74.5,13.0,Malik Nabers 25+ receiving yards,2026-12-28T23:08:36.649565+00:00,,False
+2026,16,NYG @ DET,DET,00-0039065,Sam LaPorta,te_rec_yds,15.0,9,0.9007167545161687,"Model 90%+, not 10 of 10",43.5,15.0,Sam LaPorta 15+ receiving yards,2026-12-28T23:08:36.649565+00:00,-1000.0,True
+2026,16,NYG @ DET,DET,00-0037240,Jameson Williams,rec_yds,25.0,10,0.8935824577665084,"10 of 10, model under 90%",66.5,26.0,Jameson Williams 25+ receiving yards,2026-12-28T23:08:36.649565+00:00,-1000.0,True
+2026,16,NYG @ DET,DET,00-0036963,Amon-Ra St. Brown,rec_yds,30.0,10,0.8732017714303747,"10 of 10, model under 90%",68.5,26.0,Amon-Ra St. Brown 30+ receiving yards,2026-12-28T23:08:36.649565+00:00,-1408.0,True
