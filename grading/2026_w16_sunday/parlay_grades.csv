@@ -1,0 +1,8 @@
+file,name,multiplied_price,legs,legs_hit,grade,units,detail
+2026_w16_jax_dal_main_line_parlays.json,main_lines_3,570,3,0,LOSS,-1.0,Jakobi Meyers 45.5 -> 41; Ryan Flournoy 29.5 -> 0; Chris Rodriguez Jr. 9.5 -> 3
+2026_w16_jax_dal_main_line_parlays.json,main_lines_4_with_williams,1162,4,0,LOSS,-1.0,Jakobi Meyers 45.5 -> 41; Ryan Flournoy 29.5 -> 0; Chris Rodriguez Jr. 9.5 -> 3; Javonte Williams 53.5 -> 42
+2026_w16_jax_dal_main_line_parlays.json,higher_numbers_3,879,3,0,LOSS,-1.0,Jakobi Meyers 49.5 -> 41; Ryan Flournoy 29.5 -> 0; Chris Rodriguez Jr. 14.5 -> 3
+2026_w16_jax_dal_same_game_parlays.json,safer,-178,3,3,WIN,0.562,CeeDee Lamb 50 -> 72; George Pickens 40 -> 93; Jakobi Meyers 20 -> 41
+2026_w16_jax_dal_same_game_parlays.json,plus_money,189,3,3,WIN,1.89,CeeDee Lamb 70 -> 72; George Pickens 60 -> 93; Jakobi Meyers 30 -> 41
+2026_w16_sunday_late_parlays.json,safer,-207,3,3,WIN,0.483,Brock Bowers 50 -> 99; Travis Kelce 30 -> 60; George Pickens 30 -> 93
+2026_w16_sunday_late_parlays.json,plus_money,161,3,3,WIN,1.61,Brock Bowers 60 -> 99; Travis Kelce 40 -> 60; George Pickens 60 -> 93

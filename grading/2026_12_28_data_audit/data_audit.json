@@ -1,0 +1,13 @@
+{
+ "final_games": 239,
+ "pbp_games": 239,
+ "pbp_scores_match": true,
+ "stats_team_weeks": 478,
+ "snap_team_weeks": 478,
+ "expected_team_weeks": 478,
+ "stat_revisions": 0,
+ "sunday_final_scores_checked_separately": 9,
+ "independent_box_score_players_checked": 31,
+ "independent_box_score_games": ["NE at NYJ", "TEN at LV"],
+ "independent_box_score_mismatches": []
+}
