@@ -1,0 +1,73 @@
+{
+  "locked_at_utc": "2026-12-28T23:08:54.626515+00:00",
+  "status": "tracking only; separate from Official",
+  "price_source": "FanDuel feed 5:50 PM ET; legs multiplied, not a quoted same game price",
+  "parlays": [
+    {
+      "name": "safer",
+      "legs": [
+        {
+          "player": "Isaiah Likely",
+          "prop": "te_rec_yds",
+          "n": 30,
+          "fanduel_price": -469.0,
+          "chance": 0.8484,
+          "hits_last10": 8
+        },
+        {
+          "player": "Jahmyr Gibbs",
+          "prop": "rb_rush_yds",
+          "n": 70,
+          "fanduel_price": -581.0,
+          "chance": 0.8526,
+          "hits_last10": 8
+        },
+        {
+          "player": "Jameson Williams",
+          "prop": "rec_yds",
+          "n": 30,
+          "fanduel_price": -649.0,
+          "chance": 0.8613,
+          "hits_last10": 9
+        }
+      ],
+      "multiplied_price": -156,
+      "chance_if_independent": 0.623,
+      "needs": 0.6093
+    },
+    {
+      "name": "plus_money",
+      "legs": [
+        {
+          "player": "Cam Skattebo",
+          "prop": "rb_rush_yds",
+          "side": "OVER",
+          "line": 44.5,
+          "fanduel_price": -113.0,
+          "chance": 0.5,
+          "hits_last10": 8,
+          "note": "price-based 50%; main model 80%"
+        },
+        {
+          "player": "Isaiah Likely",
+          "prop": "te_rec_yds",
+          "n": 30,
+          "fanduel_price": -469.0,
+          "chance": 0.8484,
+          "hits_last10": 8
+        },
+        {
+          "player": "Jahmyr Gibbs",
+          "prop": "rb_rush_yds",
+          "n": 80,
+          "fanduel_price": -330.0,
+          "chance": 0.7914,
+          "hits_last10": 7
+        }
+      ],
+      "multiplied_price": 198,
+      "chance_if_independent": 0.3357,
+      "needs": 0.3356
+    }
+  ]
+}
