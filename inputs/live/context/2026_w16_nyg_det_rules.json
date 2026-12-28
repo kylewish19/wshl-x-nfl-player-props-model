@@ -1,0 +1,68 @@
+{
+  "written_before_model_output": true,
+  "recent_form_check": "fail when the picked side cleared the line in 1 or fewer of the player's last 5 games",
+  "sources": [
+    "nflverse snaps, stats, rosters and injury report through Dec 28",
+    "Yahoo, NBC Sports and ESPN injury reports"
+  ],
+  "lines": "FD Odds API feed of FanDuel, 5:50 PM ET. The feed showed only an alternate total of 43.5, so the 50.5 total and its prices come from the FanDuel column at VegasInsider, last updated the night before.",
+  "not_valid_until_confirmed_active": {
+    "Amon-Ra St. Brown": "questionable, ribs",
+    "Tyler Lacy": "questionable, shoulder"
+  },
+  "fail_both_sides": [
+    {
+      "player": "Cam Skattebo",
+      "props": [
+        "rec_yds"
+      ],
+      "reason": "under 3 targets a game over last three (1, 1, 1)"
+    },
+    {
+      "player": "Jalin Hyatt",
+      "props": [
+        "rec_yds"
+      ],
+      "reason": "under 3 targets a game over last three (0, 0, 1)"
+    },
+    {
+      "player": "Tyrone Tracy Jr.",
+      "props": [
+        "rec_yds"
+      ],
+      "reason": "under 3 targets a game over last three (1, 1, 1)"
+    }
+  ],
+  "fail_one_side": [
+    {
+      "player": "Jameson Williams",
+      "prop": "rec_yds",
+      "side": "UNDER",
+      "reason": "Adebo and Banks are out with Newsome already on injured reserve; the model does not see missing corners"
+    },
+    {
+      "player": "Amon-Ra St. Brown",
+      "prop": "rec_yds",
+      "side": "UNDER",
+      "reason": "Adebo and Banks are out with Newsome already on injured reserve; the model does not see missing corners"
+    },
+    {
+      "player": "Amon-Ra St. Brown",
+      "prop": "rec_yds",
+      "side": "OVER",
+      "reason": "broken rib; may be limited even if active"
+    },
+    {
+      "player": "Jared Goff",
+      "prop": "qb_pass_yds",
+      "side": "UNDER",
+      "reason": "Adebo and Banks are out with Newsome already on injured reserve; the model does not see missing corners"
+    },
+    {
+      "player": "Tyrone Tracy Jr.",
+      "prop": "rb_rush_yds",
+      "side": "UNDER",
+      "reason": "carries rose from 4 to 12 since his return; older games pull the projection down"
+    }
+  ]
+}

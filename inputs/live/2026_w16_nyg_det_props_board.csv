@@ -1,0 +1,42 @@
+season,week,team,player_display_name,prop,line,opponent,sportsbook,observed_at_utc,over_odds,under_odds,yes_odds,away_team,home_team
+2026,16,NYG,Abdul Carter,sack_yes,0.5,DET,FanDuel,2026-12-28T22:50:32.007Z,,,116.0,NYG,DET
+2026,16,DET,Alim McNeill,sack_yes,0.5,NYG,FanDuel,2026-12-28T22:50:32.007Z,,,112.0,NYG,DET
+2026,16,DET,Amon-Ra St. Brown,rec_yds,68.5,NYG,FanDuel,2026-12-28T22:50:32.007Z,-113.0,-113.0,,NYG,DET
+2026,16,DET,Amon-Ra St. Brown,receptions,6.5,NYG,FanDuel,2026-12-28T22:50:32.007Z,114.0,-148.0,,NYG,DET
+2026,16,NYG,Arvell Reese,sack_yes,0.5,DET,FanDuel,2026-12-28T22:50:32.007Z,,,290.0,NYG,DET
+2026,16,NYG,Cam Skattebo,rec_yds,7.5,DET,FanDuel,2026-12-28T22:50:32.007Z,-113.0,-113.0,,NYG,DET
+2026,16,NYG,Cam Skattebo,rb_rush_yds,44.5,DET,FanDuel,2026-12-28T22:50:32.007Z,-113.0,-113.0,,NYG,DET
+2026,16,NYG,Cam Skattebo,receptions,1.5,DET,FanDuel,2026-12-28T22:50:32.007Z,112.0,-148.0,,NYG,DET
+2026,16,NYG,Dawuane Smoot,sack_yes,0.5,DET,FanDuel,2026-12-28T22:50:32.007Z,,,390.0,NYG,DET
+2026,16,DET,Derrick Barnes,sack_yes,0.5,NYG,FanDuel,2026-12-28T22:50:32.007Z,,,205.0,NYG,DET
+2026,16,DET,Derrick Moore,sack_yes,0.5,NYG,FanDuel,2026-12-28T22:50:32.007Z,,,182.0,NYG,DET
+2026,16,NYG,DJ Reader,sack_yes,0.5,DET,FanDuel,2026-12-28T22:50:32.007Z,,,470.0,NYG,DET
+2026,16,DET,DJ Wonnum,sack_yes,0.5,NYG,FanDuel,2026-12-28T22:50:32.007Z,,,-148.0,NYG,DET
+2026,16,NYG,Isaiah Likely,te_rec_yds,52.5,DET,FanDuel,2026-12-28T22:50:32.007Z,-113.0,-113.0,,NYG,DET
+2026,16,NYG,Isaiah Likely,receptions,4.5,DET,FanDuel,2026-12-28T22:50:32.007Z,-148.0,112.0,,NYG,DET
+2026,16,NYG,J.J. McCarthy,qb_rush_yds,14.5,DET,FanDuel,2026-12-28T22:50:32.007Z,-113.0,-113.0,,NYG,DET
+2026,16,NYG,J.J. McCarthy,qb_pass_yds,224.5,DET,FanDuel,2026-12-28T22:50:32.007Z,-113.0,-113.0,,NYG,DET
+2026,16,NYG,J.J. McCarthy,qb_pass_tds,1.5,DET,FanDuel,2026-12-28T22:50:32.007Z,130.0,-170.0,,NYG,DET
+2026,16,DET,Jahmyr Gibbs,rec_yds,35.5,NYG,FanDuel,2026-12-28T22:50:32.007Z,-113.0,-113.0,,NYG,DET
+2026,16,DET,Jahmyr Gibbs,rb_rush_yds,103.5,NYG,FanDuel,2026-12-28T22:50:32.007Z,-113.0,-113.0,,NYG,DET
+2026,16,DET,Jahmyr Gibbs,receptions,4.5,NYG,FanDuel,2026-12-28T22:50:32.007Z,106.0,-140.0,,NYG,DET
+2026,16,NYG,Jalin Hyatt,rec_yds,4.5,DET,FanDuel,2026-12-28T22:50:32.007Z,-113.0,-113.0,,NYG,DET
+2026,16,DET,Jameson Williams,rec_yds,66.5,NYG,FanDuel,2026-12-28T22:50:32.007Z,-113.0,-113.0,,NYG,DET
+2026,16,DET,Jameson Williams,receptions,4.5,NYG,FanDuel,2026-12-28T22:50:32.007Z,102.0,-136.0,,NYG,DET
+2026,16,DET,Jared Goff,qb_rush_yds,2.5,NYG,FanDuel,2026-12-28T22:50:32.007Z,-113.0,-113.0,,NYG,DET
+2026,16,DET,Jared Goff,qb_pass_yds,257.5,NYG,FanDuel,2026-12-28T22:50:32.007Z,-113.0,-113.0,,NYG,DET
+2026,16,DET,Jared Goff,qb_pass_tds,2.5,NYG,FanDuel,2026-12-28T22:50:32.007Z,148.0,-196.0,,NYG,DET
+2026,16,NYG,Kayvon Thibodeaux,sack_yes,0.5,DET,FanDuel,2026-12-28T22:50:32.007Z,,,174.0,NYG,DET
+2026,16,NYG,Malachi Fields,rec_yds,37.5,DET,FanDuel,2026-12-28T22:50:32.007Z,-113.0,-113.0,,NYG,DET
+2026,16,NYG,Malachi Fields,receptions,2.5,DET,FanDuel,2026-12-28T22:50:32.007Z,-130.0,-102.0,,NYG,DET
+2026,16,NYG,Malik Nabers,rec_yds,74.5,DET,FanDuel,2026-12-28T22:50:32.007Z,-113.0,-113.0,,NYG,DET
+2026,16,NYG,Malik Nabers,receptions,6.5,DET,FanDuel,2026-12-28T22:50:32.007Z,112.0,-148.0,,NYG,DET
+2026,16,DET,Mekhi Wingo,sack_yes,0.5,NYG,FanDuel,2026-12-28T22:50:32.007Z,,,400.0,NYG,DET
+2026,16,DET,Sam LaPorta,te_rec_yds,43.5,NYG,FanDuel,2026-12-28T22:50:32.007Z,-113.0,-113.0,,NYG,DET
+2026,16,DET,Sam LaPorta,receptions,4.5,NYG,FanDuel,2026-12-28T22:50:32.007Z,110.0,-146.0,,NYG,DET
+2026,16,NYG,Shelby Harris,sack_yes,0.5,DET,FanDuel,2026-12-28T22:50:32.007Z,,,430.0,NYG,DET
+2026,16,DET,Tyleik Williams,sack_yes,0.5,NYG,FanDuel,2026-12-28T22:50:32.007Z,,,310.0,NYG,DET
+2026,16,DET,Tyler Lacy,sack_yes,0.5,NYG,FanDuel,2026-12-28T22:50:32.007Z,,,350.0,NYG,DET
+2026,16,NYG,Tyrone Tracy Jr.,rec_yds,8.5,DET,FanDuel,2026-12-28T22:50:32.007Z,-113.0,-113.0,,NYG,DET
+2026,16,NYG,Tyrone Tracy Jr.,rb_rush_yds,22.5,DET,FanDuel,2026-12-28T22:50:32.007Z,-113.0,-113.0,,NYG,DET
+2026,16,NYG,Tyrone Tracy Jr.,receptions,1.5,DET,FanDuel,2026-12-28T22:50:32.007Z,-112.0,-118.0,,NYG,DET
