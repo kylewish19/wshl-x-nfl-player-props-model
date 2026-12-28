@@ -1,0 +1,46 @@
+{
+  "locked_at_utc": "2026-12-28T23:03:23.096085+00:00",
+  "kickoff_utc": "2026-12-29T01:15:00+00:00",
+  "prices_observed_utc": [
+    "2026-12-28T22:50:32.007Z",
+    "2026-12-28T22:50:32.007Z"
+  ],
+  "run_id": 52402957979,
+  "artifact_id": 18093869675,
+  "models": {
+    "status": "ready_for_reviewed_drafts",
+    "training_cutoff": "2026-12-25T05:00:00Z",
+    "completed_games": 225,
+    "scikit_learn": "1.9.1",
+    "run_id": 51809764106,
+    "official": {
+      "version": "0.3.0",
+      "artifact_id": 17858153140,
+      "model_root": "models/official"
+    },
+    "shadow": {
+      "version": "0.5.0-shadow",
+      "artifact_id": 17858535716,
+      "model_root": "models/challenger_v05"
+    },
+    "game_markets": {
+      "artifact_id": 17857733018,
+      "model_root": "models/game_markets_w13_tnf_shadow"
+    },
+    "raw_snapshot_2026_artifact_id": 17857975459
+  },
+  "notes": [
+    "Locked before official inactives. Prop prices from the 5:50 PM ET FanDuel feed. Spread and moneyline from the feed; the 50.5 total and its prices are FanDuel's from VegasInsider the night before because the feed showed only an alternate total. St. Brown and Lacy are on hold."
+  ],
+  "sha256": {
+    "2026_w16_nyg_det_official_card.csv": "7f269755fc51951c576c0266ba0f6df6e541d44293b584708bb31c1952edf7dc",
+    "2026_w16_nyg_det_top10_accuracy.csv": "ec3cbc8c2319179270212be817d12d964e3fa86a3964699b0c2b4b025177a6f1",
+    "2026_w16_nyg_det_raw_bets.csv": "f72e3917b36bad21d43da1351eb4424d496bfd4a7e42738128895ad47cc56857",
+    "2026_w16_nyg_det_strict_consensus.csv": "cd353aab839c6ce7a8c55065724e4def417337988623438de6702585ecff41c9",
+    "2026_w16_nyg_det_v07_shadow.csv": "17305b2c957b88e771b816a1fcb09c258d21e503f79321f31b98b61d12d70d40",
+    "2026_w16_nyg_det_addon_shadow_card.csv": "2e587a8d08468fe7c94c273df97d0f0257629d8caaffa3f0b14f41f425b4103e",
+    "2026_w16_nyg_det_game_shadow.csv": "c0ea9cb71813fbdb17d785de78c9339ff0dc40a3d323035df2ecbc0b0ec9fe65",
+    "2026_w16_nyg_det_context_review.csv": "8b412c7b1ac15582759e037b128162ede272799d7319259ce15032fa97992cfe",
+    "2026_w16_nyg_det_price_anchor_shadow.csv": "7c9cf60af90e0ded7745e058591590115d88a47668c8ba75abda3bcbc50b4ba7"
+  }
+}

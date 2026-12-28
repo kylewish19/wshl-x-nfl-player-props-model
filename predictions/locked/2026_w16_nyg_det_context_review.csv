@@ -1,0 +1,31 @@
+season,week,team,player_display_name,prop,line,validity_ok,context_ok,context_reason,last5,side_hits_last5
+2026,16,NYG,Abdul Carter,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 2.0 0.0 0.0 1.0,2
+2026,16,DET,Alim McNeill,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 1.0 0.0 0.0 1.0,2
+2026,16,DET,Amon-Ra St. Brown,rec_yds,68.5,False,False,Adebo and Banks are out with Newsome already on injured reserve; the model does not see missing corners,37 146 61 92 34,3
+2026,16,NYG,Arvell Reese,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 0.0 0.0 0.0,0
+2026,16,NYG,Cam Skattebo,rec_yds,7.5,True,False,"under 3 targets a game over last three (1, 1, 1)",44 14 10 7 5,3
+2026,16,NYG,Cam Skattebo,rb_rush_yds,44.5,True,True,role and availability checked; no written rule fails it,78 34 53 45 117,4
+2026,16,NYG,Dawuane Smoot,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,1.0 0.0 0.0 1.0 0.0,2
+2026,16,DET,Derrick Barnes,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 0.0 0.0 2.0,1
+2026,16,DET,Derrick Moore,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,2.0 0.5 2.0 1.0 0.0,3
+2026,16,NYG,DJ Reader,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,1.0 0.0 0.0 0.0 0.0,1
+2026,16,DET,DJ Wonnum,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 1.0 1.0 2.0 0.0,3
+2026,16,NYG,J.J. McCarthy,qb_rush_yds,14.5,True,True,role and availability checked; no written rule fails it,33 -1 5 35 -8,2
+2026,16,NYG,J.J. McCarthy,qb_pass_yds,224.5,True,True,role and availability checked; no written rule fails it,173 268 238 166 133,3
+2026,16,NYG,J.J. McCarthy,qb_pass_tds,1.5,True,True,role and availability checked; no written rule fails it,1 1 2 1 1,4
+2026,16,DET,Jahmyr Gibbs,rec_yds,35.5,True,True,role and availability checked; no written rule fails it,99 20 47 91 19,2
+2026,16,DET,Jahmyr Gibbs,rb_rush_yds,103.5,True,True,role and availability checked; no written rule fails it,153 98 205 34 133,2
+2026,16,NYG,Jalin Hyatt,rec_yds,4.5,True,False,"under 3 targets a game over last three (0, 0, 1)",0 4 0 0,0
+2026,16,DET,Jameson Williams,rec_yds,66.5,True,False,Adebo and Banks are out with Newsome already on injured reserve; the model does not see missing corners,93 68 28 132 78,1
+2026,16,DET,Jared Goff,qb_rush_yds,2.5,True,True,role and availability checked; no written rule fails it,12 10 10 4 -1,4
+2026,16,DET,Jared Goff,qb_pass_yds,257.5,True,True,role and availability checked; no written rule fails it,279 313 258 286 167,4
+2026,16,DET,Jared Goff,qb_pass_tds,2.5,True,True,role and availability checked; no written rule fails it,2 1 1 2 0,5
+2026,16,NYG,Kayvon Thibodeaux,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 0.0 1.0 1.0,2
+2026,16,NYG,Malachi Fields,rec_yds,37.5,True,True,role and availability checked; no written rule fails it,25 140 24 0 5,4
+2026,16,NYG,Malik Nabers,rec_yds,74.5,True,True,role and availability checked; no written rule fails it,55 77 27 66 94,3
+2026,16,DET,Mekhi Wingo,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 1.0,1
+2026,16,NYG,Shelby Harris,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,1.0 0.0 1.0 0.0 0.0,2
+2026,16,DET,Tyleik Williams,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 0.0 0.0 0.0,0
+2026,16,DET,Tyler Lacy,sack_yes,0.5,False,False,"questionable, shoulder",0.0 0.0 0.0 0.0 0.0,0
+2026,16,NYG,Tyrone Tracy Jr.,rec_yds,8.5,True,False,"under 3 targets a game over last three (1, 1, 1)",25 27 2 7 9,2
+2026,16,NYG,Tyrone Tracy Jr.,rb_rush_yds,22.5,True,False,carries rose from 4 to 12 since his return; older games pull the projection down,6 18 15 5 52,4

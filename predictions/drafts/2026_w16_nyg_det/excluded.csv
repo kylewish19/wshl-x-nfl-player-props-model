@@ -1,0 +1,12 @@
+season,week,team,player_display_name,prop,line,opponent,sportsbook,observed_at_utc,over_odds,under_odds,yes_odds,away_team,home_team,reason
+2026,16,DET,Amon-Ra St. Brown,receptions,6.5,NYG,FanDuel,2026-12-28T22:50:32.007Z,114.0,-148.0,,NYG,DET,"add-on market, scored separately"
+2026,16,NYG,Cam Skattebo,receptions,1.5,DET,FanDuel,2026-12-28T22:50:32.007Z,112.0,-148.0,,NYG,DET,"add-on market, scored separately"
+2026,16,NYG,Isaiah Likely,te_rec_yds,52.5,DET,FanDuel,2026-12-28T22:50:32.007Z,-113.0,-113.0,,NYG,DET,"add-on market, scored separately"
+2026,16,NYG,Isaiah Likely,receptions,4.5,DET,FanDuel,2026-12-28T22:50:32.007Z,-148.0,112.0,,NYG,DET,"add-on market, scored separately"
+2026,16,DET,Jahmyr Gibbs,receptions,4.5,NYG,FanDuel,2026-12-28T22:50:32.007Z,106.0,-140.0,,NYG,DET,"add-on market, scored separately"
+2026,16,DET,Jameson Williams,receptions,4.5,NYG,FanDuel,2026-12-28T22:50:32.007Z,102.0,-136.0,,NYG,DET,"add-on market, scored separately"
+2026,16,NYG,Malachi Fields,receptions,2.5,DET,FanDuel,2026-12-28T22:50:32.007Z,-130.0,-102.0,,NYG,DET,"add-on market, scored separately"
+2026,16,NYG,Malik Nabers,receptions,6.5,DET,FanDuel,2026-12-28T22:50:32.007Z,112.0,-148.0,,NYG,DET,"add-on market, scored separately"
+2026,16,DET,Sam LaPorta,te_rec_yds,43.5,NYG,FanDuel,2026-12-28T22:50:32.007Z,-113.0,-113.0,,NYG,DET,"add-on market, scored separately"
+2026,16,DET,Sam LaPorta,receptions,4.5,NYG,FanDuel,2026-12-28T22:50:32.007Z,110.0,-146.0,,NYG,DET,"add-on market, scored separately"
+2026,16,NYG,Tyrone Tracy Jr.,receptions,1.5,DET,FanDuel,2026-12-28T22:50:32.007Z,-112.0,-118.0,,NYG,DET,"add-on market, scored separately"
