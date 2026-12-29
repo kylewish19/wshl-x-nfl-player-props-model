@@ -1,0 +1,70 @@
+name: Weekly fixed-spec refit
+# Runs only when a new inputs/live/refits/*.json is pushed. Same settings as before, new weeks of data. Writes artifacts only; makes no picks.
+on:
+  push:
+    branches: ['live/**']
+    paths: ['inputs/live/refits/*.json']
+permissions: {contents: read, actions: read}
+env: {GH_TOKEN: '${{ secrets.GITHUB_TOKEN }}'}
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs: {req: '${{ steps.r.outputs.req }}', tag: '${{ steps.r.outputs.tag }}'}
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12', cache: pip}
+      - run: pip install -q -r requirements.txt 'scikit-learn==1.9.1' && pip install -q -e .
+      - id: r
+        run: |
+          f=$(git diff --name-only --diff-filter=A HEAD~1 HEAD -- inputs/live/refits/ | head -1); test -n "$f"; cat "$f"
+          echo "req=$f" >> "$GITHUB_OUTPUT"; echo "tag=$(python -c "import json,sys; print(json.load(open(sys.argv[1]))['tag'])" "$f")" >> "$GITHUB_OUTPUT"
+      - run: |
+          for i in 1 2 3; do python scripts/update_data.py && break; done
+          python -W ignore scripts/weekly_snapshot.py $(python -c "import json,sys; q=json.load(open(sys.argv[1])); print(q['cutoff'],q['completed_games'])" "${{ steps.r.outputs.req }}") data/snapshot_2026
+      - uses: actions/upload-artifact@v4
+        with: {name: 'nfl-snapshot-${{ steps.r.outputs.tag }}', path: data/snapshot_2026/, retention-days: 90}
+  refit:
+    needs: snapshot
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy: {fail-fast: false, matrix: {model: [official, v05, games]}}
+    env: {REQ: '${{ needs.snapshot.outputs.req }}', TAG: '${{ needs.snapshot.outputs.tag }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12', cache: pip}
+      - run: pip install -q -r requirements.txt 'scikit-learn==1.9.1' && pip install -q -e . && python -c "import sklearn; assert sklearn.__version__ == '1.9.1'"
+      - uses: actions/download-artifact@v4
+        with: {name: 'nfl-snapshot-${{ needs.snapshot.outputs.tag }}', path: data/snapshot_2026}
+      - run: |
+          for i in 1 2 3; do python scripts/update_data.py && break; done
+          python scripts/restore_snapshot.py data/snapshot_2026 data/snapshot_2026/data_audit.json
+      - name: Restore the frozen shadow model
+        if: matrix.model != 'official'
+        run: |
+          id=$(python -c "import json,sys; print(json.load(open(sys.argv[1]))[{'v05':'v05_artifact','games':'game_artifact'}[sys.argv[2]]])" "$REQ" "${{ matrix.model }}")
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > /tmp/m.zip; mkdir -p /tmp/m; unzip -oq /tmp/m.zip -d /tmp/m
+          for r in challenger_v05 game_markets_w13_tnf_shadow; do p=$(find /tmp/m -type d -name "$r" | head -1); if [ -n "$p" ]; then mkdir -p "models/$r"; cp -r "$p/." "models/$r/"; fi; done; find models -name '*.joblib'
+      - name: Refit
+        run: |
+          if [ "${{ matrix.model }}" != official ]; then python -W ignore scripts/weekly_refit_shadows.py "$REQ" "${{ matrix.model }}"; exit; fi
+          python -W ignore scripts/train_official.py
+          python - <<'PY'
+          import json, os, yaml
+          from pathlib import Path
+          from wshlx_nfl_props.models import load_model
+          q = json.loads(Path(os.environ["REQ"]).read_text()); s = yaml.safe_load(Path("config/champion_specs.yaml").read_text())["champions"]; r = json.loads(Path("reports/official_refit.json").read_text()); assert set(r["props"]) == set(s)
+          for p, z in s.items():
+              m = load_model(p, root="models/official"); v = m.validation_metrics; assert (m.estimator_name, m.feature_set) == (z["algorithm"], z["feature_set"]) and (v["latest_season"], v["latest_week"]) == (2026, q["latest_week"]) and v["live_refit_rows"] > 0; assert m.kind != "regression" or len(m.residuals) >= 20
+          Path(f"reports/{q['tag']}_official_refit.json").write_text(json.dumps(r, indent=2)); print(json.dumps({p: {k: v for k, v in x.items() if not isinstance(v, (list, dict))} for p, x in r["props"].items()}, indent=1)[:5000])
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: 'nfl-${{ matrix.model }}-${{ needs.snapshot.outputs.tag }}'
+          retention-days: 90
+          path: |
+            models/${{ matrix.model == 'official' && 'official' || matrix.model == 'v05' && 'challenger_v05' || 'game_markets_w13_tnf_shadow' }}/
+            reports/${{ needs.snapshot.outputs.tag }}_*_refit.json

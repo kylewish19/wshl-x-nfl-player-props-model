@@ -1,0 +1,27 @@
+slate,card,wins,losses,push_void,units,hit,claimed
+2026_w16_nyg_det,Official,6,1,0,3.638,0.857,0.696
+2026_w16_nyg_det,Top 10,5,5,0,-1.247,0.5,0.682
+2026_w16_nyg_det,Raw bet,7,6,0,-0.477,0.538,0.663
+2026_w16_nyg_det,Strict consensus,4,6,0,-2.46,0.4,0.664
+2026_w16_nyg_det,v0.3 all props,12,18,0,-5.527,0.4,0.482
+2026_w16_nyg_det,v0.3 on v0.5 rows,7,6,0,0.195,0.538,
+2026_w16_nyg_det,v0.5,7,6,0,0.195,0.538,
+2026_w16_nyg_det,v0.3 on v0.7 rows,4,4,0,-0.46,0.5,
+2026_w16_nyg_det,v0.7,4,4,0,-0.46,0.5,
+2026_w16_nyg_det,Add-on shadow bets,4,1,0,1.921,0.8,0.676
+2026_w16_nyg_det,Add-on all,5,4,0,-0.364,0.556,0.618
+2026_w16_nyg_det,Game shadow bets,2,0,0,1.169,1.0,
+2026_w16_nyg_det,Game shadow all,2,0,1,1.169,1.0,
+BOTH,Official,6,1,0,3.638,0.857,0.696
+BOTH,Top 10,5,5,0,-1.247,0.5,0.682
+BOTH,Raw bet,7,6,0,-0.477,0.538,0.663
+BOTH,Strict consensus,4,6,0,-2.46,0.4,0.664
+BOTH,v0.3 all props,12,18,0,-5.527,0.4,0.482
+BOTH,v0.3 on v0.5 rows,7,6,0,0.195,0.538,
+BOTH,v0.5,7,6,0,0.195,0.538,
+BOTH,v0.3 on v0.7 rows,4,4,0,-0.46,0.5,
+BOTH,v0.7,4,4,0,-0.46,0.5,
+BOTH,Add-on shadow bets,4,1,0,1.921,0.8,0.676
+BOTH,Add-on all,5,4,0,-0.364,0.556,0.618
+BOTH,Game shadow bets,2,0,0,1.169,1.0,
+BOTH,Game shadow all,2,0,1,1.169,1.0,

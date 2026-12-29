@@ -702,3 +702,26 @@ slate,week,team,player_display_name,prop,line,over_odds,under_odds,model_over,y,
 2026-12-27 SUN,16,JAX,Josh Cameron,rec_yds,16.5,-113.0,-113.0,0.5987232918287563,0,False,live lock,yards_v07,0.5
 2026-12-27 SUN,16,JAX,Parker Washington,rec_yds,77.5,-113.0,-113.0,0.3490315986596932,0,False,live lock,yards_v07,0.5
 2026-12-27 SUN,16,DAL,Ryan Flournoy,rec_yds,29.5,-113.0,-113.0,0.4723001684848071,0,False,live lock,yards_v07,0.5
+2026-12-28 MON,16,NYG,Malik Nabers,receptions,6.5,112.0,-148.0,0.24924986802205285,0,False,live lock,addon_v02,0.44146966676160637
+2026-12-28 MON,16,DET,Amon-Ra St. Brown,receptions,6.5,114.0,-148.0,0.25292457968663085,0,False,live lock,addon_v02,0.43915568777447234
+2026-12-28 MON,16,DET,Sam LaPorta,receptions,4.5,110.0,-146.0,0.32328754506263785,0,False,live lock,addon_v02,0.4451682953311618
+2026-12-28 MON,16,NYG,Isaiah Likely,te_rec_yds,52.5,-113.0,-113.0,0.36717636568976864,1,False,live lock,addon_v02,0.5
+2026-12-28 MON,16,DET,Sam LaPorta,te_rec_yds,43.5,-113.0,-113.0,0.4273512264417394,0,False,live lock,addon_v02,0.5
+2026-12-28 MON,16,DET,Jahmyr Gibbs,receptions,4.5,106.0,-140.0,0.4298774557360421,0,False,live lock,addon_v02,0.45420136260408783
+2026-12-28 MON,16,NYG,Isaiah Likely,receptions,4.5,-148.0,112.0,0.4315740141323635,1,False,live lock,addon_v02,0.5585303332383936
+2026-12-28 MON,16,DET,Jameson Williams,receptions,4.5,102.0,-136.0,0.4596887864587257,1,False,live lock,addon_v02,0.46209273182957394
+2026-12-28 MON,16,NYG,Malachi Fields,receptions,2.5,-130.0,-102.0,0.502543787362609,0,False,live lock,addon_v02,0.5281576830249397
+2026-12-28 MON,16,NYG,J.J. McCarthy,qb_rush_yds,14.5,-113.0,-113.0,0.5478353821485836,0,False,live lock,qb_v03,0.5
+2026-12-28 MON,16,NYG,J.J. McCarthy,qb_pass_yds,224.5,-113.0,-113.0,0.32870122928915024,0,False,live lock,qb_v03,0.5
+2026-12-28 MON,16,NYG,J.J. McCarthy,qb_pass_tds,1.5,130.0,-170.0,0.31489425336796106,0,False,live lock,qb_v03,0.40847201210287437
+2026-12-28 MON,16,DET,Jared Goff,qb_rush_yds,2.5,-113.0,-113.0,0.5521111704970604,0,False,live lock,qb_v03,0.5
+2026-12-28 MON,16,DET,Jared Goff,qb_pass_yds,257.5,-113.0,-113.0,0.5280598610368786,1,False,live lock,qb_v03,0.5
+2026-12-28 MON,16,DET,Jared Goff,qb_pass_tds,2.5,148.0,-196.0,0.27998967514495543,0,False,live lock,qb_v03,0.37847790507364976
+2026-12-28 MON,16,DET,Amon-Ra St. Brown,rec_yds,68.5,-113.0,-113.0,0.4119071708091198,1,False,live lock,yards_v07,0.5
+2026-12-28 MON,16,NYG,Cam Skattebo,rb_rush_yds,44.5,-113.0,-113.0,0.6246371477548216,0,False,live lock,yards_v07,0.5
+2026-12-28 MON,16,DET,Jahmyr Gibbs,rec_yds,35.5,-113.0,-113.0,0.4643917225456288,0,False,live lock,yards_v07,0.5
+2026-12-28 MON,16,DET,Jahmyr Gibbs,rb_rush_yds,103.5,-113.0,-113.0,0.4013852715960155,0,False,live lock,yards_v07,0.5
+2026-12-28 MON,16,DET,Jameson Williams,rec_yds,66.5,-113.0,-113.0,0.3944592530338568,1,False,live lock,yards_v07,0.5
+2026-12-28 MON,16,NYG,Malachi Fields,rec_yds,37.5,-113.0,-113.0,0.42595206483635095,0,False,live lock,yards_v07,0.5
+2026-12-28 MON,16,NYG,Malik Nabers,rec_yds,74.5,-113.0,-113.0,0.3682329672146292,0,False,live lock,yards_v07,0.5
+2026-12-28 MON,16,NYG,Tyrone Tracy Jr.,rb_rush_yds,22.5,-113.0,-113.0,0.40025625578408863,1,False,live lock,yards_v07,0.5
