@@ -19,7 +19,7 @@ ALIAS = {("DEN", "Quandarrius Robinson"): "Que Robinson", ("IND", "JT Tuimoloau"
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("board"); ap.add_argument("--manifest", default="reports/2026_12_25_live_manifest.json"); ap.add_argument("--outdir", required=True); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument("board"); ap.add_argument("--manifest", default=Path("config/live_manifest.txt").read_text().strip()); ap.add_argument("--outdir", required=True); a = ap.parse_args()
     man = json.loads(Path(a.manifest).read_text()); assert man["status"] == "ready_for_reviewed_drafts" and sklearn.__version__ == man["scikit_learn"]
     cfg = yaml.safe_load(Path("config/model_config.yaml").read_text()); specs = yaml.safe_load(Path("config/champion_specs.yaml").read_text())["champions"]; d = load_raw(); now = pd.Timestamp.now(tz="UTC"); cutoff = pd.Timestamp(man["training_cutoff"])
     s = d["schedules"]; reg = s[(s.season == 2026) & (s.game_type == "REG")].copy(); reg["k"] = pd.to_datetime(reg.gameday + " " + reg.gametime).dt.tz_localize("America/New_York").dt.tz_convert("UTC")

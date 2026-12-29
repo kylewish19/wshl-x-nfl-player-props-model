@@ -1,0 +1,24 @@
+{
+  "status": "ready_for_reviewed_drafts",
+  "training_cutoff": "2026-12-29T06:00:00Z",
+  "completed_games": 240,
+  "scikit_learn": "1.9.1",
+  "run_id": 52587103719,
+  "official": {
+    "version": "0.3.0",
+    "artifact_id": 18173098012,
+    "model_root": "models/official"
+  },
+  "shadow": {
+    "version": "0.5.0-shadow",
+    "artifact_id": 18171059749,
+    "model_root": "models/challenger_v05"
+  },
+  "game_markets": {
+    "artifact_id": 18172313396,
+    "model_root": "models/game_markets_w13_tnf_shadow"
+  },
+  "raw_snapshot_2026_artifact_id": 18171124562,
+  "data_audit": "grading/2026_12_29_data_audit/data_audit.json",
+  "previous_manifest": "reports/2026_12_25_live_manifest.json"
+}

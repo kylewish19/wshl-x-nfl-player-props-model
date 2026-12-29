@@ -6,7 +6,7 @@ from pathlib import Path
 import pandas as pd
 
 R, V, B = Path(sys.argv[1]), Path(sys.argv[2]), pd.read_csv(sys.argv[3]); se, wk = int(B.season.iloc[0]), int(B.week.iloc[0]); assert B.season.nunique() == B.week.nunique() == 1
-cut = pd.Timestamp(json.loads(Path("reports/2026_12_25_live_manifest.json").read_text())["training_cutoff"]); rd = lambda d, n: pd.read_parquet(d / f"{n}.parquet"); c = lambda t: {"LAR": "LA"}.get(t, t)
+cut = pd.Timestamp(json.loads(Path(Path("config/live_manifest.txt").read_text().strip()).read_text())["training_cutoff"]); rd = lambda d, n: pd.read_parquet(d / f"{n}.parquet"); c = lambda t: {"LAR": "LA"}.get(t, t)
 for n in ("injuries", "weekly_rosters"):
     a, b = rd(R, n), rd(V, n); k = lambda x: x.season.eq(se) & x.week.eq(wk); assert list(a.columns) == list(b.columns) and k(b).sum() >= .9 * k(a).sum(), n
     x = pd.concat([a[~k(a)], b[k(b)]], ignore_index=True).astype(a.dtypes.to_dict()); assert (~k(x)).sum() == (~k(a)).sum(); x.to_parquet(R / f"{n}.parquet", index=False); print(n, "week rows", int(k(a).sum()), "->", int(k(b).sum()), "game statuses", int(a[k(a)].report_status.notna().sum()) if n == "injuries" else "", "->" if n == "injuries" else "", int(b[k(b)].report_status.notna().sum()) if n == "injuries" else "")

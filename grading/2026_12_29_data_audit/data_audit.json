@@ -1,0 +1,80 @@
+{
+ "cutoff_utc": "2026-12-29T06:00:00+00:00",
+ "completed_games": 240,
+ "latest_week": 16,
+ "team_weeks": 480,
+ "pbp_scores_match": true,
+ "source_tables": {
+  "adv_def": {
+   "rows": 46650,
+   "rows_2026": 6510,
+   "columns": 29
+  },
+  "adv_pass": {
+   "rows": 4018,
+   "rows_2026": 546,
+   "columns": 24
+  },
+  "adv_rec": {
+   "rows": 26411,
+   "rows_2026": 3676,
+   "columns": 17
+  },
+  "adv_rush": {
+   "rows": 13701,
+   "rows_2026": 1843,
+   "columns": 16
+  },
+  "injuries": {
+   "rows": 34359,
+   "rows_2026": 5208,
+   "columns": 17
+  },
+  "ngs_passing": {
+   "rows": 3573,
+   "rows_2026": 523,
+   "columns": 29
+  },
+  "ngs_receiving": {
+   "rows": 8578,
+   "rows_2026": 1227,
+   "columns": 23
+  },
+  "ngs_rushing": {
+   "rows": 3648,
+   "rows_2026": 541,
+   "columns": 22
+  },
+  "pbp": {
+   "rows": 289045,
+   "rows_2026": 41761,
+   "columns": 372
+  },
+  "player_stats": {
+   "rows": 111344,
+   "rows_2026": 16606,
+   "columns": 150
+  },
+  "schedules": {
+   "rows": 7548,
+   "rows_2026": 272,
+   "columns": 46
+  },
+  "snap_counts": {
+   "rows": 155030,
+   "rows_2026": 22413,
+   "columns": 16
+  },
+  "team_stats": {
+   "rows": 3328,
+   "rows_2026": 480,
+   "columns": 138
+  },
+  "weekly_rosters": {
+   "rows": 273806,
+   "rows_2026": 41864,
+   "columns": 36
+  }
+ },
+ "core_pass": true
+}

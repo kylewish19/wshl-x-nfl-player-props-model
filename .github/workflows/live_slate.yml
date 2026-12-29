@@ -23,27 +23,19 @@ jobs:
         env: {GH_TOKEN: '${{ secrets.GITHUB_TOKEN }}'}
         run: |
           get() { gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$1/zip" > /tmp/a.zip; mkdir -p "$2"; unzip -oq /tmp/a.zip -d "$2"; }
-          for id in $(python -c "import json; m=json.load(open('reports/2026_12_25_live_manifest.json')); print(m['official']['artifact_id'],m['shadow']['artifact_id'],m['game_markets']['artifact_id'])"); do get "$id" /tmp/m; done
+          MAN=$(cat config/live_manifest.txt); echo "MAN=$MAN" >> "$GITHUB_ENV"; echo "$MAN"
+          read -r SNAP AUD IDS < <(python -c "import json,sys; m=json.load(open(sys.argv[1])); print(m['raw_snapshot_2026_artifact_id'], m['data_audit'], m['official']['artifact_id'], m['shadow']['artifact_id'], m['game_markets']['artifact_id'])" "$MAN")
+          for id in $IDS; do get "$id" /tmp/m; done
           find /tmp/m -name '*.joblib' | head -40
           for r in official challenger_v05 game_markets_w13_tnf_shadow; do p=$(find /tmp/m -type d -name "$r" | head -1); test -n "$p"; mkdir -p "models/$r"; cp -r "$p/." "models/$r/"; done
-          get 17857975459 data/snapshot_2026
+          get "$SNAP" data/snapshot_2026
           for i in 1 2 3; do python scripts/update_data.py && break; done
           cp -r data/raw data/live
-          python - <<'PY'
-          import json, pandas as pd
-          from pathlib import Path
-          a = json.loads(Path("grading/2026_12_25_catchup/data_audit.json").read_text())
-          for n, m in a["source_tables"].items():
-              f = Path("data/raw") / f"{n}.parquet"; new = pd.read_parquet(next(Path("data/snapshot_2026").rglob(f"{n}.parquet"))); old = pd.read_parquet(f)
-              if m["rows_2026"] != m["rows"] and n != "schedules":
-                  assert len(new) == m["rows_2026"], n; new = pd.concat([old[old.season.ne(2026)], new], ignore_index=True)
-              assert n == "schedules" or len(new) == m["rows"], (n, len(new), m["rows"]); new.to_parquet(f, index=False)
-          print("audited snapshot restored")
-          PY
+          python scripts/restore_snapshot.py data/snapshot_2026 "$AUD"
       - name: Refresh pregame-only inputs (injuries, rosters, game lines)
         run: python -W ignore scripts/overlay_pregame_inputs.py data/raw data/live "$PROPS" "$GAMES"
       - name: Player props
-        run: python -W ignore scripts/run_live_slate.py "$PROPS" --outdir "out/$SLATE"
+        run: python -W ignore scripts/run_live_slate.py "$PROPS" --manifest "$MAN" --outdir "out/$SLATE"
       - name: Game shadow
         if: env.GAMES != ''
         run: |
