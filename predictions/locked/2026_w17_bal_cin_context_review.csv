@@ -1,0 +1,30 @@
+season,week,team,player_display_name,prop,line,validity_ok,context_ok,context_reason,last5,side_hits_last5
+2026,17,CIN,Andrei Iosivas,rec_yds,10.5,True,False,"under 3 targets a game over last three (0, 2, 0)",12 7 51 45 12,4
+2026,17,CIN,Boye Mafe,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,2.0 1.0 1.0 0.0 0.0,3
+2026,17,CIN,Chase Brown,rec_yds,21.5,True,False,first game back from an ankle injury; may share work with Perine,30 3 37 30 3,3
+2026,17,CIN,Chase Brown,rb_rush_yds,43.5,True,False,first game back from an ankle injury; may share work with Perine,6 27 26 80 88,2
+2026,17,CIN,Demetrius Knight Jr.,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 0.0 0.0 0.0,0
+2026,17,BAL,Derrick Henry,rec_yds,8.5,True,False,"under 3 targets a game over last three (1, 4, 0)",17 3 0 4 0,4
+2026,17,BAL,Derrick Henry,rb_rush_yds,44.5,True,True,role and availability checked; no written rule fails it,94 83 26 40 24,3
+2026,17,CIN,Dexter Lawrence,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 1.0 0.0 0.0,1
+2026,17,CIN,Dohnte Meyers,rec_yds,7.5,True,False,"under 3 targets a game over last three (0, 2, 1)",13 14 0 11 2,3
+2026,17,BAL,Ja'Kobi Lane,rec_yds,50.5,True,False,snaps rose from 63% to 90%; older games pull the projection down,0 61 80 63 78,1
+2026,17,CIN,Ja'Marr Chase,rec_yds,85.5,True,False,"Humphrey, Awuzie and Hamilton are out; the model does not see missing defensive backs",15 172 80 121 30,3
+2026,17,BAL,Jacoby Brissett,qb_rush_yds,8.5,True,True,role and availability checked; no written rule fails it,7 4 -6 1 13,4
+2026,17,BAL,Jacoby Brissett,qb_pass_yds,239.5,True,True,role and availability checked; no written rule fails it,276 251 303 181 217,3
+2026,17,BAL,Jacoby Brissett,qb_pass_tds,1.5,True,True,role and availability checked; no written rule fails it,1 1 3 0 1,4
+2026,17,CIN,Joe Burrow,qb_rush_yds,8.5,True,False,"under 3 carries a game over last three (6, 1, 1)",35 0 20 -1 8,3
+2026,17,CIN,Joe Burrow,qb_pass_yds,281.5,True,False,"Humphrey, Awuzie and Hamilton are out; the model does not see missing defensive backs",141 306 217 257 117,4
+2026,17,CIN,Joe Burrow,qb_pass_tds,2.5,True,True,role and availability checked; no written rule fails it,1 0 0 2 4,4
+2026,17,CIN,Jonathan Allen,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 0.0 0.0 0.0,0
+2026,17,BAL,Justice Hill,rec_yds,19.5,True,True,role and availability checked; no written rule fails it,27 24 15 39 1,3
+2026,17,BAL,Justice Hill,rb_rush_yds,38.5,True,True,role and availability checked; no written rule fails it,69 41 84 31 102,4
+2026,17,CIN,Myles Murphy,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 0.0 0.0 0.0,0
+2026,17,BAL,Nnamdi Madubuike,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 2.0 0.0 1.0,2
+2026,17,CIN,Samaje Perine,rec_yds,7.5,True,False,"under 3 targets a game over last three (1, 2, 4)",0 0 7 11 29,2
+2026,17,CIN,Samaje Perine,rb_rush_yds,28.5,True,False,20 carries last week came with Chase Brown out; Brown is back,64 17 14 5 137,2
+2026,17,CIN,Tee Higgins,rec_yds,70.5,True,False,"Humphrey, Awuzie and Hamilton are out; the model does not see missing defensive backs",66 43 46 96 3,4
+2026,17,BAL,Travis Jones,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,1.0 1.0 0.0 0.0 0.0,2
+2026,17,BAL,Trenton Simpson,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.0 2.0 0.0 0.0,1
+2026,17,BAL,Zay Flowers,rec_yds,76.5,True,True,role and availability checked; no written rule fails it,97 110 104 44 59,2
+2026,17,BAL,Zion Young,sack_yes,0.5,True,True,role and availability checked; no written rule fails it,0.0 0.5 1.0 0.5 1.0,2

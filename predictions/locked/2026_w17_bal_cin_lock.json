@@ -1,0 +1,48 @@
+{
+  "locked_at_utc": "2026-12-31T19:35:55.214640+00:00",
+  "kickoff_utc": "2027-01-01T01:15:00+00:00",
+  "prices_observed_utc": [
+    "2026-12-31T19:28:04.881Z",
+    "2026-12-31T19:28:04.881Z"
+  ],
+  "run_id": 53025530875,
+  "artifact_id": 18355141194,
+  "models": {
+    "status": "ready_for_reviewed_drafts",
+    "training_cutoff": "2026-12-29T06:00:00Z",
+    "completed_games": 240,
+    "scikit_learn": "1.9.1",
+    "run_id": 52587103719,
+    "official": {
+      "version": "0.3.0",
+      "artifact_id": 18173098012,
+      "model_root": "models/official"
+    },
+    "shadow": {
+      "version": "0.5.0-shadow",
+      "artifact_id": 18171059749,
+      "model_root": "models/challenger_v05"
+    },
+    "game_markets": {
+      "artifact_id": 18172313396,
+      "model_root": "models/game_markets_w13_tnf_shadow"
+    },
+    "raw_snapshot_2026_artifact_id": 18171124562,
+    "data_audit": "grading/2026_12_29_data_audit/data_audit.json",
+    "previous_manifest": "reports/2026_12_25_live_manifest.json"
+  },
+  "notes": [
+    "Lines from the FD Odds API feed of FanDuel pulled 2:28 PM ET Dec 31. Rules committed before model output. Inactives not yet posted at lock."
+  ],
+  "sha256": {
+    "2026_w17_bal_cin_official_card.csv": "2c3bf8ff6849eca094772e66bc3838a4fce2201e256c177a2d07d9cf25d1d1da",
+    "2026_w17_bal_cin_top10_accuracy.csv": "0e96c72f69562f0fe6218bc8ad05af3d4b2ddfba0cb205d0dcb976aafcef503e",
+    "2026_w17_bal_cin_raw_bets.csv": "59ecf17f2c41ecb9e73fbd7cbabc4e502a48163836975af2b3494c9677f35184",
+    "2026_w17_bal_cin_strict_consensus.csv": "5b72d23c6d63bbdfdbbbc3501419d1ba826588a117de3f3331c2b1d808997448",
+    "2026_w17_bal_cin_v07_shadow.csv": "0939c89a37fd566a70641c1e813b1d43a3877b3eadf485ad02efce9a8a6b61e2",
+    "2026_w17_bal_cin_addon_shadow_card.csv": "ed4563f4481c422d7ee8ad4d8795930017c329d07d7d60462c92ab519e95499b",
+    "2026_w17_bal_cin_game_shadow.csv": "08907a3e23b366e929565ce6ab79bd5c9469808a2d28a04657db4284ef39ccd4",
+    "2026_w17_bal_cin_context_review.csv": "2ab156860af4d2e7ee0783590108850ba7e4e0569c05d746ec8c3bb227080b88",
+    "2026_w17_bal_cin_price_anchor_shadow.csv": "91009550efdaa815088bf607d640c1793f74c682b25d551437e77e179f0abe1d"
+  }
+}
