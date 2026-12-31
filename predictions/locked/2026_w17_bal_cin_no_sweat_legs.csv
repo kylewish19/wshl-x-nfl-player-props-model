@@ -1,0 +1,8 @@
+season,week,game,team,player_id,board_name,prop,n,hits,chance,tier,main,def_rank,leg,locked_at_utc,fanduel_price,offered
+2026,17,BAL @ CIN,CIN,00-0036900,Ja'Marr Chase,rec_yds,15.0,10,0.9930390194584646,No sweat,85.5,7.0,Ja'Marr Chase 15+ receiving yards,2026-12-31T19:42:19.125137+00:00,,False
+2026,17,BAL @ CIN,CIN,00-0036900,Ja'Marr Chase,rec_yds,30.0,9,0.9369090385200078,"Model 90%+, not 10 of 10",85.5,7.0,Ja'Marr Chase 30+ receiving yards,2026-12-31T19:42:19.125137+00:00,,False
+2026,17,BAL @ CIN,BAL,00-0032764,Derrick Henry,rb_rush_yds,10.0,10,0.9336745387122494,No sweat,44.5,20.0,Derrick Henry 10+ rushing yards,2026-12-31T19:42:19.125137+00:00,,False
+2026,17,BAL @ CIN,CIN,00-0036442,Joe Burrow,qb_pass_yds,125.0,9,0.9273115980758952,"Model 90%+, not 10 of 10",281.5,9.0,Joe Burrow 125+ passing yards,2026-12-31T19:42:19.125137+00:00,,False
+2026,17,BAL @ CIN,CIN,00-0036410,Tee Higgins,rec_yds,20.0,9,0.921576518289144,"Model 90%+, not 10 of 10",70.5,7.0,Tee Higgins 20+ receiving yards,2026-12-31T19:42:19.125137+00:00,,False
+2026,17,BAL @ CIN,CIN,00-0036410,Tee Higgins,receptions,2.0,9,0.9169270019010216,"Model 90%+, not 10 of 10",4.5,9.0,Tee Higgins 2+ receptions,2026-12-31T19:42:19.125137+00:00,,False
+2026,17,BAL @ CIN,BAL,00-0039064,Zay Flowers,receptions,3.0,9,0.9167809729044106,"Model 90%+, not 10 of 10",6.5,22.0,Zay Flowers 3+ receptions,2026-12-31T19:42:19.125137+00:00,,False

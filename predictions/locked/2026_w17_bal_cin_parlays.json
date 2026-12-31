@@ -1,0 +1,73 @@
+{
+  "locked_at_utc": "2026-12-31T19:42:19.125137+00:00",
+  "status": "tracking only; separate from Official",
+  "price_source": "FanDuel feed 2:28 PM ET; legs multiplied, not a quoted same game price",
+  "parlays": [
+    {
+      "name": "safer",
+      "legs": [
+        {
+          "player": "Ja'Marr Chase",
+          "prop": "receptions",
+          "n": 5,
+          "fanduel_price": -671,
+          "chance": 0.8256,
+          "hits_last10": 9
+        },
+        {
+          "player": "Mark Andrews",
+          "prop": "receptions",
+          "n": 2,
+          "fanduel_price": -752,
+          "chance": 0.8405,
+          "hits_last10": 9
+        },
+        {
+          "player": "Zay Flowers",
+          "prop": "rec_yds",
+          "n": 40,
+          "fanduel_price": -699,
+          "chance": 0.8493,
+          "hits_last10": 8
+        }
+      ],
+      "multiplied_price": -205,
+      "chance_if_independent": 0.5893,
+      "needs": 0.672
+    },
+    {
+      "name": "plus_money",
+      "legs": [
+        {
+          "player": "Justice Hill",
+          "prop": "rb_rush_yds",
+          "side": "OVER",
+          "line": 38.5,
+          "fanduel_price": -113.0,
+          "chance": 0.5,
+          "hits_last10": 5,
+          "note": "price-based 50%; main model 68%"
+        },
+        {
+          "player": "Ja'Marr Chase",
+          "prop": "receptions",
+          "n": 5,
+          "fanduel_price": -671,
+          "chance": 0.8256,
+          "hits_last10": 9
+        },
+        {
+          "player": "Mark Andrews",
+          "prop": "receptions",
+          "n": 2,
+          "fanduel_price": -752,
+          "chance": 0.8405,
+          "hits_last10": 9
+        }
+      ],
+      "multiplied_price": 145,
+      "chance_if_independent": 0.347,
+      "needs": 0.4075
+    }
+  ]
+}
