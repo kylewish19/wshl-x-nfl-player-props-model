@@ -1,0 +1,103 @@
+{
+  "written_before_model_output": true,
+  "recent_form_check": "fail when the picked side cleared the line in 1 or fewer of the player's last 5 games",
+  "sources": [
+    "nflverse snaps, stats, rosters and injury report through Dec 31",
+    "ESPN, NBC Sports and Yahoo injury reports"
+  ],
+  "lines": "FD Odds API feed of FanDuel, 2:28 PM ET",
+  "not_valid_until_confirmed_active": {},
+  "fail_both_sides": [
+    {
+      "player": "Andrei Iosivas",
+      "props": [
+        "rec_yds"
+      ],
+      "reason": "under 3 targets a game over last three (0, 2, 0)"
+    },
+    {
+      "player": "Derrick Henry",
+      "props": [
+        "rec_yds"
+      ],
+      "reason": "under 3 targets a game over last three (1, 4, 0)"
+    },
+    {
+      "player": "Dohnte Meyers",
+      "props": [
+        "rec_yds"
+      ],
+      "reason": "under 3 targets a game over last three (0, 2, 1)"
+    },
+    {
+      "player": "Joe Burrow",
+      "props": [
+        "qb_rush_yds"
+      ],
+      "reason": "under 3 carries a game over last three (6, 1, 1)"
+    },
+    {
+      "player": "Samaje Perine",
+      "props": [
+        "rec_yds"
+      ],
+      "reason": "under 3 targets a game over last three (1, 2, 4)"
+    }
+  ],
+  "fail_one_side": [
+    {
+      "player": "Samaje Perine",
+      "prop": "rb_rush_yds",
+      "side": "OVER",
+      "reason": "20 carries last week came with Chase Brown out; Brown is back"
+    },
+    {
+      "player": "Chase Brown",
+      "prop": "rb_rush_yds",
+      "side": "OVER",
+      "reason": "first game back from an ankle injury; may share work with Perine"
+    },
+    {
+      "player": "Chase Brown",
+      "prop": "rec_yds",
+      "side": "OVER",
+      "reason": "first game back from an ankle injury; may share work with Perine"
+    },
+    {
+      "player": "Derrick Henry",
+      "prop": "rb_rush_yds",
+      "side": "OVER",
+      "reason": "Justice Hill had 4, 7 then 16 carries and 54% of snaps; Henry fell to 46%"
+    },
+    {
+      "player": "Justice Hill",
+      "prop": "rb_rush_yds",
+      "side": "UNDER",
+      "reason": "carries rose from 4 to 7 to 16; older games pull the projection down"
+    },
+    {
+      "player": "Ja'Kobi Lane",
+      "prop": "rec_yds",
+      "side": "UNDER",
+      "reason": "snaps rose from 63% to 90%; older games pull the projection down"
+    },
+    {
+      "player": "Ja'Marr Chase",
+      "prop": "rec_yds",
+      "side": "UNDER",
+      "reason": "Humphrey, Awuzie and Hamilton are out; the model does not see missing defensive backs"
+    },
+    {
+      "player": "Tee Higgins",
+      "prop": "rec_yds",
+      "side": "UNDER",
+      "reason": "Humphrey, Awuzie and Hamilton are out; the model does not see missing defensive backs"
+    },
+    {
+      "player": "Joe Burrow",
+      "prop": "qb_pass_yds",
+      "side": "UNDER",
+      "reason": "Humphrey, Awuzie and Hamilton are out; the model does not see missing defensive backs"
+    }
+  ]
+}
